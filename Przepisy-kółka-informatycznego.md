@@ -2,7 +2,7 @@
 
 ## Podstawy
 
-[Jak sprawdzić, czy liczba jest parzysta?](https://github.com/anagorko/kinf/wiki/Jak-sprawdzić,-czy-liczba-jest-parzysta%3F)
+[[Jak sprawdzić, czy liczba jest parzysta?]]
 ## Algorytmy
 
 ## Allegro 4
