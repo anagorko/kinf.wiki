@@ -1,6 +1,31 @@
 # Tablice
 
+```c++
+int pierwsze[] = { 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 };
+
+for (unsigned int i = 0; i < sizeof(pierwsze) / sizeof(int); i++) {
+    cout << pierwsze[i] << " ";
+}
+```
+
 ## Ćwiczenia
+
+### Na wspak
+
+Napisz program, który odczytuje 20 liczb a następnie wyświetla je w odwrotnej kolejności.
+
+> 1 7 5 4 3 2 1 5 6 8 9 1 2 1 7 8 5 3 2 2
+
+> 2 2 3 5 8 7 1 2 1 9 8 6 5 1 2 3 4 5 7 1
+
+### Parzyste przodem
+
+Napisz program, który odczytuje 20 liczb, po czym wyświetla je w zmienionej kolejności: najpierw parzyste,
+  potem nieparzyste.
+
+> 1 7 5 4 3 2 1 5 6 8 9 1 2 1 7 8 5 3 2 2
+
+> 4 2 6 8 2 8 2 2 1 7 5 3 1 5 9 1 1 7 5 3
 
 ### Pancake Glutton
 
@@ -28,31 +53,16 @@ Napisz program, który pyta użytkownika o liczbę naleśników zjedzonych przez
 
 > Najwięcej naleśników zjadły osoby nr 3, 6, 7, 10.
 
-### Na wspak
-
-Napisz program, który odczytuje 20 liczb a następnie wyświetla je w odwrotnej kolejności.
-
-> 1 7 5 4 3 2 1 5 6 8 9 1 2 1 7 8 5 3 2 2
-
-> 2 2 3 5 8 7 1 2 1 9 8 6 5 1 2 3 4 5 7 1
-
-### Parzyste przodem
-
-Napisz program, który odczytuje 20 liczb, po czym wyświetla je w zmienionej kolejności: najpierw parzyste,
-  potem nieparzyste.
-
-> 1 7 5 4 3 2 1 5 6 8 9 1 2 1 7 8 5 3 2 2
-
-> 4 2 6 8 2 8 2 2 1 7 5 3 1 5 9 1 1 7 5 3
-
 ### Na przemian
 
 http://main.edu.pl/pl/user.phtml?op=showtask&task=nap&con=PAS
 
-### Modulo
-
-http://main.edu.pl/pl/user.phtml?op=showtask&task=modu&con=PAS
-
 ### Sumy częściowe 
 
 http://main.edu.pl/pl/user.phtml?op=showtask&task=scz&con=PAS
+
+## Ćwiczenia - kubełki
+
+### Modulo
+
+http://main.edu.pl/pl/user.phtml?op=showtask&task=modu&con=PAS
