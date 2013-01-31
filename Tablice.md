@@ -8,6 +8,37 @@ for (unsigned int i = 0; i < sizeof(pierwsze) / sizeof(int); i++) {
 }
 ```
 
+## Rozgrzewka
+
+Wyjaśnij działanie następującego programu
+
+```c++
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	double odleglosci[] = {44.14, 720.52, 96.08, 468.78, 6.28};
+
+	cout << "Druga odleglosc = " << odleglosci[1] << endl;
+	cout << "Piata odleglosc = " << odleglosci[4] << endl;
+
+        cout << "Wszystkie odleglosci: "
+        for (int i = 0; i < 5; i++) {
+            cout << "Odleglosc nr " << i << " " << odleglosc[i] << endl;
+        }
+
+        cout << "Najwieksza odleglosc: "
+        int n = 0;
+        for (int i = 0; i < 5; i++) {
+            if (odleglosc[i] > n) { n = odleglosc[i]; }
+        }
+        cout << n << endl;
+
+	return 0;
+}
+```
+
 ## Ćwiczenia - tablice jednowymiarowe
 
 ### Na wspak
