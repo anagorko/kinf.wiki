@@ -1,0 +1,56 @@
+# Tablice
+
+## Ćwiczenia
+
+### Pancake Glutton
+
+Napisz program, który pyta użytkownika o liczbę naleśników zjedzonych przez każdą z dziesięciu osób a następnie wyświetla, kto zjadł najwięcej. Jeżeli tych osób jest kilka, wyświetlane są numery wszystkich z nich.
+
+> Ile zjadła osoba nr 1? 4
+
+> Ile zjadła osoba nr 2? 3
+
+> Ile zjadła osoba nr 3? 5
+
+> Ile zjadła osoba nr 4? 2
+
+> Ile zjadła osoba nr 5? 1
+
+> Ile zjadła osoba nr 6? 5
+
+> Ile zjadła osoba nr 7? 5
+
+> Ile zjadła osoba nr 8? 0
+
+> Ile zjadła osoba nr 9? 2
+
+> Ile zjadła osoba nr 10? 5
+
+> Najwięcej naleśników zjadły osoby nr 3, 6, 7, 10.
+
+### Na wspak
+
+Napisz program, który odczytuje 20 liczb a następnie wyświetla je w odwrotnej kolejności.
+
+> 1 7 5 4 3 2 1 5 6 8 9 1 2 1 7 8 5 3 2 2
+> 2 2 3 5 8 7 1 2 1 9 8 6 5 1 2 3 4 5 7 1
+
+### Parzyste przodem
+
+Napisz program, który odczytuje 20 liczb, po czym wyświetla je w zmienionej kolejności: najpierw parzyste,
+  potem nieparzyste.
+
+> 1 7 5 4 3 2 1 5 6 8 9 1 2 1 7 8 5 3 2 2
+> 4 2 6 8 2 8 2 2 1 7 5 3 1 5 9 1 1 7 5 3
+
+### Na przemian
+
+http://main.edu.pl/pl/user.phtml?op=showtask&task=nap&con=PAS
+
+### Modulo
+
+http://main.edu.pl/pl/user.phtml?op=showtask&task=modu&con=PAS
+
+### Sumy częściowe 
+
+http://main.edu.pl/pl/user.phtml?op=showtask&task=scz&con=PAS
