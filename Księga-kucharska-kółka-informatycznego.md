@@ -51,3 +51,4 @@
 [[Jak wyświetlać napisy?]]
 
 [[jak kompilowac ?]]
+[[Jak wykryć że bitmapy dotykają się lub jakiegoś koloru?]]
