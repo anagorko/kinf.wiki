@@ -18,6 +18,7 @@
 
 [[W jaki sposób można wyświetlić liczby nieparzyste od 1 do 99 za pomocą pętli for?]]
 
+[[Jak utworzyć zmienną?]]
 
 ## Algorytmy
 
