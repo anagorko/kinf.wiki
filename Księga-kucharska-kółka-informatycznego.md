@@ -48,3 +48,5 @@
 ## Allegro 5
 
 [[Jak wyświetlać napisy?]]
+
+[[jak kompilowac ?]]
