@@ -5,3 +5,14 @@ int main()
    std::cout << "Witaj na pokladzie!/n";
 }
 ```
+
+Bądź:
+
+```c++
+#include <iostream>
+using namespace std;
+int main()
+{
+   cout << "Witaj na pokladzie!/n";
+}
+```
