@@ -41,6 +41,8 @@ int main()
 
 Program znajdziesz w pliku podstawy/tablice/przyklad.cpp. Skompiluj go i uruchom. Czy tego się spodziewałeś?
 
+W pliku przyklad.cpp we wskazanym miejscu dopisz kod zamieniający miejscami zawartość drugiego i piątego elementu tablicy.
+
 ## Ćwiczenia - tablice jednowymiarowe
 
 ### Na wspak
