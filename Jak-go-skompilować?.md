@@ -1,1 +1,1 @@
-g++ /home/pulpit nazwapliku.cpp
+$ g++ /home/pulpit nazwapliku.cpp
