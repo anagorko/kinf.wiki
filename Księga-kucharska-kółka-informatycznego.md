@@ -46,6 +46,8 @@
 
 [[Wyświetlić koło w Allegro 4?]]
 
+[[Jak narysować zawartość bitmapy na ekranie?]]
+
 ## Allegro 5
 
 [[Jak wyświetlać napisy?]]
