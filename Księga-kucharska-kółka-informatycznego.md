@@ -2,6 +2,10 @@
 
   ... czyli przepisy, jak rozwiązać najczęściej pojawiające się problemy.
 
+## Linux
+
+[[Jak zmienić rozdzielczość?]]
+
 ## Podstawy
 
 [[Jak napisać program wyświetlający 'Witaj na pokładzie'?]]
