@@ -1,0 +1,1 @@
+g++ /home/pulpit nazwapliku.cpp
