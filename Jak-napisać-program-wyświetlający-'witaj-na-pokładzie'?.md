@@ -2,6 +2,6 @@
 #include <iostream>
 int main()
 {
-    cout << "Witaj na pokladzie";
+   std::cout << "Witaj na pokladzie";
 }
 ```
