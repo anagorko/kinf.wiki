@@ -165,7 +165,7 @@ Jak w ćwiczeniu 2, ale powinieneś uzyskać wartości
 80 0 0 0 0
 ```
 
-### Ćwiczenie 3
+### Ćwiczenie 4
 
 Jak w ćwiczeniu 2, ale powinieneś uzyskać wartości
 
