@@ -4,11 +4,20 @@
 
 ## Podstawy
 
+[[Jak napisać program wyświetlający 'Witaj na pokładzie'?]]
+
+[[Jak go skompilować?]]
+
 [[Jak sprawdzić, czy liczba jest parzysta?]]
 
 [[Jak losować liczby?]]
 
+[[W jaki sposób można wyświetlić liczby nieparzyste od 1 do 99 za pomocą pętli for?]]
+
+
 ## Algorytmy
+
+[[Jak obliczyć ostatnią cyfrę n-tej potęgi liczby 2?]]
 
 [[Jak sprawdzić, czy dwa prostokąty się przecinają?]]
 
@@ -27,6 +36,10 @@
 [[Jak narysować odcinek na ekranie?]]
 
 ## Allegro 4
+
+[[Skompilować program napisany korzystający z Allegro 4?]]
+
+[[Wyświetlić koło w Allegro 4?]]
 
 ## Allegro 5
 
