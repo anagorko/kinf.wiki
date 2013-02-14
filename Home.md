@@ -1,1 +1,1 @@
-# Wiki Kółka Informatycznego
+(...)
