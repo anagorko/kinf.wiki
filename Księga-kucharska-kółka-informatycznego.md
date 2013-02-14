@@ -2,7 +2,15 @@
 
   ... czyli przepisy, jak rozwiązać najczęściej pojawiające się problemy.
 
+## Nasze konwencje
+
+[[Jak robić wcięcia?]]
+
+[[Gdzie zapisywać rozwiązania zadań?]]
+
 ## Linux
+
+[[Jak używać git-a?]]
 
 [[Jak zmienić rozdzielczość?]]
 
