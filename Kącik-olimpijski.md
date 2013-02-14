@@ -29,7 +29,7 @@ Rozwiązanie: piecz.cpp. (czekamy na pierwsze rozwiązanie)
 
 ## [Przyciski](http://main.edu.pl/pl/user.phtml?op=showtask&task=prz&con=OIG6), VI OIG II Etap
 
-Trudność: 2 (sprytna reprezentacja danych: liczby na przyciskach + globalne minimum)
+Trudność: 2 (sprytna reprezentacja danych: liczby na przyciskach + globalne maksimum)
 
 Rozwiązanie: przy.cpp (czekamy na pierwsze rozwiązanie)
 
