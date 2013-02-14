@@ -2,15 +2,15 @@
 
 Trudność: 5. Malejący ciąg maksimów globalnych, porządek leksykograficzny.
 
-Rozwiązanie: gumka.cpp.
+Rozwiązanie: gumka.cpp (czekamy na pierwsze rozwiązanie)
 
-Zobacz też: Apteka. (czekamy na pierwsze rozwiązanie)
+Zobacz też: Apteka. 
 
 ## [Apteka](http://main.edu.pl/pl/user.phtml?op=showtask&task=apt&con=OIG6)
 
 Trudność: 3. Rosnący ciąg minimów lokalnych
 
-Rozwiązanie: apteka.cpp. (czekamy na pierwsze rozwiązanie)
+Rozwiązanie: apteka.cpp (czekamy na pierwsze rozwiązanie)
 
 Zobacz też: Gumka do mazania.
 
@@ -19,17 +19,17 @@ Zobacz też: Gumka do mazania.
 Trudność: 10. Algorytm zachłanny. Stóg. Analiza problemu: nierówności między średnimi, minimum
   sumy kwadratów.
 
-Rozwiązanie: lampy.cpp. (czekamy na pierwsze rozwiązanie)
+Rozwiązanie: lampy.cpp (czekamy na pierwsze rozwiązanie)
 
 ## Pieczątki, VI OIG III Etap
 
 Trudność: 3. Zagnieżdżone pętle, tablice dwuwymiarowe, algorytm brute-force.
 
-Rozwiązanie: piecz.cpp. (czekamy na pierwsze rozwiązanie)
+Rozwiązanie: piecz.cpp (czekamy na pierwsze rozwiązanie)
 
 ## [Przyciski](http://main.edu.pl/pl/user.phtml?op=showtask&task=prz&con=OIG6), VI OIG II Etap
 
-Trudność: 2 (sprytna reprezentacja danych: liczby na przyciskach + globalne maksimum)
+Trudność: 2 (sprytna reprezentacja danych: liczby na przyciskach + globalne minimum)
 
 Rozwiązanie: przy.cpp (czekamy na pierwsze rozwiązanie)
 
@@ -46,7 +46,6 @@ Trudność: 2. Operacje na napisach (usunięcie spacji, policzenie samogłosek, 
 Rozwiązanie: wiersz.cpp (czekamy na pierwsze rozwiązanie)
 
 ## [Sklep](http://main.edu.pl/pl/archive/oig/1/skl), I OIG III Etap
-
 
 Trudność: 4. Sortowanie LUB zbiór (testowanie należenia i wstawianie w czasie logarytmicznym). Trzeba rozumieć o ile nlogn jest lepsze od n^2. Komplikacja: wypisanie wyniku w kolejności wejścia.
 
