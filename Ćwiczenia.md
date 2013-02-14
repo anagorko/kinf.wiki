@@ -13,7 +13,6 @@ Oblicz wartości wyrażeń:
 3. 0b101110 | 0b00001111 = ……………………
 
 4. 
-
   53 >> 1 = ……………………..
 
   53 >> 2 = ……………………..
@@ -47,6 +46,7 @@ Czy w układzie binarnym działa odejmowanie pisemne? Jak?
      f = 0b01000010. Oblicz f | (f >> 1) = 0b……………………….
 
      g = 0b00111100. Oblicz g | (g >> 1) = 0b……………………….
+
 
 ### Zmienne
 
