@@ -2,22 +2,15 @@
 
   ... czyli przepisy, jak rozwiązać najczęściej pojawiające się problemy.
 
-## Nasze konwencje
-
-[[Jak robić wcięcia?]]
-
-[[Gdzie zapisywać rozwiązania zadań?]]
-
 ## Linux
 
 [[Jak zmienić rozdzielczość?]]
 
 ## Podstawy
 
-
 [[Jak napisać program wyświetlający 'Witaj na pokładzie'?]]
 
-[[Jak skompilować program konsolowy?]]
+[[Jak go skompilować?]]
 
 [[Jak sprawdzić, czy liczba jest parzysta?]]
 
