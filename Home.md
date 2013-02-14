@@ -1,5 +1,33 @@
 [[Księga kucharska|Księga kucharska kółka informatycznego]]
 
+  Czyli odpowiedzi na najczęściej pojawiające się pytania, w formie prostych do zastosowania przepisów.
+
+***
+
+[[Tematy]]
+
+  Tematy omawiane na zajęciach.
+
+***
+
+[[Ćwiczenia]]
+
+Proste zadania, które każdy po zapoznaniu się z tematem musi rozwiązać.
+
+***
+
 [[Zadania]]
 
+Zadania dla uczestników kółka, zazwyczaj robione podczas zajęć.
+
+***
+
+[[Projekty]]
+
+Zadania bardziej czasochłonne, zazwyczaj do wykonania w domu.
+
+***
+
 [[Zajęcia]]
+
+  Tematy, zadania i projekty omawiane na kolejnych zajęciach.
