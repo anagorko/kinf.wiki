@@ -1,13 +1,23 @@
-## [[Zmienne]]
+## Podstawy C++
 
-## [[Instrukcje warunkowe]]
+### [[Zmienne]]
 
-## [[Pętle]]
+### [[Instrukcje warunkowe]]
 
-## [[Napisy]]
+### [[Pętle]]
 
-## [[Tablice]]
+### [[Napisy]]
 
-## [[Funkcje]]
+### [[Tablice]]
 
-## [[Złożone typy danych]]
+### [[Funkcje]]
+
+### [[Złożone typy danych]]
+
+## Algorytmy
+
+### [[Kubełki]]
+
+### [[Sortowanie]]
+
+### [[Wyszukiwanie binarne]]
