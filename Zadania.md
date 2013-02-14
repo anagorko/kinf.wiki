@@ -1,4 +1,4 @@
-Rozwiązania zadań zamieszczaj proszę w katalogu zajęcia/<Twój login>. Niektóre zadania wykraczają poza to, co dotychczas przerobiliśmy na zajęciach.
+Rozwiązania zadań zamieszczaj proszę w repozytorium w katalogu zajęcia/(Twój login). Niektóre zadania wykraczają poza to, co dotychczas przerobiliśmy na zajęciach.
 
 [[Zadanie: alfabetyczny spis liczb (spisliczb.cpp)]]
 
