@@ -1,0 +1,57 @@
+# Księga kucharska kółka informatycznego
+
+  ... czyli przepisy, jak rozwiązać najczęściej pojawiające się problemy.
+
+## Linux
+
+[[Jak zmienić rozdzielczość?]]
+
+## Podstawy
+
+[[Jak napisać program wyświetlający 'Witaj na pokładzie'?]]
+
+[[Jak go skompilować?]]
+
+[[Jak sprawdzić, czy liczba jest parzysta?]]
+
+[[Jak losować liczby?]]
+
+[[W jaki sposób można wyświetlić liczby nieparzyste od 1 do 99 za pomocą pętli for?]]
+
+[[Jak utworzyć zmienną?]]
+
+## Algorytmy
+
+[[Jak obliczyć ostatnią cyfrę n-tej potęgi liczby 2?]]
+
+[[Jak sprawdzić, czy dwa prostokąty się przecinają?]]
+
+[[Jak sprawdzić, czy dwa punkty leżą po tej samej stronie prostej?]]
+
+[[jak sprawdzić, czy dwa trójkąty się przecinają?]]
+
+[[Jak sprawdzić, czy dwie proste się przecinają?]]
+
+[[Jak sprawdzić, czy dwa odcinki się przecinają?]]
+
+[[Jak narysować prostą na ekranie?]]
+
+[[Jak wygładzić narysowaną prostą?]]
+
+[[Jak narysować odcinek na ekranie?]]
+
+## Allegro 4
+
+[[Skompilować program napisany korzystający z Allegro 4?]]
+
+[[Wyświetlić koło w Allegro 4?]]
+
+[[Jak narysować zawartość bitmapy na ekranie?]]
+
+## Allegro 5
+
+[[Jak wyświetlać napisy?]]
+
+[[jak kompilowac ?]]
+
+[[Jak wykryć że bitmapy dotykają się lub jakiegoś koloru?]]

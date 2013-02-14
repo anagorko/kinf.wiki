@@ -4,7 +4,7 @@
 
 ## Linux
 
-[[Jak zmienić rozdzielczość?]]
+[[Jak zmienić rozdzielczość ekranu?]]
 
 ## Podstawy
 
