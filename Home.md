@@ -1,3 +1,7 @@
+## [[Kącik Olimpijski]]
+
+  Trening przed [Olimpiadą Informatyczną](http://www.oig.edu.pl).
+
 ## [[Księga kucharska|Księga kucharska kółka informatycznego]]
 
   Czyli odpowiedzi na najczęściej pojawiające się pytania, w formie prostych do wykonania przepisów.
