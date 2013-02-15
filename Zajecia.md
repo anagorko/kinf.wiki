@@ -12,8 +12,6 @@
 
 6. Z grupą zaawansowaną omawiamy funkcje i rozwiązujemy [[ćwiczenia z funkcji|Cwiczenia]].
 
-***
-
 ## 01.02.2013: Tablice - wprowadzenie
 
 [[Tablice]]
