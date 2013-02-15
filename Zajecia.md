@@ -4,9 +4,15 @@
 
 2. Zaglądamy do [[Ksiązki kucharskiej|Ksiazka kucharska]] i odpowiadamy na nagromadzone tam pytania.
 
-2. Grupa zaawansowana zabiera się za [[Kącik Olimpijski|Kacik Olimpijski]]
+3. Grupa zaawansowana zabiera się za [[Kącik Olimpijski|Kacik Olimpijski]]
 
-Projekt: [[Saper]]
+4. Z grupą początkującą rozwiązujemy zadanie WERSALIKI (na tablicy), następnie w parach implementujecie ostatnie z rozwiązań (tablice translacji).
+
+5. Grupa początkująca zabiera się za projekt [[Saper]]
+
+6. Z grupą zaawansowaną omawiamy funkcje i rozwiązujemy [[ćwiczenia z funkcji|Cwiczenia]]
+
+***
 
 ## 01.02.2013: Tablice - wprowadzenie
 
