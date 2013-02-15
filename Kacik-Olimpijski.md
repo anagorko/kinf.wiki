@@ -2,7 +2,7 @@
 
 Trudność: 5. Malejący ciąg maksimów globalnych, porządek leksykograficzny.
 
-Rozwiązanie: gumka.cpp (**czekamy na pierwsze rozwiązanie**)
+Rozwiązanie: gumka.cpp **(czekamy na pierwsze rozwiązanie)**
 
 Zobacz też: Apteka. 
 
