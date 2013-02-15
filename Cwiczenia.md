@@ -229,4 +229,41 @@ Jak w ćwiczeniu 2, ale powinieneś uzyskać wartości
 
 ### Funkcje
 
+1. Napisz funkcję obliczającą średnią arytmetyczną dwóch liczb.
+
+Prototyp funkcji:
+```c++
+int avg(int a, int b);
+```
+
+2. Napisz funkcję obliczającą mniejszą z dwóch danych liczb.
+
+Prototyp funkcji:
+```c++
+int min(int a, int b);
+```
+
+3. Napisz funkcję obliczającą n-ty wyraz ciągu Fibonacciego.
+
+Prototyp funkcji:
+```c++
+int fibonacci(int n);
+```
+
+4. Napisz funkcję odwracającą napis.
+
+Prototyp funkcji:
+```c++
+string reverse(string s);
+```
+
+5. Napisz funkcję robiącą to samo, ale w miejscu.
+
+Prototyp funkcji:
+```c++
+void reverse(string &s);
+```
+
+### Napisy
+
 ### Złożone typy danych
