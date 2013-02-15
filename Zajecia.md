@@ -2,7 +2,7 @@
 
 1. Code review: https://github.com/anagorko/kinf/blob/master/allegro4/sokoban/sokoban.cpp
 
-2. Zaglądamy do [[Ksiązki kucharskiej|Ksiazka kucharska]] i odpowiadamy na nagromadzone tam pytania.
+2. Zaglądamy do [[Ksiązki kucharskiej|Ksiazka kucharska]] i odpowiadamy na nagromadzone tam pytania. W szczególności na to, [[gdzie zapisywać rozwiązania zadań|Gdzie zapisywac rozwiazania?]].
 
 3. Grupa zaawansowana zabiera się za [[Kącik Olimpijski|Kacik Olimpijski]]
 
