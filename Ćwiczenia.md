@@ -62,15 +62,15 @@ Czy w układzie binarnym działa odejmowanie pisemne? Jak?
 
 5. Bajtuś bawi się trzema patyczkami w ten sposób, że chce ułożyć z nich
 
-  a) trójkąt,
+a) trójkąt,
 
-  b) trójkąt równoboczny,
+b) trójkąt równoboczny,
 
-  c) trójkąt równoramienny,
+c) trójkąt równoramienny,
 
-  d) trójkąt prostokątny.
+d) trójkąt prostokątny.
 
-  Sprawdź, czy mu się to uda. Wczytaj trzy liczby, odpowiadające długościom patyczków, i wypisz, czy można zbudować z nich a) trójkąt, b) trójkąt równoboczny, c) trójkąt równoramienny, d) trójkąt prostokątny.
+Sprawdź, czy mu się to uda. Wczytaj trzy liczby, odpowiadające długościom patyczków, i wypisz, czy można zbudować z nich a) trójkąt, b) trójkąt równoboczny, c) trójkąt równoramienny, d) trójkąt prostokątny.
 
 6. Zbadaj, jaka jest ostatnia cyfra liczby 3^N. (Liczbę N - wczytujemy ze standardowego wejścia.)
 
