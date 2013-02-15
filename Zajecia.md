@@ -6,7 +6,7 @@
 
 3. Grupa zaawansowana zabiera się za [[Kącik Olimpijski|Kacik Olimpijski]]
 
-4. Z grupą początkującą rozwiązujemy zadanie WERSALIKI (na tablicy), następnie w parach implementujecie ostatnie z rozwiązań (tablice translacji).
+4. Z grupą początkującą rozwiązujemy zadanie [[WERSALIKI]] (na tablicy), następnie w parach implementujecie ostatnie z rozwiązań (tablice translacji).
 
 5. Grupa początkująca zabiera się za projekt [[Saper]]
 
