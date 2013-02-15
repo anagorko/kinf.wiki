@@ -6,6 +6,8 @@
 
 [[Jak robić wcięcia?|Jak robic wciecia?]]
 
+[[Gdzie zapisywać rozwiązania?|Gdzie zapisywac rozwiazania?]]
+
 ## Linux
 
 [[Jak zmienić rozdzielczość?]]
