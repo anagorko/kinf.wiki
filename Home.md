@@ -1,4 +1,4 @@
-## [[Kącik Olimpijski]]
+## [[Kącik Olimpijski|Kacik Olimpijski]]
 
   Trening przed [Olimpiadą Informatyczną](http://www.oig.edu.pl).
 
