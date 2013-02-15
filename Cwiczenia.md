@@ -233,7 +233,7 @@ Jak w ćwiczeniu 2, ale powinieneś uzyskać wartości
 
 Prototyp funkcji:
 ```c++
-int avg(int a, int b);
+double avg(double a, double b);
 ```
 
 2. Napisz funkcję obliczającą mniejszą z dwóch danych liczb.
