@@ -10,7 +10,7 @@
 
   Tematy omawiane na zajęciach.
 
-## [[Ćwiczenia]]
+## [Ćwiczenia|Cwiczenia]]
 
 Proste zadania, które każdy po zapoznaniu się z tematem musi rozwiązać.
 
@@ -22,7 +22,7 @@ Zadania dla uczestników kółka, zazwyczaj robione podczas zajęć.
 
 Zadania bardziej czasochłonne, zazwyczaj do wykonania w domu.
 
-## [[Zajęcia]]
+## [Zajęcia|Zajecia]]
 
   Tematy, zadania i projekty omawiane na kolejnych zajęciach.
 
