@@ -2,9 +2,15 @@
 
   ... czyli przepisy, jak rozwiązać najczęściej pojawiające się problemy.
 
+## Nasze ustalenia
+
+[[Jak robić wcięcia?|Jak robic wciecia?]]
+
 ## Linux
 
 [[Jak zmienić rozdzielczość?]]
+
+[[Jak używać gita?|Jak uzywac gita?]]
 
 ## Podstawy
 
