@@ -1,0 +1,3 @@
+Poleceniem:
+
+$git pull
