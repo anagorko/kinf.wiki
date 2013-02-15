@@ -62,15 +62,15 @@ Czy w układzie binarnym działa odejmowanie pisemne? Jak?
 
 5. Bajtuś bawi się trzema patyczkami w ten sposób, że chce ułożyć z nich
 
-a) trójkąt,
+  a) trójkąt,
 
-b) trójkąt równoboczny,
+  b) trójkąt równoboczny,
 
-c) trójkąt równoramienny,
+  c) trójkąt równoramienny,
 
-d) trójkąt prostokątny.
+  d) trójkąt prostokątny.
 
-Sprawdź, czy mu się to uda. Wczytaj trzy liczby, odpowiadające długościom patyczków, i wypisz, czy można zbudować z nich a) trójkąt, b) trójkąt równoboczny, c) trójkąt równoramienny, d) trójkąt prostokątny.
+  Sprawdź, czy mu się to uda. Wczytaj trzy liczby, odpowiadające długościom patyczków, i wypisz, czy można zbudować z nich a) trójkąt, b) trójkąt równoboczny, c) trójkąt równoramienny, d) trójkąt prostokątny.
 
 6. Zbadaj, jaka jest ostatnia cyfra liczby 3^N. (Liczbę N - wczytujemy ze standardowego wejścia.)
 
@@ -87,32 +87,6 @@ Sprawdź, czy mu się to uda. Wczytaj trzy liczby, odpowiadające długościom p
 ### Napisy
 
 ### Tablice
-
-#### Kostki
-
-Wczytaj ciąg wyników rzutu kostką z klawiatury. Ciąg zakończony jest liczbą 0. Wypisz na ekranie ile razy wypadło jedno oczko, ile razy dwa oczka itd. 
-
-Zmodyfikuj program tak, by wyświetlił wykres słupkowy obrazujący ile razy wypadł każdy z wyników.
-
-a) Wyświetl słupki poziomo.
-
-b*) Wyświetl słupki pionowo.
-
-#### Inicjalizacja
-
-Na podstawie http://zso6.awardspace.com/tablice.doc
-
-Napisz program wypełniający tablicę n liczb t[0] ... t[n-1] wartościami:
-
-a)  od 0 do n-1
-
-b) od 7 do n+6
-
-c) ciągiem 4, 8, 12, 16, ...
-
-d) ciągiem 1, 2, 4, 8, 16, ...
-
-e) 4,5,6,....,n+3
 
 #### Na wspak
 
