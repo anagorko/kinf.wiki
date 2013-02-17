@@ -4,6 +4,8 @@
 
 ## Nasze ustalenia
 
+[[Jak wrzucać pliki do repozytorium?]]
+
 [[Jak robić wcięcia?|Jak robic wciecia?]]
 
 [[Gdzie zapisywać rozwiązania?|Gdzie zapisywac rozwiazania?]]
