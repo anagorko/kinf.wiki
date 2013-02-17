@@ -1,17 +1,17 @@
 Pliki wrzucamy sekwencją komend:
 
-$  git add <nazwa pliku>
+> $  git add <nazwa pliku>
 
   (dodanie pliku do najbliżeszego commit-a)
 
-$ git commit -m '…opis co jest commitowane…'
+> $ git commit -m '…opis co jest commitowane…'
 
-$ git push
+> $ git push
 
 -----
 
   Komenda
 
-$ git pull
+> $ git pull
 
   ściąga zmiany poczynione w międzyczasie przez innych.
