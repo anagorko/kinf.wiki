@@ -7,7 +7,7 @@ $  git add <nazwa pliku>
 $ git commit -m '…opis co jest commitowane…'
 $ git push
 
--
+--
 
   Komenda
 
