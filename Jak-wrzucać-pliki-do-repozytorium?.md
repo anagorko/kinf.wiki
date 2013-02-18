@@ -5,6 +5,7 @@ Pliki wrzucamy sekwencją komend:
   (dodanie pliku do najbliżeszego commit-a)
 
 > $ git commit -m '…opis co jest commitowane…'
+
 > $ git push
 
 ---
