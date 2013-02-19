@@ -1,4 +1,4 @@
-> $ git mv <stary plik> <nowy plik>
+> $ git mv 'stary plik' 'nowy plik'
 
 np.
 
