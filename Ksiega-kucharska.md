@@ -12,6 +12,8 @@
 
 [[Gdzie zapisywać rozwiązania?|Gdzie zapisywac rozwiazania?]]
 
+[[Jak można sklonować repozytorium?|Jak mozna sklonowac repozytorium?]]
+
 ## Linux
 
 [[Jak zmienić rozdzielczość?]]
