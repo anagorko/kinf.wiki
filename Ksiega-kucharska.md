@@ -4,6 +4,8 @@
 
 ## Nasze ustalenia
 
+[[Jak przenosić pliki umieszczone w repozytorium?]]
+
 [[Jak wrzucać pliki do repozytorium?]]
 
 [[Jak robić wcięcia?|Jak robic wciecia?]]
