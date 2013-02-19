@@ -16,13 +16,13 @@
 
 [[Jak dodać zmiany do własnej kopii repozytorium?|Jak dodac zmiany do wlasnej kopii repozytorium?]]
 
-## Linux
-
-[[Jak zmienić rozdzielczość?]]
-
 [[Jak opublikować swoje zmiany na serwerze?|Jak opublikowac swoje zmiany na serwerze?]]
 
 [[Jak pobrać zmiany poczynione przez innych?|Jak pobrac zmiany poczynione przez innych?]]
+
+## Linux
+
+[[Jak zmienić rozdzielczość?]]
 
 ## Podstawy
 
