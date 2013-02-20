@@ -1,0 +1,3 @@
+```c++
+fprintf(stderr, "tekst");
+```
