@@ -68,7 +68,7 @@
 
 ## Allegro 5
 
-[[Jak wyświetlać napisy?|Jak wyswietlac napisy? [ Allegro 5 ]]]
+[[Jak wyświetlać napisy?|Jak wyswietlac napisy? ( Allegro 5 )]]
 
 [[jak kompilowac ?]]
 
