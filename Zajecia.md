@@ -1,3 +1,9 @@
+## 21.02.2013: Tablice dwuwymiarowe
+
+1. Grupa zaawansowana: funkcje i [[ćwiczenia z funkcji|Cwiczenia]] oraz [[Kącik Olimpijski|Kacik Olimpijski]].
+
+2. Grupa początkująca zabiera się za projekt [[Saper]].
+
 ## 15.02.2013: Tablice - napisy i tablice dwuwymiarowe
 
 1. Code review: https://github.com/anagorko/kinf/blob/master/allegro4/sokoban/sokoban.cpp.
@@ -7,10 +13,6 @@
 3. Grupa zaawansowana zabiera się za [[Kącik Olimpijski|Kacik Olimpijski]].
 
 4. Z grupą początkującą rozwiązujemy zadanie [[WERSALIKI]] (na tablicy), następnie w parach implementujecie ostatnie z rozwiązań (tablice translacji).
-
-5. Grupa początkująca zabiera się za projekt [[Saper]].
-
-6. Z grupą zaawansowaną omawiamy funkcje i rozwiązujemy [[ćwiczenia z funkcji|Cwiczenia]].
 
 ## 01.02.2013: Tablice - wprowadzenie
 
