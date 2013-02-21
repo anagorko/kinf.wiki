@@ -227,42 +227,42 @@ Jak w ćwiczeniu 2, ale powinieneś uzyskać wartości
 21 22 23 24 25
 ```
 
-### Funkcje
+## Funkcje
 
 1. Napisz funkcję obliczającą średnią arytmetyczną dwóch liczb.
 
-Prototyp funkcji:
-```c++
-double avg(double a, double b);
-```
+  Prototyp funkcji:
+  ```c++
+  double avg(double a, double b);
+  ```
 
 2. Napisz funkcję obliczającą mniejszą z dwóch danych liczb.
 
-Prototyp funkcji:
-```c++
-int min(int a, int b);
-```
+  Prototyp funkcji:
+  ```c++
+  int min(int a, int b);
+  ```
 
 3. Napisz funkcję obliczającą n-ty wyraz ciągu Fibonacciego.
 
-Prototyp funkcji:
-```c++
-int fibonacci(int n);
-```
+  Prototyp funkcji:
+  ```c++
+  int fibonacci(int n);
+  ```
 
 4. Napisz funkcję odwracającą napis.
 
-Prototyp funkcji:
-```c++
-string reverse(string s);
-```
+  Prototyp funkcji:
+  ```c++
+  string reverse(string s);
+  ```
 
 5. Napisz funkcję robiącą to samo, ale w miejscu.
 
-Prototyp funkcji:
-```c++
-void reverse(string &s);
-```
+  Prototyp funkcji:
+  ```c++
+  void reverse(string &s);
+  ```
 
 ### Napisy
 
