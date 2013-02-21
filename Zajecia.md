@@ -1,6 +1,6 @@
 ## 21.02.2013: Tablice dwuwymiarowe
 
-1. Grupa zaawansowana: funkcje i [[ćwiczenia z funkcji|Cwiczenia]] oraz [[Kącik Olimpijski|Kacik Olimpijski]].
+1. Grupa zaawansowana: funkcje i [[ćwiczenia z funkcji|Cwiczenia#Funkcje]] oraz [[Kącik Olimpijski|Kacik Olimpijski]].
 
 2. Grupa początkująca zabiera się za projekt [[Saper]].
 
