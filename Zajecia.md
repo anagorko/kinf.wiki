@@ -2,7 +2,7 @@
 
 1. Grupa zaawansowana: funkcje i [[ćwiczenia z funkcji|Cwiczenia#Funkcje]] oraz [[Kącik Olimpijski|Kacik Olimpijski]].
 
-2. Grupa początkująca: jeżeli nie umieściłeś jeszcze w repozytorium swojego rozwiązania zadania [[WERSALIKI]], zrobisz to teraz (w katalogu **zajecia/<Twój login>/**).
+2. Grupa początkująca: jeżeli nie umieściłeś jeszcze w repozytorium swojego rozwiązania zadania [[WERSALIKI]], zrobisz to teraz (w katalogu **zajecia/(Twój login)/**).
 
 3. Rozwiązujemy zadanie [[uʍop ǝpısdn|Upside down (upside.cpp)]]. Kod źródłowy rozwiązania umieść w repozytorium w odpowiednim miejscu.
 
