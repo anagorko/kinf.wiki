@@ -2,15 +2,7 @@
 
   ... czyli przepisy, jak rozwiązać najczęściej pojawiające się problemy.
 
-## Nasze ustalenia
-
-[[Jak przenosić pliki umieszczone w repozytorium?]]
-
-[[Jak wrzucać pliki do repozytorium?]]
-
-[[Jak robić wcięcia?|Jak robic wciecia?]]
-
-[[Gdzie zapisywać rozwiązania?|Gdzie zapisywac rozwiazania?]]
+## GIT
 
 [[Jak można sklonować repozytorium?|Jak mozna sklonowac repozytorium?]]
 
@@ -19,6 +11,16 @@
 [[Jak opublikować swoje zmiany na serwerze?|Jak opublikowac swoje zmiany na serwerze?]]
 
 [[Jak pobrać zmiany poczynione przez innych?|Jak pobrac zmiany poczynione przez innych?]]
+
+[[Jak przenosić pliki umieszczone w repozytorium?]]
+
+[[Jak wrzucać pliki do repozytorium?]]
+
+## Nasze ustalenia
+
+[[Jak robić wcięcia?|Jak robic wciecia?]]
+
+[[Gdzie zapisywać rozwiązania?|Gdzie zapisywac rozwiazania?]]
 
 ## Linux
 
