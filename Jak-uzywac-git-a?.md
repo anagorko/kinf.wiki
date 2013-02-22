@@ -2,10 +2,10 @@ Pamiętaj o ustawieniu swojego adresu email:
 
 ```
 git config --global user.email "me@here.com"
-# Set a new email
+# Ustawia adres email (globalnie dla wszystkich repozytoriów na danym komputerze)
 
 git config --global user.email
-# Verify the setting
+# Wyświetla ustawiony adres email
 # me@here.com
 ```
 
