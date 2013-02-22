@@ -2,7 +2,7 @@ Tak dodajemy!
 
 Po prostu zapisujemy to co chcemy żeby było zapisane w odpowiednim podfolderze katalogu "kinf"
 
-Tak zapisyjemy!
+Tak zapisujemy!
 
 >$git add "nazwa pliku"
 

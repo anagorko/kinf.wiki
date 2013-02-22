@@ -2,9 +2,17 @@
 
 1. Grupa zaawansowana: funkcje i [[ćwiczenia z funkcji|Cwiczenia#Funkcje]] oraz [[Kącik Olimpijski|Kacik Olimpijski]].
 
-2. Grupa początkująca zabiera się za projekt [[Saper]].
+2. Grupa początkująca: jeżeli nie umieściłeś jeszcze w repozytorium swojego rozwiązania zadania [[WERSALIKI]], zrób to teraz (w katalogu **zajecia/(Twój login)/**).
 
-## 15.02.2013: Tablice - napisy i tablice dwuwymiarowe
+  Pomocą służy strona [[jak używać git-a?|jak uzywac git-a?]] z naszego wiki.
+
+3. Rozwiążemy zadanie [[uʍop ǝpısdn|Zadanie: upside down (upside.cpp)]].
+
+  Kod źródłowy rozwiązania umieść w repozytorium w odpowiednim katalogu.
+
+4. Jeżeli sprawnie uwiniemy się z powyższymi zadaniami, to pokażę Wam zastosowanie tablic dwuwymiarowych (**Allegro 5**) - zadanie [[arena|Zadanie: arena (arena.cpp)]].
+
+## 15.02.2013: Tablice - napisy
 
 1. Code review: https://github.com/anagorko/kinf/blob/master/allegro4/sokoban/sokoban.cpp.
 
