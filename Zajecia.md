@@ -4,7 +4,7 @@
 
 2. Grupa początkująca: jeżeli nie umieściłeś jeszcze w repozytorium swojego rozwiązania zadania [[WERSALIKI]], zrobisz to teraz (w katalogu **zajecia/(Twój login)/**).
 
-3. Rozwiązujemy zadanie [[uʍop ǝpısdn|Zadanie: upside down (upside.cpp)]]. Kod źródłowy rozwiązania umieść w repozytorium w odpowiednim miejscu.
+3. Rozwiązujemy zadanie [[uʍop ǝpısdn|Zadanie: upside down (upside.cpp)]]. Kod źródłowy rozwiązania umieść w repozytorium w odpowiednim katalogu.
 
 4. Zastosowania tablic dwuwymiarowych - zadanie [[arena|Zadanie: arena (arena.cpp)]].
 
