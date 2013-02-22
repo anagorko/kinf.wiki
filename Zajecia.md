@@ -6,7 +6,7 @@
 
 3. Rozwiązujemy zadanie [[uʍop ǝpısdn|Zadanie: upside down (upside.cpp)]]. Kod źródłowy rozwiązania umieść w repozytorium w odpowiednim miejscu.
 
-4. Zastosowania tablic dwuwymiarowych - [[Zadanie: arena (arena.cpp)]].
+4. Zastosowania tablic dwuwymiarowych - zadanie [[arena|Zadanie: arena (arena.cpp)]].
 
 ## 15.02.2013: Tablice - napisy
 
