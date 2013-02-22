@@ -1,0 +1,1 @@
+&copy; 2013 Kółko Informatyczne Szkoły Żagle. Materiały zamieszczone na tej stronie objęte są licencją [[Creative Commons-BY-NC-ND|http://pl.wikipedia.org/wiki/Licencje_Creative_Commons]].
