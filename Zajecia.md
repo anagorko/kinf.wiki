@@ -2,11 +2,15 @@
 
 1. Grupa zaawansowana: funkcje i [[ćwiczenia z funkcji|Cwiczenia#Funkcje]] oraz [[Kącik Olimpijski|Kacik Olimpijski]].
 
-2. Grupa początkująca: jeżeli nie umieściłeś jeszcze w repozytorium swojego rozwiązania zadania [[WERSALIKI]], zrobisz to teraz (w katalogu **zajecia/(Twój login)/**).
+2. Grupa początkująca: jeżeli nie umieściłeś jeszcze w repozytorium swojego rozwiązania zadania [[WERSALIKI]], zrób to teraz (w katalogu **zajecia/(Twój login)/**).
 
-3. Rozwiązujemy zadanie [[uʍop ǝpısdn|Zadanie: upside down (upside.cpp)]]. Kod źródłowy rozwiązania umieść w repozytorium w odpowiednim katalogu.
+  Pomocą służy strona [[jak używać git-a?|jak uzywac git-a?]] z naszego wiki.
 
-4. Zastosowania tablic dwuwymiarowych - zadanie [[arena|Zadanie: arena (arena.cpp)]].
+3. Rozwiążemy zadanie [[uʍop ǝpısdn|Zadanie: upside down (upside.cpp)]].
+
+  Kod źródłowy rozwiązania umieść w repozytorium w odpowiednim katalogu.
+
+4. Jeżeli sprawnie uwiniemy się z powyższymi zadaniami, to pokażę Wam zastosowanie tablic dwuwymiarowych (**Allegro 5**) - zadanie [[arena|Zadanie: arena (arena.cpp)]].
 
 ## 15.02.2013: Tablice - napisy
 
