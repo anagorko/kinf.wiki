@@ -10,7 +10,9 @@
 
   Kod źródłowy rozwiązania umieść w repozytorium w odpowiednim katalogu.
 
-4. Jeżeli sprawnie uwiniemy się z powyższymi zadaniami, to pokażę Wam zastosowanie tablic dwuwymiarowych (**Allegro 5**) - zadanie [[arena|Zadanie: arena (arena.cpp)]].
+4. Zadanie [[dysleksja|http://main.edu.pl/pl/archive/pa/2007/dys]] z konkursu "Potyczki Algorytmiczne".
+
+5. Jeżeli sprawnie uwiniemy się z powyższymi zadaniami, to pokażę Wam zastosowanie tablic dwuwymiarowych (**Allegro 5**) - zadanie [[arena|Zadanie: arena (arena.cpp)]].
 
 ## 15.02.2013: Tablice - napisy
 
