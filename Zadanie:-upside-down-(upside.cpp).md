@@ -6,3 +6,4 @@ Napisz program obracający tekst ıɯɐbou ʎɹób op.
 
 Uwaga! Najpierw wyjaśnij działanie programu [[unicode.cpp|https://github.com/anagorko/kinf/blob/master/podstawy/string/unicode.cpp]]
 
+Zastanów się, czy w rozwiązaniu nie powinieneś użyć metody z instrukcją switch.
