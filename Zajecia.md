@@ -4,9 +4,9 @@
 
 2. Grupa początkująca: jeżeli nie umieściłeś jeszcze w repozytorium swojego rozwiązania zadania [[WERSALIKI]], zrobisz to teraz (w katalogu **zajecia/(Twój login)/**).
 
-3. Rozwiązujemy zadanie [[uʍop ǝpısdn|Upside down (upside.cpp)]]. Kod źródłowy rozwiązania umieść w repozytorium w odpowiednim miejscu.
+3. Rozwiązujemy zadanie [[uʍop ǝpısdn|Zadanie: upside down (upside.cpp)]]. Kod źródłowy rozwiązania umieść w repozytorium w odpowiednim miejscu.
 
-4. Zastosowania tablic dwuwymiarowych - [[Arena]].
+4. Zastosowania tablic dwuwymiarowych - [[Zadanie: arena (arena.cpp)]].
 
 ## 15.02.2013: Tablice - napisy
 
