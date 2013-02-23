@@ -1,4 +1,8 @@
-## 21.02.2013: Tablice dwuwymiarowe
+## 28.02.2013: Tablice dwuwymiarowe / algorytm Euklidesa
+
+1. Grupa zaawansowana: [[Algorytm Euklidesa]] (ćwiczenia proszę wykonać na kartce).
+
+## 21.02.2013: Tablice dwuwymiarowe / funkcje
 
 1. Grupa zaawansowana: funkcje i [[ćwiczenia z funkcji|Cwiczenia#Funkcje]] oraz [[Kącik Olimpijski|Kacik Olimpijski]].
 
