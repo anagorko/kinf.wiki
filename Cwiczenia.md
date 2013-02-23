@@ -264,6 +264,15 @@ Jak w ćwiczeniu 2, ale powinieneś uzyskać wartości
   void reverse(string &s);
   ```
 
+6. Napisz funkcję zamieniającą wartości zmiennych typu char miejscami.
+
+  Prototyp funkcji:
+  ```c++
+  void swap(char &a, char &b);
+  ```
+
+  Następnie przepisz funkcję z ćwiczenia 5 tak, by korzystała z funkcji swap.
+
 ### Napisy
 
 ### Złożone typy danych
