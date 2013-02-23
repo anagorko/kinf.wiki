@@ -273,6 +273,20 @@ Jak w ćwiczeniu 2, ale powinieneś uzyskać wartości
 
   Następnie przepisz funkcję z ćwiczenia 5 tak, by korzystała z funkcji swap.
 
+7. Napisz funkcję sprawdzającą, czy dana liczba jest kwadratem liczby całkowitej.
+
+  Prototyp funkcji:
+  ```c++
+  bool is_square(int n);
+  ```
+
+8. Napisz funkcję sprawdzającą, czy dana liczba jest liczbą pierwszą.
+
+  Prototyp funkcji:
+  ```c++
+  bool is_prime(int n);
+  ```
+
 ### Napisy
 
 ### Złożone typy danych
