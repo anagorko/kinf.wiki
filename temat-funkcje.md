@@ -1,4 +1,4 @@
-# Funkcje
+# Temat: funkcje
 
 Utworzymy strukturę danych reprezentującą liczby wymierne i napiszemy funkcje mnożące, dodające i odwracające te liczby.
 
