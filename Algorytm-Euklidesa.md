@@ -1,3 +1,5 @@
+# Algorytm Euklidesa
+
 Niech NWD(a,b) oznacza największy wspólny dzielnik liczb a i b.
 
 Zauważmy, że
