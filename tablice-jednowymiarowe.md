@@ -16,7 +16,7 @@ Napisz program wypełniający tablicę `n` liczb `t[0] ... t[n-1]` wartościami:
 
 (na podstawie http://zso6.awardspace.com/tablice.doc)
 
-Rozwiązanie zapisz w pliku `inicjalizacja.cpp`.
+**Rozwiązanie** zapisz w pliku `inicjalizacja.cpp`.
 
 ## Kostki
 
