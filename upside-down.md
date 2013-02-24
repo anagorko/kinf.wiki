@@ -1,3 +1,5 @@
+## Zadanie: uʍop ǝpısdn
+
 Napisz program obracający tekst ıɯɐbou ʎɹób op.
 
 [[http://stackoverflow.com/questions/2995340/how-does-uwop-episdn-text-work]]
