@@ -1,3 +1,5 @@
+# Kącik Olimpijski
+
 ## [Gumka do mazania](http://main.edu.pl/pl/user.phtml?op=showtask&task=gum&con=OIG6), VI OIG III Etap
 
 Trudność: 5. Malejący ciąg maksimów globalnych, porządek leksykograficzny.
