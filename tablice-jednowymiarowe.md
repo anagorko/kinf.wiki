@@ -2,19 +2,21 @@
 
 ## Inicjalizacja
 
-Napisz program wypełniający tablicę n liczb t[0] ... t[n-1] wartościami:
+Napisz program wypełniający tablicę `n` liczb `t[0] ... t[n-1]` wartościami:
 
-  a) od 0 do n-1
+  a) od `0` do `n-1`
 
-  b) od 7 do n+6
+  b) od `7` do `n+6`
 
-  c) ciągiem 4, 8, 12, 16, ...
+  c) ciągiem `4, 8, 12, 16, ...`
 
-  d) ciągiem 1, 2, 4, 8, 16, ...
+  d) ciągiem `1, 2, 4, 8, 16, ...`
 
-  e) 4,5,6,....,n+3
+  e) ciągiem `4,5,6, ..., n+3`
 
 (na podstawie http://zso6.awardspace.com/tablice.doc)
+
+Rozwiązanie zapisz w pliku `inicjalizacja.cpp`.
 
 ## Kostki
 
