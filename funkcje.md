@@ -1,3 +1,5 @@
+# Funkcje
+
 Utworzymy strukturę danych reprezentującą liczby wymierne i napiszemy funkcje mnożące, dodające i odwracające te liczby.
 
 Liczbę wymierną reprezentować będziemy za pomocą następującej struktury
