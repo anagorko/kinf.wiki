@@ -3,6 +3,10 @@ KInf
 
 [[emblem.png]]
 
-[[Księga kucharska|Ksiega kucharska]]
+[[Hall of Fame]]
+
+[[Zadania domowe]]
 
 [[Zajęcia|Zajecia]]
+
+[[Księga kucharska|Ksiega kucharska]]
