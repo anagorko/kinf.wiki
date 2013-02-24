@@ -1,3 +1,9 @@
+# Kółko Informatyczne Szkoły Żagle
+
+## [[Hall of Fame]]
+
+  Tabela wyników.
+
 ## [[Kącik Olimpijski|Kacik Olimpijski]]
 
   Trening przed [Olimpiadą Informatyczną](http://www.oig.edu.pl).
