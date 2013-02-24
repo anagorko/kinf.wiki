@@ -2,7 +2,7 @@
 #include <iostream>
 int main()
 {
-   std::cout << "Witaj na pokladzie!/n";
+   std::cout << "Witaj na pokladzie!\n";
 }
 ```
 
@@ -13,6 +13,6 @@ Bądź:
 using namespace std;
 int main()
 {
-   cout << "Witaj na pokladzie!/n";
+   cout << "Witaj na pokladzie!\n";
 }
 ```
