@@ -1,6 +1,6 @@
 # Zadania domowe
 
-Wszystkie ćwiczenia i zadania przerobione _podczas zajęć_ są równocześnie _zadaniami domowymi_ dla tych, którzy nie zdążyli bądź nie byli na zajęciach.
+Wszystkie ćwiczenia i zadania przerobione [[podczas zajęć|zajecia]] są równocześnie _zadaniami domowymi_ dla tych, którzy nie zdążyli bądź nie byli na zajęciach.
 
 ## 22 lutego 2013
 
