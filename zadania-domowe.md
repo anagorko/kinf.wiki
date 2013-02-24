@@ -8,6 +8,8 @@ Zaliczenia zadań [[w tablicy wyników|hall of fame]]. Jeżeli nie zaliczyłem z
 
 Zadania [[uʍop ǝpısdn|upside down]], [[dysleksja|http://main.edu.pl/pl/archive/pa/2007/dys]]. Rozwiązanie zadania _dysleksja_ proszę umieścić w swoim katalogu i wysłać do oceny w serwisie [[main|http://main.edu.pl/pl/archive/pa/2007/dys]].
 
+Grupa zaawansowana: [[ćwiczenia 1-5 z funkcji|cwiczenia funkcje]].
+
 ## 15 lutego 2013
 
 Zadanie [[WERSALIKI|wersaliki]].
