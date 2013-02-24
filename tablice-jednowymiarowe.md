@@ -20,7 +20,7 @@ Napisz program wypełniający tablicę `n` liczb `t[0] ... t[n-1]` wartościami:
 
 ## Kostki
 
-Wczytaj ciąg wyników rzutu kostką z klawiatury. Ciąg zakończony jest liczbą 0. Wypisz na ekranie ile razy wypadło jedno oczko, ile razy dwa oczka itd.
+Wczytaj ciąg wyników rzutu kostką z klawiatury. Ciąg zakończony jest liczbą `0`. Wypisz na ekranie ile razy wypadło jedno oczko, ile razy dwa oczka itd.
 
 Zmodyfikuj program tak, by wyświetlił wykres słupkowy obrazujący ile razy wypadł każdy z wyników.
 
@@ -28,9 +28,11 @@ a) Wyświetl słupki poziomo.
 
 b*) Wyświetl słupki pionowo.
 
+**Rozwiązania** zapisz w plikach `koski_a.cpp` i `koski_b.cpp`.
+
 ## Na wspak
 
-Napisz program, który odczytuje 20 liczb a następnie wyświetla je w odwrotnej kolejności.
+Napisz program, który odczytuje `20` liczb a następnie wyświetla je w odwrotnej kolejności.
 
 ```
 1 7 5 4 3 2 1 5 6 8 9 1 2 1 7 8 5 3 2 2
@@ -38,15 +40,19 @@ Napisz program, który odczytuje 20 liczb a następnie wyświetla je w odwrotnej
 2 2 3 5 8 7 1 2 1 9 8 6 5 1 2 3 4 5 7 1
 ```
 
+**Rozwiązanie** zapisz w pliku `na_wspak.cpp`.
+
 ## Parzyste przodem
 
-Napisz program, który odczytuje 20 liczb, po czym wyświetla je w zmienionej kolejności: najpierw parzyste, potem nieparzyste.
+Napisz program, który odczytuje `20` liczb, po czym wyświetla je w zmienionej kolejności: najpierw parzyste, potem nieparzyste.
 
 ```
 1 7 5 4 3 2 1 5 6 8 9 1 2 1 7 8 5 3 2 2
 
 4 2 6 8 2 8 2 2 1 7 5 3 1 5 9 1 1 7 5 3
 ```
+
+**Rozwiązanie** zapisz w pliku `parzyste_przodem.cpp`.
 
 ## Pancake Glutton
 
@@ -76,10 +82,16 @@ Ile zjadła osoba nr 10? 5
 Najwięcej naleśników zjadły osoby nr 3, 6, 7, 10.
 ```
 
+**Rozwiązanie** zapisz w pliku `pancake_glutton.cpp`.
+
 ## Na przemian
 
 http://main.edu.pl/pl/user.phtml?op=showtask&task=nap&con=PAS
 
+**Rozwiązanie** wyślij do oceny w serwisie `main` i zapisz w pliku `na_przemian.cpp`.
+
 ## Sumy częściowe
 
 http://main.edu.pl/pl/user.phtml?op=showtask&task=scz&con=PAS
+
+**Rozwiązanie** wyślij do oceny w serwisie `main` i zapisz w pliku `sumy_czesciowe.cpp`.
