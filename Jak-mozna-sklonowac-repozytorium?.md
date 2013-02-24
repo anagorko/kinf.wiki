@@ -1,3 +1,3 @@
 Poleceniem:
 
-$git clone https://github.com/anagorko/kinf.git
+>$ git clone https://github.com/anagorko/kinf.git
