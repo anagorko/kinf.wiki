@@ -10,7 +10,7 @@
 
 ### [[Tablice]]
 
-### [[Funkcje|temat - funkcje]]
+### [[Funkcje|temat-funkcje]]
 
 ### [[Złożone typy danych|Struktury]]
 
