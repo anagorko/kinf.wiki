@@ -2,6 +2,8 @@
 
 Wszystkie ćwiczenia i zadania przerobione [[podczas zajęć|zajecia]] są równocześnie _zadaniami domowymi_ dla tych, którzy nie zdążyli bądź nie byli na zajęciach.
 
+Zaliczenia zadań [[w tablicy wyników|hall of fame]]. Jeżeli nie zaliczyłem zadania, które rozwiązałeś, zgłoś to.
+
 ## 22 lutego 2013
 
 Zadania [[uʍop ǝpısdn|upside down]], [[dysleksja|http://main.edu.pl/pl/archive/pa/2007/dys]]. Rozwiązanie zadania _dysleksja_ proszę umieścić w swoim katalogu i wysłać do oceny w serwisie [[main|http://main.edu.pl/pl/archive/pa/2007/dys]].
