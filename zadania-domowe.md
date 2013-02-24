@@ -2,9 +2,15 @@
 
 Wszystkie ćwiczenia i zadania przerobione _podczas zajęć_ są równocześnie _zadaniami domowymi_ dla tych, którzy nie zdążyli bądź nie byli na zajęciach.
 
+## 22 lutego 2013
+
+Zadanie [[uʍop ǝpısdn|upside down]], [[dysleksja|http://main.edu.pl/pl/archive/pa/2007/dys]].
+
 ## 15 lutego 2013
 
 Zadanie [[WERSALIKI|wersaliki]].
+
+Grupa zaawansowana dodatkowo zadanie [[wieżyczki|kacik olimpijski]].
 
 ## 1 lutego 2013
 
