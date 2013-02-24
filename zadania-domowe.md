@@ -4,7 +4,7 @@ Wszystkie ćwiczenia i zadania przerobione _podczas zajęć_ są równocześnie 
 
 ## 22 lutego 2013
 
-Zadanie [[uʍop ǝpısdn|upside down]], [[dysleksja|http://main.edu.pl/pl/archive/pa/2007/dys]].
+Zadania [[uʍop ǝpısdn|upside down]], [[dysleksja|http://main.edu.pl/pl/archive/pa/2007/dys]].
 
 ## 15 lutego 2013
 
