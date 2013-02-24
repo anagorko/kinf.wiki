@@ -10,7 +10,7 @@ Zadania [[uʍop ǝpısdn|upside down]], [[dysleksja|http://main.edu.pl/pl/archiv
 
 Zadanie [[WERSALIKI|wersaliki]].
 
-Grupa zaawansowana dodatkowo zadanie [[wieżyczki|kacik olimpijski]].
+Grupa zaawansowana dodatkowo zadanie [[wieżyczki|kacik olimpijski#WieÅ¼yczki,-IV-OIG,-I-Etap]].
 
 ## 1 lutego 2013
 
