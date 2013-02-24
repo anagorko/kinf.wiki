@@ -11,3 +11,7 @@ Rozwiązania zadań zamieszczaj proszę w repozytorium w katalogu zajęcia/(Twó
 [[Zadanie: tablica kodów ASCII (ascii.cpp)]]
 
 [[Zadanie: generator sloganów (slogany.cpp)]]
+
+[[Zadanie: uʍop ǝpısdn (upside.cpp)|upside down]]
+
+[[Zadanie: WERSALIKI (wersaliki.cpp)|wersaliki]]
