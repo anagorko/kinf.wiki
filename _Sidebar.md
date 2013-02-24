@@ -3,6 +3,8 @@ KInf
 
 [[emblem.png]]
 
+[[Wymagania]]
+
 [[Hall of Fame]]
 
 [[Zadania domowe]]
