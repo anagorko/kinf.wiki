@@ -24,6 +24,6 @@
 
 1. [[Funkcje|cwiczenia funkcje]]
 
-### Napisy
+## Złożone typy danych
 
-### Złożone typy danych
+1. [[Struktury|cwiczenia struktury]]
