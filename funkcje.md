@@ -64,6 +64,8 @@ Nadszedł teraz czas, by _zaimplementować_ zadeklarowane wyżej funkcje. Algory
 
 4. Co to jest 0/0?
 
+5. Jak reprezentujemy liczby ujemne? Ujemny licznik? Ujemny mianownik? Czy dopuszczamy, by licznik i mianownik był ujemny?
+
 Nie można udzielić jednoznacznej odpowiedzi na te pytania - każde rozwiązanie ma i wady i zalety. To, jakich odpowiedzi udzielimy, jest kwestią wyboru. Byle wybierać konsekwentnie!
 
 W poniższej implementacji zgodnie z regułą KISS odpowiemy tak:
@@ -72,6 +74,67 @@ W poniższej implementacji zgodnie z regułą KISS odpowiemy tak:
 
 2. Ułamek, którego licznik jest równy zero reprezentuje zero.
 
-3. Dopuszczamy, choć nie nadajemy temu przypadkowi żadnej semantyki.
+3. Dopuszczamy, choć nie nadajemy temu przypadkowi żadnej semantyki. I tak nie mamy możliwości zabronienia inicjalizacji mianownika wartością 0. Mielibyśmy taką możliwość, gdybyśmy użyli klas.
 
 4. Patrz punkt 2.
+
+5. Wszystko nam jedno.
+
+Implementacja funkcji mnożącej liczby wymierne _p_ i _q_.
+
+```c++
+wymierna iloczyn(wymierna p, wymierna q)
+{
+    wymierna r;
+
+    r.l = p.l * q.l;
+    r.m = p.m * q.m;
+
+    return r;
+}
+```
+
+**Ćwiczenie.** Zaimplementuj w podobny sposób pozostałe funkcje. Rozwiązanie umieść w pliku wymierne.cpp w swoim katalogu. Funkcja main() powinna wyglądać tak
+
+```c++
+int main()
+{
+	wymierna p = { 1, 2 };
+ 	wymierna q = { 1, 3 };
+     
+  	wymierna a = suma(suma(p,q), iloczyn(p,q)); // obliczamy 1/2 + 1/3 + 1/2*1/3
+  
+  	cout << a.l << "/" << a.m << endl;
+
+  	wymierna dwa = { 2, 1 };
+  	
+  	a = iloczyn(dwa, odwrotna(suma(odwrotna(p), odwrotna(q)))); // obliczamy średnią harmoniczną p i q
+  
+  	cout << a.l << "/" << a.m << endl;
+         
+  	return 0;
+}
+```
+
+## Zadanie
+
+Napisz funkcję sprowadzającą daną liczbę do postaci ułamka nieskracalnego. Prototyp funkcji:
+
+```c++
+wymierna skroc(wymierna p);
+```
+
+Napisz też funkcję wyświetlającą liczbę na ekranie w postaci l/m. Prototyp funkcji:
+
+```c++
+void wypisz(wymierna p);
+```
+
+Przetestuj tę funkcję wykonując instrukcje
+
+```c++
+wymierna p = {1,2};
+wymierna q = {1,3};
+
+wypisz(skroc(suma(suma(p,q), iloczyn(p,q))));
+```
