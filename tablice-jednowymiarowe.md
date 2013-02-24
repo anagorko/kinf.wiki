@@ -14,7 +14,7 @@ Napisz program wypełniający tablicę n liczb t[0] ... t[n-1] wartościami:
 
   e) 4,5,6,....,n+3
 
-(Na podstawie http://zso6.awardspace.com/tablice.doc.)
+(na podstawie http://zso6.awardspace.com/tablice.doc)
 
 ## Kostki
 
