@@ -1,6 +1,6 @@
 Rozwiązania zadań zamieszczaj proszę w repozytorium w katalogu zajęcia/(Twój login). Niektóre zadania wykraczają poza to, co dotychczas przerobiliśmy na zajęciach.
 
-[[Zadanie: alfabetyczny spis liczb (spisliczb.cpp)]]
+[[Zadanie: alfabetyczny spis liczb (spisliczb.cpp)|zadanie alfabetyczny spis liczb]]
 
 [[Zadanie: kwadraty i sześciany (kwsz.cpp)]]
 
