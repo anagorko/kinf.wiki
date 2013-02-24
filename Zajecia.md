@@ -4,7 +4,7 @@
 
 ## 21.02.2013: Tablice dwuwymiarowe / funkcje
 
-1. Grupa zaawansowana: funkcje i [[ćwiczenia z funkcji|Cwiczenia#Funkcje]] oraz [[Kącik Olimpijski|Kacik Olimpijski]].
+1. Grupa zaawansowana: funkcje i [[ćwiczenia 1-5 z funkcji|Cwiczenia#Funkcje]] oraz [[Kącik Olimpijski|Kacik Olimpijski]].
 
 2. Grupa początkująca: jeżeli nie umieściłeś jeszcze w repozytorium swojego rozwiązania zadania [[WERSALIKI]], zrób to teraz (w katalogu **zajecia/(Twój login)/**).
 
