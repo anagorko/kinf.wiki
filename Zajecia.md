@@ -32,4 +32,4 @@
 
 [[Tablice]]
 
-[[Ćwiczenia]]
+[[Ćwiczenia|Cwiczenia]]
