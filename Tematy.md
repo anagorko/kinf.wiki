@@ -12,7 +12,7 @@
 
 ### [[Funkcje]]
 
-### [[Złożone typy danych]]
+### [[Złożone typy danych|Struktury]]
 
 ## Zaawansowane struktury danych
 
