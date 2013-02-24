@@ -1,3 +1,5 @@
+# Jak napisać program wyświetlający "Witaj na pokładzie"?
+
 ```c++
 #include <iostream>
 int main()
