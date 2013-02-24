@@ -6,6 +6,8 @@
 
 ## [[Zadania domowe]]
 
+  Lista zadań domowych. (Uwaga: można robić więcej!)
+
 ## [[Kącik Olimpijski|Kacik Olimpijski]]
 
   Trening przed [Olimpiadą Informatyczną](http://www.oig.edu.pl).
