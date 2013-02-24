@@ -32,4 +32,8 @@
 
 [[Tablice]]
 
-[[Ćwiczenia|Cwiczenia]]
+Ćwiczenia z [[tablic jednowymiarowych|tablice jednowymiarowe]].
+
+### Do domu
+
+Ćwiczenia **Inicjalizacja**, **Na wspak**, **Parzyste przodem**  z [[tablic jednowymiarowych|tablice jednowymiarowe]].
