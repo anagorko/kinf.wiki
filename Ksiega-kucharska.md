@@ -28,7 +28,7 @@
 
 ## Podstawy
 
-[[Jak napisać program wyświetlający 'Witaj na pokładzie'?]]
+[[Jak napisać program wyświetlający 'Witaj na pokładzie'?|witaj na pokladzie]]
 
 [[Jak go skompilować?]]
 
