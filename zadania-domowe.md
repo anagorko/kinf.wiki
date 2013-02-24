@@ -2,4 +2,4 @@
 
 ## 1 lutego 2013
 
-Ćwiczenia z [[tablic jednowymiarowych|tablice jednowymiarowe]]
+Ćwiczenia **Inicjalizacja**, **Na wspak**, **Parzyste przodem**  z [[tablic jednowymiarowych|tablice jednowymiarowe]].
