@@ -10,7 +10,7 @@
 
   Pomocą służy strona [[jak używać git-a?|jak uzywac git-a?]] z naszego wiki.
 
-3. Rozwiążemy zadanie [[uʍop ǝpısdn|Zadanie: upside down (upside.cpp)]].
+3. Rozwiążemy zadanie [[uʍop ǝpısdn|upside down]].
 
   Kod źródłowy rozwiązania umieść w repozytorium w odpowiednim katalogu.
 
