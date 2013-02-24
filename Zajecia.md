@@ -1,6 +1,6 @@
 ## 28.02.2013: Tablice dwuwymiarowe / algorytm Euklidesa
 
-1. Grupa zaawansowana: [[Algorytm Euklidesa]] (ćwiczenia proszę wykonać na kartce).
+1. Grupa zaawansowana: [[Algorytm Euklidesa]] (ćwiczenia proszę wykonać na kartce). Następnie zapoznamy się ze [[strukturami|Struktury]].
 
 ## 21.02.2013: Tablice dwuwymiarowe / funkcje
 
