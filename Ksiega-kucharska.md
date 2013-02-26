@@ -4,6 +4,8 @@
 
 ## GIT
 
+[[Jak zadawać pytania?|jak zadawac pytania]]
+
 [[Jak można sklonować repozytorium?|Jak mozna sklonowac repozytorium?]]
 
 [[Jak dodać zmiany do własnej kopii repozytorium?|Jak dodac zmiany do wlasnej kopii repozytorium?]]
