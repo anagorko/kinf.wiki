@@ -1,4 +1,4 @@
-## 01.03.2013: Tablice dwuwymiarowe / algorytm Euklidesa
+## 01.03.2013: Algorytm Euklidesa
 
 1. Grupa zaawansowana: po uzupełnieniu zaległości zabieramy się za [[algorytm Euklidesa]] (ćwiczenia proszę wykonać na kartce). Następnie zapoznamy się ze [[strukturami|temat funkcje]].
 
