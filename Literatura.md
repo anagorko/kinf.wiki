@@ -2,7 +2,7 @@ Jacek Krzaczkowski, [Zadania z programowania w języku C/C++](http://informatyka
 
 Krzysztof Diks, [[Wstęp do programowania w języku C|http://wazniak.mimuw.edu.pl/index.php?title=Wstęp_do_programowania_w_języku_C]]
 
-[[Serwis main|http://main.edu.pl]]
+[[Młodzieżowa Akademia Informatyczna (MAIN)|http://main.edu.pl]]
 
 [[Kurs C++ w serwisie main.edu.pl|http://main.edu.pl/pl/user.phtml?op=show&page=cpp&c=70000]]
 
