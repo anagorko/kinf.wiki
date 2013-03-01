@@ -4,7 +4,7 @@ Krzysztof Diks, [[Wstęp do programowania w języku C|http://wazniak.mimuw.edu.p
 
 [[Młodzieżowa Akademia Informatyczna (MAIN)|http://main.edu.pl]]
 
-[[Kurs C++ w serwisie main.edu.pl|http://main.edu.pl/pl/user.phtml?op=show&page=cpp&c=70000]]
+[[Kurs C++ w serwisie MAIN|http://main.edu.pl/pl/user.phtml?op=show&page=cpp&c=70000]]
 
 [[Project Euler|http://projecteuler.net]]
 
