@@ -2,9 +2,11 @@
 
 1. Grupa zaawansowana: [[algorytm Euklidesa]] (ćwiczenia proszę wykonać na kartce). Następnie zapoznamy się ze [[strukturami|temat funkcje]].
 
-2. Grupa początkująca: uzupełniamy [[zaległości|http://anagorko.github.com/kinf/hall_of_fame.html]].
+Zadania domowe: [[przyciski.cpp|http://main.edu.pl/pl/archive/oig/6/prz]], [[pieczatki.cpp|http://main.edu.pl/pl/archive/oig/6/pie]] (wskazówki do zadań znajdziesz w [[kąciku olimpijskim|kacik olimpijski]].
 
-3. Kto szybko skończy zajmuje się zadaniami: [[Choinka2|http://main.edu.pl/pl/user.phtml?op=showtask&task=cho2&con=PAS]] (choinka2.cpp), [[Kasztany|http://main.edu.pl/pl/user.phtml?op=showtask&task=kas&con=PAS]] (kasztany.cpp). Rozwiązania zadań należy umieścić w plikach choinka2.cpp i kasztany.cpp w swoim katalogu oraz wysłać do oceny w serwisie main. 
+2. Grupa początkująca: uzupełniamy [[zaległości|http://anagorko.github.com/kinf/hall_of_fame.html]]. Jeżeli masz zaliczone lub właśnie zaliczyłeś zaległe zadania, to pomóż innym (zwłaszcza w obsłudze git-a).
+
+Zadania domowe (do "nadgryzienia" na zajęciach): [[Choinka2|http://main.edu.pl/pl/user.phtml?op=showtask&task=cho2&con=PAS]] (choinka2.cpp), [[Kasztany|http://main.edu.pl/pl/user.phtml?op=showtask&task=kas&con=PAS]] (kasztany.cpp). Rozwiązania zadań należy umieścić w plikach choinka2.cpp i kasztany.cpp w swoim katalogu oraz wysłać do oceny w serwisie main. 
 
 ## 21.02.2013: Tablice dwuwymiarowe / funkcje
 
