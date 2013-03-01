@@ -1,6 +1,6 @@
 # Kółko Informatyczne Szkoły Żagle
 
-## [[Hall of Fame]]
+## [[Hall of Fame|http://anagorko.github.com/kinf/hall_of_fame.html]]
 
   Tabela wyników.
 
