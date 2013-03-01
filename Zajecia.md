@@ -1,6 +1,6 @@
 ## 28.02.2013: Tablice dwuwymiarowe / algorytm Euklidesa
 
-1. Grupa zaawansowana: [[algorytm Euklidesa]] (ćwiczenia proszę wykonać na kartce). Następnie zapoznamy się ze [[strukturami|temat funkcje]].
+1. Grupa zaawansowana: po uzupełnieniu zaległości zabieramy się za [[algorytm Euklidesa]] (ćwiczenia proszę wykonać na kartce). Następnie zapoznamy się ze [[strukturami|temat funkcje]].
 
   **Zadania domowe**: [[przyciski.cpp|http://main.edu.pl/pl/archive/oig/6/prz]], [[pieczatki.cpp|http://main.edu.pl/pl/archive/oig/6/pie]] (wskazówki do zadań znajdziesz w [[kąciku olimpijskim|kacik olimpijski]]).
 
