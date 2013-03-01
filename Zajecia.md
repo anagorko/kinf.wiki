@@ -2,7 +2,7 @@
 
 1. Grupa zaawansowana: [[algorytm Euklidesa]] (ćwiczenia proszę wykonać na kartce). Następnie zapoznamy się ze [[strukturami|temat funkcje]].
 
-  **Zadania domowe**: [[przyciski.cpp|http://main.edu.pl/pl/archive/oig/6/prz]], [[pieczatki.cpp|http://main.edu.pl/pl/archive/oig/6/pie]] (wskazówki do zadań znajdziesz w [[kąciku olimpijskim|kacik olimpijski]].
+  **Zadania domowe**: [[przyciski.cpp|http://main.edu.pl/pl/archive/oig/6/prz]], [[pieczatki.cpp|http://main.edu.pl/pl/archive/oig/6/pie]] (wskazówki do zadań znajdziesz w [[kąciku olimpijskim|kacik olimpijski]]).
 
 2. Grupa początkująca: uzupełniamy [[zaległości|http://anagorko.github.com/kinf/hall_of_fame.html]]. Jeżeli masz zaliczone lub właśnie zaliczyłeś zaległe zadania, to pomóż innym (zwłaszcza w obsłudze git-a).
 
