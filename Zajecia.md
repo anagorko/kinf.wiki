@@ -2,7 +2,7 @@
 
 1. Grupa zaawansowana: [[algorytm Euklidesa]] (ćwiczenia proszę wykonać na kartce). Następnie zapoznamy się ze [[strukturami|Funkcje]].
 
-2. Grupa początkująca: uzupełniamy [[zaległości|http://anagorko.github.com/kinf/hall_of_fame.html]]
+2. Grupa początkująca: uzupełniamy [[zaległości|http://anagorko.github.com/kinf/hall_of_fame.html]].
 
 3. Kto szybko skończy zajmuje się zadaniami: [[Choinka2|http://main.edu.pl/pl/user.phtml?op=showtask&task=cho2&con=PAS]] (choinka2.cpp), [[Kasztany|http://main.edu.pl/pl/user.phtml?op=showtask&task=kas&con=PAS]] (kasztany.cpp). Rozwiązania zadań należy umieścić w plikach choinka2.cpp i kasztany.cpp w swoim katalogu oraz wysłać do oceny w serwisie main. 
 
