@@ -4,4 +4,4 @@
 
   Napisz program, który oblicza sumę wielokrotności 3 i 5 mniejszych niż 1000.
 
-  Wynik zweryfikuj wysyłając rozwiązanie na stronę [[projecteuler.net]] (trzeba się zarejestrować).
+  Wynik zweryfikuj wysyłając rozwiązanie na stronę [[http://projecteuler.net]] (trzeba się zarejestrować).
