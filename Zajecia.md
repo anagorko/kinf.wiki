@@ -1,4 +1,4 @@
-## 28.02.2013: Tablice dwuwymiarowe / algorytm Euklidesa
+## 01.03.2013: Tablice dwuwymiarowe / algorytm Euklidesa
 
 1. Grupa zaawansowana: po uzupełnieniu zaległości zabieramy się za [[algorytm Euklidesa]] (ćwiczenia proszę wykonać na kartce). Następnie zapoznamy się ze [[strukturami|temat funkcje]].
 
@@ -8,7 +8,7 @@
 
   **Zadania domowe** (do "nadgryzienia" na zajęciach): [[Choinka2|http://main.edu.pl/pl/user.phtml?op=showtask&task=cho2&con=PAS]] (choinka2.cpp), [[Kasztany|http://main.edu.pl/pl/user.phtml?op=showtask&task=kas&con=PAS]] (kasztany.cpp). Rozwiązania zadań należy umieścić w plikach choinka2.cpp i kasztany.cpp w swoim katalogu oraz wysłać do oceny w serwisie main. 
 
-## 21.02.2013: Tablice dwuwymiarowe / funkcje
+## 22.02.2013: Tablice dwuwymiarowe / funkcje
 
 1. Grupa zaawansowana: funkcje i [[ćwiczenia 1-5 z funkcji|Cwiczenia#Funkcje]] oraz [[Kącik Olimpijski|Kacik Olimpijski]].
 
