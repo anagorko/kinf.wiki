@@ -4,6 +4,12 @@ Wszystkie ćwiczenia i zadania przerobione [[podczas zajęć|zajecia]] są równ
 
 Zaliczenia zadań [[w tablicy wyników|hall of fame]]. Jeżeli nie zaliczyłem zadania, które rozwiązałeś, zgłoś to.
 
+## 1 marca 2013
+
+Zadania [[Choinka2|http://main.edu.pl/pl/user.phtml?op=showtask&task=cho2&con=PAS]] (choinka2.cpp), [[Kasztany|http://main.edu.pl/pl/user.phtml?op=showtask&task=kas&con=PAS]] (kasztany.cpp). Rozwiązania zadań należy umieścić w plikach choinka2.cpp i kasztany.cpp w swoim katalogu oraz wysłać do oceny w serwisie main.
+
+Grupa zaawansowana: [[przyciski.cpp|http://main.edu.pl/pl/archive/oig/6/prz]], [[pieczatki.cpp|http://main.edu.pl/pl/archive/oig/6/pie]] (wskazówki do zadań znajdziesz w [[kąciku olimpijskim|kacik olimpijski]]).
+
 ## 22 lutego 2013
 
 Zadania [[uʍop ǝpısdn|upside down]], [[dysleksja|http://main.edu.pl/pl/archive/pa/2007/dys]]. Rozwiązanie zadania _dysleksja_ proszę umieścić w swoim katalogu i wysłać do oceny w serwisie [[main|http://main.edu.pl/pl/archive/pa/2007/dys]].
