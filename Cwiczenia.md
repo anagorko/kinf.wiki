@@ -12,6 +12,8 @@
 
 ## Pętle
 
+1. [[Pętle|cwiczenia petle]]
+
 ## Napisy
 
 ## Tablice
