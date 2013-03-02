@@ -1,3 +1,5 @@
+# Jak przenosić pliki lub zmieniać nazwę plików zamieszczonych w repozytorium?
+
 > $ git mv <stary plik> <nowy plik>
 np.
 
