@@ -14,7 +14,7 @@
 
 [[Jak pobrać zmiany poczynione przez innych?|Jak pobrac zmiany poczynione przez innych?]]
 
-[[Jak przenosić pliki umieszczone w repozytorium?]]
+[[Jak przenosić lub zmieniać nazwę plików umieszczonych w repozytorium?|git mv]]
 
 [[Jak wrzucać pliki do repozytorium?]]
 
