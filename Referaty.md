@@ -1,3 +1,5 @@
 # Referaty
 
-[[?:|operator warunkowy]]
+## [[?:|operator warunkowy]]
+
+Operator warunkowy.
