@@ -1,5 +1,7 @@
 ## Podstawy C++
 
+### [[Wyrażenia|wyrazenia]]
+
 ### [[Zmienne]]
 
 ### [[Instrukcje warunkowe]]
