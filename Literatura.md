@@ -11,3 +11,5 @@ Krzysztof Diks, [[Wstęp do programowania w języku C|http://wazniak.mimuw.edu.p
 [[Project Euler|http://projecteuler.net]]
 
 [[UVA Online Judge|http://uva.onlinejudge.org/index.php]]
+
+[[Tenouk C++ programming tutorials|http://www.tenouk.com]]
