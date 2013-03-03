@@ -4,9 +4,10 @@ Krzysztof Diks, [[Wstęp do programowania w języku C|http://wazniak.mimuw.edu.p
 
 [[Młodzieżowa Akademia Informatyczna (MAIN)|http://main.edu.pl]]
 
+[[Linux kernel coding style|https://www.kernel.org/doc/Documentation/CodingStyle]]
+
 [[Kurs C++ w serwisie MAIN|http://main.edu.pl/pl/user.phtml?op=show&page=cpp&c=70000]]
 
 [[Project Euler|http://projecteuler.net]]
 
 [[UVA Online Judge|http://uva.onlinejudge.org/index.php]]
-
