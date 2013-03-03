@@ -32,6 +32,10 @@ Zadania dla uczestników kółka, zazwyczaj robione podczas zajęć.
 
 Zadania bardziej czasochłonne, zazwyczaj do wykonania w domu.
 
+## [[Referaty]]
+
+Tematy do samodzielnego opracowania przez kółkowiczów.
+
 ## [[Zajęcia|Zajecia]]
 
   Tematy, zadania i projekty omawiane na kolejnych zajęciach.
