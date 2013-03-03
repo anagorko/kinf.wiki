@@ -4,6 +4,8 @@
 
 ### [[Zmienne]]
 
+### [[Stałe|stale]]
+
 ### [[Instrukcje warunkowe]]
 
 ### [[Pętle]]
