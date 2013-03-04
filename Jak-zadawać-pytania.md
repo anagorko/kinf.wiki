@@ -7,6 +7,7 @@ Wystarczy napisać treść pytania pomiędzy takimi znacznikami :
 ```c++
  [[ <- przed pytaniem 
  ]] <- po pytaniu
+ Na przykład: [[Przykładowe pytanie]]
 ```
 Pytania można oczywiście dodawać do różnych kategorii takich jak między innymi: 
 
@@ -18,4 +19,5 @@ Pytania można oczywiście dodawać do różnych kategorii takich jak między in
 Aby utworzyć nową kategorię należy poprzedzić treść jej tytułu znakami
 ```c++
 ## <- tworzy nową kategorię
+Na przykład: ## Nowa kategoria
 ```
