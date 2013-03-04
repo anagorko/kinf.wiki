@@ -1,7 +1,6 @@
 Wchodzimy na adres naszej książki kucharskiej: https://github.com/anagorko/kinf/wiki/Ksiega-kucharska
 
 Tam w prawym górnym rogu jest przycisk "edit page".
-
 Pojawia nam się dużo, dużo tekstu.
 
 Wystarczy napisać treść pytania pomiędzy takimi znacznikami : 
