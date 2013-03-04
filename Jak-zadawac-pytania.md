@@ -10,9 +10,9 @@ Wystarczy napisać treść pytania pomiędzy takimi znacznikami :
 Pytania można oczywiście dodawać do różnych kategorii takich jak między innymi: 
 
 - GIT
--Nasze ustalenia
+- Nasze ustalenia
 - Linux
--Podstawy
+- Podstawy
 
 Aby utworzyć nową kategorię należy poprzedzić treść jej tytułu znakami
 
