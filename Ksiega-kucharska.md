@@ -3,7 +3,6 @@
   ... czyli przepisy, jak rozwiązać najczęściej pojawiające się problemy.
 
 ## GIT
-[[Sprawdzam czy potrafie dodawac pytania]]
 
 [[Jak zadawać pytania?|jak zadawac pytania]]
 
