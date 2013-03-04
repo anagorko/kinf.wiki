@@ -16,8 +16,9 @@ Pytania można oczywiście dodawać do różnych kategorii takich jak między in
 - Linux
 - Podstawy
 
-Aby utworzyć nową kategorię należy poprzedzić treść jej tytułu znakami
+Aby utworzyć nową kategorię należy poprzedzić treść jej tytułu znakami:
 ```
 ## <- tworzy nową kategorię
 Na przykład: ## Nowa kategoria
 ```
+P.S Musiałem przerobić przykłady na kod, bo inaczej tworzyły się pytania albo kategorie.
