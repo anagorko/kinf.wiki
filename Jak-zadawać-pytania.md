@@ -1,10 +1,10 @@
-Wchodzimy na adres naszej książki kucharskiej: https://github.com/anagorko/kinf/wiki/Ksiega-kucharska
+****Wchodzimy na adres naszej książki kucharskiej: https://github.com/anagorko/kinf/wiki/Ksiega-kucharska
 
 Tam w prawym górnym rogu jest przycisk "edit page".
 Pojawia nam się dużo, dużo tekstu.
-
+****
 Wystarczy napisać treść pytania pomiędzy takimi znacznikami : 
-```c++
+```
  [[ <- przed pytaniem 
  ]] <- po pytaniu
  Na przykład: [[Przykładowe pytanie]]
@@ -17,7 +17,7 @@ Pytania można oczywiście dodawać do różnych kategorii takich jak między in
 - Podstawy
 
 Aby utworzyć nową kategorię należy poprzedzić treść jej tytułu znakami
-```c++
+```
 ## <- tworzy nową kategorię
 Na przykład: ## Nowa kategoria
 ```
