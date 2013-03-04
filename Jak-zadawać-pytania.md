@@ -4,7 +4,7 @@ Tam w prawym górnym rogu jest przycisk "edit page".
 Pojawia nam się dużo, dużo tekstu.
 
 Wystarczy napisać treść pytania pomiędzy takimi znacznikami : 
-```
+```c++
  [[ <- przed pytaniem 
  ]] <- po pytaniu
 ```
@@ -16,6 +16,6 @@ Pytania można oczywiście dodawać do różnych kategorii takich jak między in
 - Podstawy
 
 Aby utworzyć nową kategorię należy poprzedzić treść jej tytułu znakami
-```
+```c++
 ## <- tworzy nową kategorię
 ```
