@@ -3,9 +3,10 @@ Wchodzimy na adres naszej książki kucharskiej: https://github.com/anagorko/kin
 Tam w prawym górnym rogu jest przycisk "edit page".
 Pojawia nam się dużo, dużo tekstu.
 Wystarczy napisać treść pytania pomiędzy takimi znacznikami : 
-``` [[ <- przed pytaniem 
-``` ]] <- po pytaniu
-
+```
+ [[ <- przed pytaniem 
+ ]] <- po pytaniu
+```
 Pytania można oczywiście dodawać do różnych kategorii takich jak między innymi: 
 
 - GIT
