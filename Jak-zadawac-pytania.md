@@ -15,6 +15,6 @@ Pytania można oczywiście dodawać do różnych kategorii takich jak między in
 - Podstawy
 
 Aby utworzyć nową kategorię należy poprzedzić treść jej tytułu znakami
-
-(##) <- tworzy nową kategorię
-
+```
+## <- tworzy nową kategorię
+```
