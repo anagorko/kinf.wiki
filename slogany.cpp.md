@@ -1,3 +1,5 @@
+# Zadanie: generator sloganów (slogany.cpp)
+
 ### Dla władających językami
 
 Na podstawie [http://www.eit.ihk-edu.dk/subjects/cpp/oracle.html](http://www.eit.ihk-edu.dk/subjects/cpp/oracle.html)
