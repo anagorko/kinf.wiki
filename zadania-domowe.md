@@ -4,6 +4,13 @@ Wszystkie ćwiczenia i zadania przerobione [[podczas zajęć|zajecia]] są równ
 
 Zaliczenia zadań [[w tablicy wyników|hall of fame]]. Jeżeli nie zaliczyłem zadania, które rozwiązałeś, zgłoś to.
 
+## 8 marca 2013
+
+Grupa początkująca: [[multiplies of 3 and 5|Cwiczenia petle]] oraz [[kwadraty i sześciany|kwsz.cpp]].
+
+Grupa zaawansowana: pozostałe [[ćwiczenia z funkcji|cwiczenia funkcje]] i [[slogany|slogany.cpp]]. Nie
+  zapominajcie o zadaniach z [[kącika olimpijskiego|kacik olimpijski]], w szczególności o zadaniu [[przyciski.cpp|http://main.edu.pl/pl/archive/oig/6/prz]].
+
 ## 1 marca 2013
 
 Zadania [[Choinka2|http://main.edu.pl/pl/user.phtml?op=showtask&task=cho2&con=PAS]] (choinka2.cpp), [[Kasztany|http://main.edu.pl/pl/user.phtml?op=showtask&task=kas&con=PAS]] (kasztany.cpp). Rozwiązania zadań należy umieścić w plikach choinka2.cpp i kasztany.cpp w swoim katalogu oraz wysłać do oceny w serwisie main.
