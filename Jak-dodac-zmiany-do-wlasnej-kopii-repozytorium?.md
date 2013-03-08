@@ -8,4 +8,4 @@ Tak zapisujemy!
 
 >$git commit
 
->$git pull
+>$git push
