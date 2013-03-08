@@ -2,7 +2,7 @@ Rozwiązania zadań zamieszczaj proszę w repozytorium w katalogu zajęcia/(Twó
 
 [[Zadanie: alfabetyczny spis liczb (spisliczb.cpp)|zadanie alfabetyczny spis liczb]]
 
-[[Zadanie: kwadraty i sześciany (kwsz.cpp)]]
+[[kwsz.cpp|Zadanie: kwadraty i sześciany (kwsz.cpp)]]
 
 [[Zadanie: liczebniki (liczebniki.cpp)]]
 
