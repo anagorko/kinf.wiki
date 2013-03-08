@@ -1,3 +1,9 @@
+## 08.03.2013: Wzory
+
+1. Grupa zaawansowana: [[konkurs|http://kinf1.sioportal.dasie.mimuw.edu.pl]].
+
+2. Grupa początkująca: [[zadanie wzory]].
+
 ## 01.03.2013: Algorytm Euklidesa
 
 1. Grupa zaawansowana: po uzupełnieniu zaległości zabieramy się za [[algorytm Euklidesa]] (ćwiczenia proszę wykonać na kartce). Następnie zapoznamy się ze [[strukturami|temat funkcje]].
