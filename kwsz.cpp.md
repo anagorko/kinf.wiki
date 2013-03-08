@@ -1,3 +1,5 @@
+# Zadanie: kwadraty i sześciany (kwsz.cpp)
+
 Napisz program wczytujący n liczb całkowitych. Program powinien wyświetlić wszystkie 
 wprowadzone liczby, następnie w kolejnej linii wyświetlić ich kwadraty, w kolejnej zaś ich 
 sześciany.
