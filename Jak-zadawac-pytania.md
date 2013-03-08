@@ -1,0 +1,1 @@
+Na stronie Księgi Kucharskiej kliknij w przycisk "new page" bądź skorzystaj z tego odnośnika: [https://github.com/anagorko/kinf/wiki/_new](https://github.com/anagorko/kinf/wiki/_new) i tam w tytule zadaj swoje pytanie.
