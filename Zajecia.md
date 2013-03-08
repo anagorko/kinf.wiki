@@ -1,8 +1,8 @@
 ## 08.03.2013: Wzory
 
-1. Grupa zaawansowana: [[konkurs|http://kinf1.sioportal.dasie.mimuw.edu.pl]]. Do domu [[multiplies of 3 and 5|Cwiczenia petle]] oraz [[kwadraty i sześciany|kwsz.cpp]] i [[zaległości|http://anagorko.github.com/kinf/hall_of_fame.html]].
+1. Grupa zaawansowana: [[konkurs|http://kinf1.sioportal.dasie.mimuw.edu.pl]]. Do domu pozostałe [[ćwiczenia z funkcji|cwiczenia funkcje]] i [[slogany|slogany.cpp]] i [[zaległości|http://anagorko.github.com/kinf/hall_of_fame.html]].
 
-2. Grupa początkująca: [[zadanie wzory]]. Do domu pozostałe [[ćwiczenia z funkcji|cwiczenia funkcje]] i [[slogany|slogany.cpp]] i [[zaległości|http://anagorko.github.com/kinf/hall_of_fame.html]].
+2. Grupa początkująca: [[zadanie wzory]]. Do domu [[multiplies of 3 and 5|Cwiczenia petle]] oraz [[kwadraty i sześciany|kwsz.cpp]] i [[zaległości|http://anagorko.github.com/kinf/hall_of_fame.html]].
 
 ## 01.03.2013: Algorytm Euklidesa
 
