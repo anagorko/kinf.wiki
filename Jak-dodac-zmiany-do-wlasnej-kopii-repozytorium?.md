@@ -6,6 +6,8 @@ Tak zapisujemy!
 
 >$git add "nazwa pliku"
 
->$git commit
+>$git commit -m "komentarz"
+
+>$git pull
 
 >$git push
