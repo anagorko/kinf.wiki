@@ -6,6 +6,8 @@ Następnie należy ustawić swój adres email
 
 >$ git config --global user.email "adres.email@example.com"
 
+// na moim komputerze zadziałało bez brania emaila w cudzysłów. bkula
+
 Możesz sprawdzić, jaki adres jest ustawiony za pomocą komendy
 
 >$ git config --global user.email
