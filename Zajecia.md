@@ -1,6 +1,8 @@
 ## 15.03.2013: Gra w życie
 
-1. Grupa zaawansowana: trening - [[archiwum zadań 2012/2013 / SKN / SKN 130119 G4|http://zadania.oig.edu.pl/OIG/contest_rounds/view/3740173]]. Powinniście dać radę **ze wszystkimi zadaniami** w 60 minut.
+### Grupa zaawansowana
+
+Trening - [[archiwum zadań 2012/2013 / SKN / SKN 130119 G4|http://zadania.oig.edu.pl/OIG/contest_rounds/view/3740173]]. Powinniście dać sobie radę **ze wszystkimi zadaniami** w 60 minut.
 Pod koniec zajęć omówimy rozwiązania.
 
   **Już za tydzień II etap [[Olimpiady Informatycznej|http://oig.edu.pl/2013/02/07/informacje-dotyczace-zawodow-ii-etapu/]]**.
@@ -24,7 +26,9 @@ Pod koniec zajęć omówimy rozwiązania.
 
   Rozwiązania proszę weryfikować w serwisie OIG oraz zamieszczać w repozytorium.
 
-2. Grupa początkująca. Na rozgrzewkę zrobimy zadanie [[choinka|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3581061]]. Rozwiązanie wysyłacie do oceny na stronę OIG oraz zamieszczacie w repozytorium, 15 minut powinno wystarczyć.
+### Grupa początkująca. 
+
+Na rozgrzewkę zrobimy zadanie [[choinka|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3581061]]. Rozwiązanie wysyłacie do oceny na stronę OIG oraz zamieszczacie w repozytorium, 15 minut powinno wystarczyć.
 
   Następnie projekt [[gra w życie|game of life]].
 
