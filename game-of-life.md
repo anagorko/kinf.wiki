@@ -21,7 +21,7 @@ $ cd kinf/zajecia/<github login>
 $ cp ../../allegro5/life/* .
 ```
 
-Od tej chwili komenda `make` (dzięki skopiowanemu plikowi `Makefile`) będzie kompilowała plik life.cpp dając plik wynikowy `life`, który możecie uruchomić z linii komend. Tzn. komendy
+Od tej chwili komenda `make` (dzięki skopiowanemu plikowi `Makefile`) będzie kompilowała plik `life.cpp` dając plik wynikowy `life`, który możecie uruchomić z linii komend. Tzn. komendy
 
 ```
 $ make
