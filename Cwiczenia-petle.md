@@ -10,7 +10,7 @@
 
 ## Project Euler: [[Even Fibonacci numbers|http://projecteuler.net/problem=2]].
 
-  W ciągu Fibonacciego kolejny wyraz obliczamy jako sumę dwóch kolejnych. Jeżeli zaczniemy od jedynki i dwójki, pierwszymi dziesięcioma elementami ciągu będą
+  W ciągu Fibonacciego kolejny wyraz obliczamy jako sumę dwóch poprzednich. Jeżeli zaczniemy od jedynki i dwójki, pierwszymi dziesięcioma elementami ciągu będą
 
 ```
 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, ...
