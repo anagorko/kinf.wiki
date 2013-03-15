@@ -17,7 +17,8 @@ Pod koniec zajęć omówimy rozwiązania.
   2. (poniedziałek) [[drzewo|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]].
 
   3. (wtorek) [[imieninowy zbiór|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3581061]] -
-  napisz algorytm brute-force, sprawdzający wszystkie przypadki. Za pomocą [[operacji na bitach|] i 
+  napisz algorytm brute-force, sprawdzający wszystkie przypadki. Za pomocą 
+  [[operacji na bitach|cwiczenia operacje na bitach] i 
   odpowiedniego kodowania danych można szybko sprawdzić, czy w konkretnym zbiorze liczb wszystkie pary są  
   względnie pierwsze.
 
