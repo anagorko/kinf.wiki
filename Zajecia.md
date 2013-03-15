@@ -13,8 +13,8 @@ Pod koniec zajęć omówimy rozwiązania.
 
   **Zadania domowe:**
 
-  1. (sobota) zadania [[piramida liczbowa|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]]
-     oraz [[szachownica|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]].
+  1. (sobota) zadania [[piramida liczbowa|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]],
+     [[szachownica|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]] oraz [[odejmowanie|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3506791]].
 
   2. (poniedziałek) [[drzewo|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]].
 
