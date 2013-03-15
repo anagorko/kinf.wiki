@@ -46,7 +46,7 @@ Program zapisany w pliku `life.cpp` nie ma zaimplementowanych funkcji obsługuj�
 
 Naciśnięcie przycisku `Glider` powoduje wywołanie (jednokrotne) funkcji
 
-```
+```c++
 void glider()
 {
 }
@@ -59,3 +59,17 @@ która nie została zaimplementowana w programie. Twoim zadaniem jest taka imple
 Implementacja tej funkcji powinna być podobna do implementacji funkcji `kwiatek()` z zadania patterns.
 
 ### Przycisk `Step`
+
+Po naciśnięciu przycisku `Step` wywoływana jest funkcja
+
+```c++
+void single_step()
+{
+}
+```
+
+Jej zadaniem jest wykonanie jednej tury gry w życie na planszy. Możesz rzucić się na to zadanie sam, jeżeli jednak nie czujesz się pewnie, proponuję pracę wg następującego planu:
+
+1. Plansza pamiętana jest w tablicy `grid[sz][wy]`. Do wykonania jednego kroku w grze musisz mieć drugą planszę, na której ustawisz nową pozycję (**dlaczego?**). Zadeklaruj ją - nazwij ją `next_step`.
+
+2.
