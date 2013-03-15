@@ -4,9 +4,9 @@
 
 Na rozgrzewkę zrobimy zadanie [[choinka|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3581061]]. Rozwiązanie wysyłacie do oceny na stronę OIG oraz zamieszczacie w repozytorium, **15 minut powinno wystarczyć**.
 
-  Następnie projekt [[gra w życie|game of life]] (do kontynuacji w domu).
+Następnie projekt [[gra w życie|game of life]] (do kontynuacji w domu). **Uwaga**: przed przystąpieniem do tego projektu musisz mieć skończone [[zadanie wzory (patterns.cpp)|zadanie wzory]].
 
-  **Do domu**: [[even Fibonacci numbers|Cwiczenia petle]], [[figury szachowe|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2095131]], [[zapałki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2095131]], [[czas wycieczki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2203921]].
+**Do domu**: [[even Fibonacci numbers|Cwiczenia petle]], [[figury szachowe|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2095131]], [[zapałki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2095131]], [[czas wycieczki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2203921]].
 
 ### Grupa zaawansowana
 
