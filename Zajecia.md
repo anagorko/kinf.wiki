@@ -16,7 +16,8 @@ Pod koniec zajęć omówimy rozwiązania.
   1. (sobota) zadania [[piramida liczbowa|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]],
      [[szachownica|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]] oraz [[odejmowanie|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3506791]].
 
-  2. (poniedziałek) [[drzewo|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]].
+  2. (poniedziałek) [[drzewo|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]],
+  [[gra w czynniki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3401121]].
 
   3. (wtorek) [[imieninowy zbiór|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3581061]] - napisz algorytm brute-force, sprawdzający wszystkie przypadki. Za pomocą [[operacji na bitach|cwiczenia operacje na bitach]] i odpowiedniego kodowania danych można szybko sprawdzić, czy w konkretnym zbiorze liczb wszystkie pary są względnie pierwsze.
 
@@ -32,7 +33,7 @@ Na rozgrzewkę zrobimy zadanie [[choinka|https://zadania.oig.edu.pl/OIG/contest_
 
   Następnie projekt [[gra w życie|game of life]].
 
-  **Do domu**: [[even Fibonacci numbers|Cwiczenia petle]].
+  **Do domu**: [[even Fibonacci numbers|Cwiczenia petle]], [[figury szachowe|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2095131]], [[zapałki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2095131]], [[czas wycieczki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2203921]].
 
 ## 08.03.2013: Wzory
 
