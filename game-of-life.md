@@ -12,7 +12,7 @@ $ git pull
 $ git config user.email
 ```
 
-Ostatnia komenda powinna wyświetlić email, który podałeś rejestrując się na github.com.
+Ostatnia komenda powinna wyświetlić email, który podałeś rejestrując się na github.com. Jeżeli tak nie jest, [[zaktualizuj ten adres|Jak mozna sklonowac repozytorium?]].
 
 Do katalogu `kinf/zajecia/<github login>` skopiuj pliki z katalogu `kinf/allegro5/life`. Nalepiej jest to zrobić z linii komend.
 
@@ -29,4 +29,3 @@ $ ./life
 ```
 
 kompilują program (z pliku life.cpp) i uruchamiają go. Spradź, czy to działa. Jeżeli nie, [[sprawdź instalację allegro5|https://github.com/anagorko/kinf/blob/master/allegro5/README.md]].
-
