@@ -16,6 +16,8 @@
 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, ...
 ```
  
-Suma parzystych elementów ciągu, których wartość nie przekracza 50 to 2+8+34 = 44. Oblicz sumę parzystych elementów ciągu, których wartość nie przekracza czterech milionów.
+  Spośród nich 2, 8 i 34 to elementy parzyste - są to jedyne elementy parzyste, których wartość nie przekracza 50. Ich suma to 2 + 8 + 34 = 44. 
+
+  **Zadanie:** oblicz sumę parzystych elementów ciągu, których wartość nie przekracza czterech milionów.
 
   Wynik zweryfikuj wysyłając rozwiązanie na stronę [[http://projecteuler.net]] (trzeba się zarejestrować).
