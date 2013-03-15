@@ -23,7 +23,7 @@ Najlepiej poprosić o pomoc starszego kolegę. Poniżej opisuję kroki do wykona
 3. Kolejny krok to utworzenie kopii repozytorium:
 
   ```
-  $ git clone git@github.com:anagorko/kinf.git
+  $ git clone https://github.com/anagorko/kinf.git
   $ cd kinf
   $ git config user.email "adres.email@example.com"
   ```
