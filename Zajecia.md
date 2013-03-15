@@ -5,6 +5,10 @@ Pod koniec zajęć omówimy rozwiązania.
 
   **Już za tydzień II etap [[Olimpiady Informatycznej|http://oig.edu.pl/2013/02/07/informacje-dotyczace-zawodow-ii-etapu/]]**.
 
+  Wyniki konkursu [[sprzed tygodnia|http://kinf1.sioportal.dasie.mimuw.edu.pl]]:
+
+  [[kinf1.png]]
+
 2. Grupa początkująca: projekt [[gra w życie|game of life]].
 
   **Do domu**: [[even Fibonacci numbers|Cwiczenia petle]].
