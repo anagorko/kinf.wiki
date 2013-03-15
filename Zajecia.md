@@ -1,3 +1,10 @@
+## 15.03.2013: Gra w życie
+
+1. Grupa zaawansowana: trening - [[archiwum zadań 2012/2013 / SKN / SKN 130119 G4|http://zadania.oig.edu.pl/OIG/contest_rounds/view/3740173]]. Powinniście dać radę **ze wszystkimi zadaniami** w 60 minut.
+Pod koniec zajęć omówimy rozwiązania.
+
+2. Grupa początkująca: projekt [[gra w życie|game of life]].
+
 ## 08.03.2013: Wzory
 
 1. Grupa zaawansowana: [[konkurs|http://kinf1.sioportal.dasie.mimuw.edu.pl]]. **Do domu** pozostałe [[ćwiczenia z funkcji|cwiczenia funkcje]], [[slogany|slogany.cpp]] i [[zaległości|http://anagorko.github.com/kinf/hall_of_fame.html]].
