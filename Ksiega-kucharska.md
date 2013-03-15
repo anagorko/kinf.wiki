@@ -26,6 +26,8 @@
 
 ## Linux
 
+[[Jak zainstalować Ubuntu?|instalacja ubuntu]]
+
 [[Jak zmienić (przywrócić) rozdzielczość ekranu?|Jak zmienić rozdzielczość?]]
 
 ## Podstawy
