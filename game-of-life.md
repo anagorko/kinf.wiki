@@ -2,6 +2,8 @@
 
 Zasady [[gry w życie|http://if.pw.edu.pl/~sala/conway.php]] wszyscy znacie. Waszym zadaniem jest napisanie symulatora dla tej gry.
 
+**Uwaga**: przeczytaj instrukcje uważnie i **do końca**, zanim zaczniesz pytać.
+
 ## Przygotowanie
 
 Jak zawsze zacznij od aktualizacji repozytorium i sprawdzenia konfiguracji email-a w git-cie.
