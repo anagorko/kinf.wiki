@@ -1,6 +1,6 @@
 # Conway's Game of Life
 
-Zasady [[gry w życie|http://if.pw.edu.pl/~sala/conway.php]] wszyscy znacie. Waszym zadaniem jest napisanie emulatora dla tej gry.
+Zasady [[gry w życie|http://if.pw.edu.pl/~sala/conway.php]] wszyscy znacie. Waszym zadaniem jest napisanie symulatora dla tej gry.
 
 ## Przygotowanie
 
