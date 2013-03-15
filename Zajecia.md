@@ -31,7 +31,7 @@ Pod koniec zajęć omówimy rozwiązania.
 
 Na rozgrzewkę zrobimy zadanie [[choinka|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3581061]]. Rozwiązanie wysyłacie do oceny na stronę OIG oraz zamieszczacie w repozytorium, 15 minut powinno wystarczyć.
 
-  Następnie projekt [[gra w życie|game of life]].
+  Następnie projekt [[gra w życie|game of life]] (do kontynuacji w domu).
 
   **Do domu**: [[even Fibonacci numbers|Cwiczenia petle]], [[figury szachowe|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2095131]], [[zapałki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2095131]], [[czas wycieczki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2203921]].
 
