@@ -24,7 +24,7 @@ Pod koniec zajęć omówimy rozwiązania.
 
   Rozwiązania proszę weryfikować w serwisie OIG oraz zamieszczać w repozytorium.
 
-2. Grupa początkująca. Na rozgrzewkę zrobimy zadanie [[choinka|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3581061]]. Rozwiązanie wysyłacie do oceny na stronę OIG, 15 minut powinno wystarczyć.
+2. Grupa początkująca. Na rozgrzewkę zrobimy zadanie [[choinka|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3581061]]. Rozwiązanie wysyłacie do oceny na stronę OIG oraz zamieszczacie w repozytorium, 15 minut powinno wystarczyć.
 
   Następnie projekt [[gra w życie|game of life]].
 
