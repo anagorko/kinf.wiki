@@ -8,7 +8,22 @@ Pod koniec zajęć omówimy rozwiązania.
   Wyniki konkursu [[sprzed tygodnia|http://kinf1.sioportal.dasie.mimuw.edu.pl]] pozostawiam bez komentarza:
   [[kinf1.png]]
 
-2. Grupa początkująca: projekt [[gra w życie|game of life]].
+
+  **Zadania domowe:**
+
+  1. (sobota) zadania [[piramida liczbowa|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]]
+     oraz [[szachownica|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]].
+
+  2. (poniedziałek) [[drzewo|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]].
+
+  3. (wtorek) [[imieninowy zbiór|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3581061]] -
+  napisz algorytm brute-force, sprawdzający wszystkie przypadki.
+
+  Rozwiązania proszę weryfikować w serwisie OIG oraz zamieszczać w repozytorium.
+
+2. Grupa początkująca. Na rozgrzewkę zrobimy zadanie [[choinka|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3581061]]. Rozwiązanie wysyłacie do oceny na stronę OIG, 15 minut powinno wystarczyć.
+
+  Następnie projekt [[gra w życie|game of life]].
 
   **Do domu**: [[even Fibonacci numbers|Cwiczenia petle]].
 
