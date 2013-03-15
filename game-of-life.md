@@ -40,3 +40,22 @@ $ gedit life.cpp
 
 Pamiętaj, by często kompilować i testować swój program (`make` i `./life`). Bardzo ważna jest bieżąca kontrola - inaczej nie będziesz w stanie wytropić źródła błędów. A te na pewno się znajdą...
 
+Program zapisany w pliku `life.cpp` nie ma zaimplementowanych funkcji obsługujących naciśnięcia przycisków `Glider` i `Step`.
+
+### Przycisk `Glider`
+
+Naciśnięcie przycisku `Glider` powoduje wywołanie (jednokrotne) funkcji
+
+```
+void glider()
+{
+}
+```
+
+która nie została zaimplementowana w programie. Twoim zadaniem jest taka implementacja tej funkcji, by naciśnięcie przycisku czyściło planszę i umieszczało szybowiec w lewym górnym rogu planszy. Jak może pamiętasz, szbowiec to następujący układ komórek:
+
+[[emblem.png]]
+
+Implementacja tej funkcji powinna być podobna do implementacji funkcji `kwiatek()` z zadania patterns.
+
+### Przycisk `Step`
