@@ -29,3 +29,14 @@ $ ./life
 ```
 
 kompilują program (z pliku `life.cpp`) i uruchamiają go. Sprawdź *teraz*, czy to działa. Jeżeli nie, [[sprawdź instalację allegro5|https://github.com/anagorko/kinf/blob/master/allegro5/README.md]].
+
+Otwórz plik `life.cpp` w programie `gedit` i zacznij implementację gry w życie.
+
+```
+$ gedit life.cpp
+```
+
+## Zadanie
+
+Pamiętaj, by często kompilować i testować swój program (`make` i `./life`). Bardzo ważna jest bieżąca kontrola - inaczej nie będziesz w stanie wytropić źródła błędów. A te na pewno się znajdą...
+
