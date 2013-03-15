@@ -7,6 +7,8 @@ Pod koniec zajęć omówimy rozwiązania.
 
 2. Grupa początkująca: projekt [[gra w życie|game of life]].
 
+Do domu: [[even Fibonacci numbers|Cwiczenia petle]] 
+
 ## 08.03.2013: Wzory
 
 1. Grupa zaawansowana: [[konkurs|http://kinf1.sioportal.dasie.mimuw.edu.pl]]. **Do domu** pozostałe [[ćwiczenia z funkcji|cwiczenia funkcje]], [[slogany|slogany.cpp]] i [[zaległości|http://anagorko.github.com/kinf/hall_of_fame.html]].
