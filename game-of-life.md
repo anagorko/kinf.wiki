@@ -1,2 +1,32 @@
 # Conway's Game of Life
 
+Zasady [[gry w życie|http://if.pw.edu.pl/~sala/conway.php]] wszyscy znacie. Waszym zadaniem jest napisanie emulatora dla tej gry.
+
+## Przygotowanie
+
+Jak zawsze zacznij od aktualizacji repozytorium i sprawdzenia konfiguracji email-a w git-cie.
+
+```
+$ cd kinf/
+$ git pull
+$ git config user.email
+```
+
+Ostatnia komenda powinna wyświetlić email, który podałeś rejestrując się na github.com.
+
+Do katalogu `kinf/zajecia/<github login>` skopiuj pliki z katalogu `kinf/allegro5/life`. Nalepiej jest to zrobić z linii komend.
+
+```
+$ cd kinf/zajecia/<github login>
+$ cp ../../allegro5/life/* .
+```
+
+Od tej chwili komenda `make` (dzięki skopiowanemu plikowi `Makefile`) będzie kompilowała plik life.cpp dając plik wynikowy `life`, który możecie uruchomić z linii komend. Tzn. komendy
+
+```
+$ make
+$ ./life
+```
+
+kompilują program (z pliku life.cpp) i uruchamiają go. Spradź, czy to działa. Jeżeli nie, [[sprawdź instalację allegro5|https://github.com/anagorko/kinf/blob/master/allegro5/README.md]].
+
