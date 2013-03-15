@@ -14,7 +14,7 @@ $ git config user.email
 
 Ostatnia komenda powinna wyświetlić email, który podałeś rejestrując się na github.com. Jeżeli tak nie jest, [[zaktualizuj ten adres|Jak mozna sklonowac repozytorium?]].
 
-Do katalogu `kinf/zajecia/<github login>` skopiuj pliki z katalogu `kinf/allegro5/life`. Nalepiej jest to zrobić z linii komend.
+Do katalogu `kinf/zajecia/<github login>` skopiuj pliki z katalogu `kinf/allegro5/life` (gdzie `<github login>` to Twój login z github.com - `zajecia/<github login>` to katalog, w którym zamieszczasz rozwiązania zadań z kółka). Nalepiej jest to zrobić z linii komend.
 
 ```
 $ cd kinf/zajecia/<github login>
