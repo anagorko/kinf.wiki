@@ -70,6 +70,22 @@ void single_step()
 
 Jej zadaniem jest wykonanie jednej tury gry w życie na planszy. Możesz rzucić się na to zadanie sam, jeżeli jednak nie czujesz się pewnie, proponuję pracę wg następującego planu:
 
-1. Plansza pamiętana jest w tablicy `grid[sz][wy]`. Do wykonania jednego kroku w grze musisz mieć drugą planszę, na której ustawisz nową pozycję (**dlaczego?**). Zadeklaruj ją - nazwij ją `next_step`.
+1. Plansza pamiętana jest w tablicy `grid[sz][wy]`. Do wykonania jednego kroku w grze musisz mieć drugą planszę, na której ustawisz nową pozycję (**dlaczego**?). Zadeklaruj ją - nazwij ją `next_step`.
 
-2.
+2. Do decyzji, czy w tablicy `next_step` na pozycji `[x][y]` ma znaleźć się komórka, musisz wiedzieć, czy w tablicy `grid` na miejscu `[x][y]` była komórka i ilu miała sąsiadów. Do tego celu wykorzystasz funkcję `zlicz_sasiadow(x,y)`, która zwraca liczbę sąsiadów komórki o współrzędnych `[x][y]`. Ta funkcja zadeklarowana jest nad funkcją `single_step`. Zaimplementuj ją teraz.
+
+3. Implementując funkcję `zlicz_sasiadow` zauważysz pewnie, że inaczej liczy się sąsiadów komórek będących na brzegu planszy - te komórki mają mniej sąsiadujących pól. Nie jest to jednak wygodne. Proponuję użyć funkcji pomocniczej `zlicz_pole(x,y)`, zwracającej `1` jeżeli pole o współrzędnych `[x][y]` jest na planszy i zawiera komórkę, a `0` w przeciwnym przypadku.
+
+  Przykładowe wywołanie funkcji `zlicz_pole`:
+
+  ```c++
+  ile_sasiadow_w_pionie = zlicz_pole(x,y-1) + zlicz_pole(x,y+1);
+  ```
+
+4. W funkcji `single_step` powinieneś w pętli (zagnieżdżonej, przebiegającej `x` od `0` do `sz-1` i `y` od `0` do `wy-1`) sprawdzać zawartość komórki w tablicy `grid`, sprawdzać liczbę sąsiadów i na tej podstawie ustawiać odpowiednią wartość w tablicy `next_step[x][y]`. Przyjmujemy, że `0` to puste pole a `1` to żywa komórka.
+
+5. Powodzenia. Jeżeli utkniesz - pytaj.
+
+## Projekt dodatkowy
+
+Zaimplementuj inne zestawy reguł niż reguły Conway'a, wg informacji ze strony [[Roberta Nowotniaka|http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/]] - np. Replicator lub High Life.
