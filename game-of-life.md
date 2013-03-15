@@ -28,4 +28,4 @@ $ make
 $ ./life
 ```
 
-kompilują program (z pliku life.cpp) i uruchamiają go. Spradź, czy to działa. Jeżeli nie, [[sprawdź instalację allegro5|https://github.com/anagorko/kinf/blob/master/allegro5/README.md]].
+kompilują program (z pliku `life.cpp`) i uruchamiają go. Sprawdź *teraz*, czy to działa. Jeżeli nie, [[sprawdź instalację allegro5|https://github.com/anagorko/kinf/blob/master/allegro5/README.md]].
