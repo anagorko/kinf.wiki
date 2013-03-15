@@ -1,5 +1,13 @@
 ## 15.03.2013: Gra w życie
 
+### Grupa początkująca
+
+Na rozgrzewkę zrobimy zadanie [[choinka|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3581061]]. Rozwiązanie wysyłacie do oceny na stronę OIG oraz zamieszczacie w repozytorium, 15 minut powinno wystarczyć.
+
+  Następnie projekt [[gra w życie|game of life]] (do kontynuacji w domu).
+
+  **Do domu**: [[even Fibonacci numbers|Cwiczenia petle]], [[figury szachowe|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2095131]], [[zapałki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2095131]], [[czas wycieczki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2203921]].
+
 ### Grupa zaawansowana
 
 Trening - [[archiwum zadań 2012/2013 / SKN / SKN 130119 G4|http://zadania.oig.edu.pl/OIG/contest_rounds/view/3740173]]. Powinniście dać sobie radę **ze wszystkimi zadaniami** w 60 minut.
@@ -27,14 +35,6 @@ Pod koniec zajęć omówimy rozwiązania.
   5. (czwartek) [[lampki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3444271]]
 
   Rozwiązania proszę weryfikować w serwisie OIG oraz zamieszczać w repozytorium.
-
-### Grupa początkująca. 
-
-Na rozgrzewkę zrobimy zadanie [[choinka|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3581061]]. Rozwiązanie wysyłacie do oceny na stronę OIG oraz zamieszczacie w repozytorium, 15 minut powinno wystarczyć.
-
-  Następnie projekt [[gra w życie|game of life]] (do kontynuacji w domu).
-
-  **Do domu**: [[even Fibonacci numbers|Cwiczenia petle]], [[figury szachowe|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2095131]], [[zapałki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2095131]], [[czas wycieczki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/2203921]].
 
 ## 08.03.2013: Wzory
 
