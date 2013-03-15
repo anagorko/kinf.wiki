@@ -7,7 +7,7 @@ Pod koniec zajęć omówimy rozwiązania.
 
 2. Grupa początkująca: projekt [[gra w życie|game of life]].
 
-Do domu: [[even Fibonacci numbers|Cwiczenia petle]].
+  **Do domu**: [[even Fibonacci numbers|Cwiczenia petle]].
 
 ## 08.03.2013: Wzory
 
