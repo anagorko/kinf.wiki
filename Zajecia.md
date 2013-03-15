@@ -7,7 +7,8 @@ Pod koniec zajęć omówimy rozwiązania.
 
   **Już za tydzień II etap [[Olimpiady Informatycznej|http://oig.edu.pl/2013/02/07/informacje-dotyczace-zawodow-ii-etapu/]]**.
 
-  Wyniki konkursu [[sprzed tygodnia|http://kinf1.sioportal.dasie.mimuw.edu.pl]] pozostawiam bez komentarza:
+  Wyniki [[konkursu sprzed tygodnia|http://kinf1.sioportal.dasie.mimuw.edu.pl]] pozostawiam bez komentarza:
+
   [[kinf1.png]]
 
 
