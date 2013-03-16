@@ -21,7 +21,7 @@ Dokończenie projektu [[gra w życie|game of life]] oraz
 ### Grupa zaawansowana
 
 1. (sobota) zadania [[piramida liczbowa|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]],
-     [[szachownica|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]] oraz [[odejmowanie|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3506791]].
+     [[szachownica|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3666783]] oraz [[odejmowanie|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3506791]].
 
 2. (poniedziałek) [[drzewo|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3740093]],
   [[gra w czynniki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3401121]].
