@@ -6,7 +6,8 @@ Już jutro II etap OIG. Z tego względu powalczymy dziś z zadaniami olimpijskim
 
 2. [[Sumy|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3910113]]
 
-Z grupą zaawansowaną omówimy zadania z zeszłego tygodnia i wszystkie zadania z treningu. Powodzenia!
+Z grupą zaawansowaną omówimy zadania z zeszłego tygodnia i wszystkie zadania z treningu. 
+Rozwiązania zadań tradycyjnie umieszczamy w repozytorium. Powodzenia!
 
 ## 15.03.2013: Gra w życie
 
