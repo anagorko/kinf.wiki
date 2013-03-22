@@ -2,9 +2,9 @@
 
 Już jutro II etap OIG. Z tego względu powalczymy dziś z zadaniami olimpijskimi. Grupa początkująca walczy z zadaniami
 
-[[Pieczątki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3910113]]
+1. [[Pieczątki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3910113]]
 
-[[Sumy|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3910113]]
+2. [[Sumy|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3910113]]
 
 Z grupą zaawansowaną omówimy zadania z zeszłego tygodnia i wszystkie zadania z treningu. Powodzenia!
 
