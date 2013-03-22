@@ -1,6 +1,8 @@
 ## 22.03.2013: Dzień przed Olimpiadą
 
-Już jutro II etap OIG. Z tego względu powalczymy dziś z zadaniami olimpijskimi. Grupa początkująca walczy z zadaniami
+Już jutro II etap OIG. Z tego względu powalczymy dziś z zadaniami olimpijskimi. Grupa przedszkolna zajmuje się [[ćwiczeniami z instrukcji warunkowej|cwiczenia instrukcja warunkowa]].
+
+Grupa początkująca walczy z zadaniami
 
 1. [[Figura|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3883593]]
 
