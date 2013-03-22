@@ -8,6 +8,8 @@ Już jutro II etap OIG. Z tego względu powalczymy dziś z zadaniami olimpijskim
 
 3. [[Sumy|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3910113]]
 
+4. [[Liczebniki|liczebniki]]
+
 Z grupą zaawansowaną omówimy zadania z zeszłego tygodnia i zadania z konkursu
 
 [[SKN 130302 / G4|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3883593]]
