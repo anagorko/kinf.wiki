@@ -1,6 +1,14 @@
 ## 05.04.2013: Piła, haft i mrówka Langtona
 
+1. Omówimy działanie programu z katalogu allegro5/plansza2d/
 
+2. Na rozgrzewkę zadania Postać piły i [[Haft|https://zadania.oig.edu.pl/OIG/contest_rounds/view/4205763]] z II etapu OIG.
+
+3. Następnie zajmiemy się projektem Mrówka Langtona.
+
+  [[Dokąd idzie mrówka Langtona?|http://www.youtube.com/watch?v=nF7AGa7CV8s]]
+
+### Grupa przedszkolna
 
 ## 22.03.2013: Dzień przed Olimpiadą
 
