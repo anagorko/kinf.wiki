@@ -12,7 +12,7 @@
 
 1. Starszaki - [[ pętle | https://github.com/anagorko/kinf/blob/master/podstawy/petle/petle_1.pdf?raw=true]]
 
-2. Młodsi - uczymy się korzystać z github-a, poruszać w terminalu, kompilować i uruchamiać najprostsze programy a następnie [[piszemy pierwsze programy|https://github.com/anagorko/kinf/blob/master/podstawy/io/zajecia01_zadania.pdf?raw=true]
+2. Młodsi - uczymy się korzystać z github-a, poruszać w terminalu, kompilować i uruchamiać najprostsze programy a następnie [[piszemy pierwsze programy|https://github.com/anagorko/kinf/blob/master/podstawy/io/zajecia01_zadania.pdf?raw=true]]
 
 ## 22.03.2013: Dzień przed Olimpiadą
 
