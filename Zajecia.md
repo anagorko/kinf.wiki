@@ -1,3 +1,7 @@
+## 05.04.2013: Piła, haft i mrówka Langtona
+
+
+
 ## 22.03.2013: Dzień przed Olimpiadą
 
 Już jutro II etap OIG. Z tego względu powalczymy dziś z zadaniami olimpijskimi. Grupa przedszkolna zajmuje się [[ćwiczeniami z instrukcji warunkowej|cwiczenia instrukcja warunkowa]].
