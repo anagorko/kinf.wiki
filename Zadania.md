@@ -4,7 +4,7 @@ Rozwiązania zadań zamieszczaj proszę w repozytorium w katalogu zajęcia/(Twó
 
 [[Zadanie: kwadraty i sześciany (kwsz.cpp)|kwsz.cpp]]
 
-[[Zadanie: liczebniki (liczebniki.cpp)]]
+[[Zadanie: liczebniki (liczebniki.cpp)|liczebniki]]
 
 [[Zadanie: od 1 do 100, dziesiątkami (sto.cpp)]]
 

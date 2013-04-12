@@ -1,3 +1,56 @@
+## 12.04.2013: Sortowanie
+
+Niedokońcapoważne prezentacje:
+
+[[Sortowanie bąbelkowe|http://youtu.be/lyZQPjUT5B4]] (bubble sort)
+
+[[Sortowanie przez wybieranie|http://youtu.be/Ns4TPTC8whw]] (selection sort)
+
+[[Sortowanie bąbelkowe vs sortowanie szybkie|http://youtu.be/aXXWXz5rF64]] (quick sort)
+
+Dziś na zajęciach postaramy się wykonać [[ćwiczenia z sortowania|sortowanie cwiczenia]].
+Przypominam o zaległych zadaniach z zeszłych zajęć.
+
+Zadanie domowe: napisz program, który wypisuje na ekranie kolejne wiersze [[trójkąta Pascala|http://pl.wikipedia.org/wiki/Trójkąt_Pascala]].
+
+((http://pl.wikipedia.org/wiki/Plik:PascalTriangleAnimated2.gif))
+
+## 05.04.2013: Piła, haft i mrówka Langtona
+
+1. Omówimy działanie programu z katalogu allegro5/plansza2d/
+
+2. Na rozgrzewkę zadania Postać piły i [[Haft|https://zadania.oig.edu.pl/OIG/contest_rounds/view/4205763]] z II etapu OIG.
+
+3. Następnie zajmiemy się projektem Mrówka Langtona.
+
+  [[Dokąd idzie mrówka Langtona?|http://www.youtube.com/watch?v=nF7AGa7CV8s]]
+
+### Grupa przedszkolna
+
+1. Starszaki - [[ pętle | https://github.com/anagorko/kinf/blob/master/podstawy/petle/petle_1.pdf?raw=true]]
+
+2. Młodsi - uczymy się korzystać z github-a, poruszać w terminalu, kompilować i uruchamiać najprostsze programy a następnie [[piszemy pierwsze programy|https://github.com/anagorko/kinf/blob/master/podstawy/io/zajecia01_zadania.pdf?raw=true]]
+
+## 22.03.2013: Dzień przed Olimpiadą
+
+Już jutro II etap OIG. Z tego względu powalczymy dziś z zadaniami olimpijskimi. Grupa przedszkolna zajmuje się [[ćwiczeniami z instrukcji warunkowej|cwiczenia instrukcja warunkowa]].
+
+Grupa początkująca walczy z zadaniami
+
+1. [[Figura|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3883593]]
+
+2. [[Pieczątki|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3910113]]
+
+3. [[Sumy|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3910113]]
+
+4. [[Liczebniki|liczebniki]]
+
+Z grupą zaawansowaną omówimy zadania z zeszłego tygodnia i zadania z konkursu
+
+[[SKN 130302 / G4|https://zadania.oig.edu.pl/OIG/contest_rounds/view/3883593]]
+
+(potraktujcie go jako trening). Rozwiązania zadań tradycyjnie umieszczamy w repozytorium. Powodzenia!
+
 ## 15.03.2013: Gra w życie
 
 ### Grupa początkująca
