@@ -11,6 +11,10 @@ Niedokońcapoważne prezentacje:
 Dziś na zajęciach postaramy się wykonać [[ćwiczenia z sortowania|sortowanie cwiczenia]].
 Przypominam o zaległych zadaniach z zeszłych zajęć.
 
+Zadanie domowe: napisz program, który wypisuje na ekranie kolejne wiersze [[trójkąta Pascala|http://pl.wikipedia.org/wiki/Trójkąt_Pascala]].
+
+((http://pl.wikipedia.org/wiki/Plik:PascalTriangleAnimated2.gif))
+
 ## 05.04.2013: Piła, haft i mrówka Langtona
 
 1. Omówimy działanie programu z katalogu allegro5/plansza2d/
