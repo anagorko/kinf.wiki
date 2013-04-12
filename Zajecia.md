@@ -1,5 +1,7 @@
 ## 12.04.2013: Sortowanie
 
+Niedokońcapoważne prezentacje:
+
 [[Sortowanie bąbelkowe|http://youtu.be/lyZQPjUT5B4]] (bubble sort)
 
 [[Sortowanie przez wybieranie|http://youtu.be/Ns4TPTC8whw]] (selection sort)
