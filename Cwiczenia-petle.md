@@ -1,5 +1,28 @@
 # Ćwiczenia: pętle
 
+# Zadanie: suma liczb
+
+Napisz program obliczający sumę liczb nieparzystych mniejszych od miliarda.
+
+# Zadanie: suma liczb II
+
+Napisz program obliczający sumę 10 liczb podanych przez użytkownika.
+Przetestuj program
+Następnie zmień go tak, by obliczał sumę 20 liczb podanych przez użytkownika.
+
+# Zadanie: flaga polska
+
+Napisz program, który odczytuję liczbę n a następnie wyświetla flagę polską o szerokości 4n i wysokości 2n.
+
+```c++
+3
+......
+......
+......
+######
+######
+######
+```
 
 # Zadanie: od 1 do 100, dziesiątkami (sto.cpp)
 
