@@ -1,3 +1,14 @@
+## 12.04.2013: Sortowanie
+
+[[http://youtu.be/lyZQPjUT5B4|Sortowanie bąbelkowe]] (bubble sort)
+
+[[http://youtu.be/Ns4TPTC8whw|Sortowanie przez wybieranie]] (selection sort)
+
+[[http://youtu.be/aXXWXz5rF64|Sortowanie bąbelkowe vs sortowanie szybkie]] (quick sort)
+
+Dziś na zajęciach postaramy się wykonać [[ćwiczenia z sortowania|sortowanie cwiczenia]].
+Przypominam o zaległych zadaniach z zeszłych zajęć.
+
 ## 05.04.2013: Piła, haft i mrówka Langtona
 
 1. Omówimy działanie programu z katalogu allegro5/plansza2d/
