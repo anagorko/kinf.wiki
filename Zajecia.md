@@ -30,6 +30,10 @@ Przykładowy wynik działania programu:
 1 7 21 35 35 21 7 1
 ```
 
+### Grupa przedszkolna
+
+Ćwiczenia z [[pętli|petle]] a następnie [[więcej ćwiczeń|cwiczenia petle]].
+
 ## 05.04.2013: Piła, haft i mrówka Langtona
 
 1. Omówimy działanie programu z katalogu allegro5/plansza2d/
