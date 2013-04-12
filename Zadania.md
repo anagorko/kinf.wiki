@@ -6,8 +6,6 @@ Rozwiązania zadań zamieszczaj proszę w repozytorium w katalogu zajęcia/(Twó
 
 [[Zadanie: liczebniki (liczebniki.cpp)|liczebniki]]
 
-[[Zadanie: od 1 do 100, dziesiątkami (sto.cpp)]]
-
 [[Zadanie: tablica kodów ASCII (ascii.cpp)]]
 
 [[Zadanie: generator sloganów (slogany.cpp)|slogany.cpp]]
