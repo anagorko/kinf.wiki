@@ -8,7 +8,7 @@
 
 ### [[Instrukcje warunkowe]]
 
-### [[Pętle]]
+### [[Pętle|petle]]
 
 ### [[Napisy]]
 
