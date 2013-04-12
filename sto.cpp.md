@@ -1,3 +1,5 @@
+# Zadanie: od 1 do 100, dziesiątkami (sto.cpp)
+
 Napisz w języku C++ program, który wypisze liczby od 1 do 100 w następujący sposób:
 
 ```
