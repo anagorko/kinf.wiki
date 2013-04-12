@@ -1,10 +1,10 @@
 ## 12.04.2013: Sortowanie
 
-[[http://youtu.be/lyZQPjUT5B4|Sortowanie bąbelkowe]] (bubble sort)
+[[Sortowanie bąbelkowe|http://youtu.be/lyZQPjUT5B4]] (bubble sort)
 
-[[http://youtu.be/Ns4TPTC8whw|Sortowanie przez wybieranie]] (selection sort)
+[[Sortowanie przez wybieranie|http://youtu.be/Ns4TPTC8whw]] (selection sort)
 
-[[http://youtu.be/aXXWXz5rF64|Sortowanie bąbelkowe vs sortowanie szybkie]] (quick sort)
+[[Sortowanie bąbelkowe vs sortowanie szybkie|http://youtu.be/aXXWXz5rF64]] (quick sort)
 
 Dziś na zajęciach postaramy się wykonać [[ćwiczenia z sortowania|sortowanie cwiczenia]].
 Przypominam o zaległych zadaniach z zeszłych zajęć.
