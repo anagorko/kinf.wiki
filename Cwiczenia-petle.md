@@ -1,5 +1,9 @@
 # Ćwiczenia: pętle
 
+## Od 1 do 100, dziesiątkami (sto.cpp)
+
+  [[Treść zadania|sto.cpp]]
+
 ## Project Euler: [[Multiplies of 3 and 5|http://projecteuler.net/problem=1]].
 
   Liczby naturalne mniejsze od 10, które są wielokrotnościami 3 lub 5, to 3, 5, 6 i 9. Ich suma równa jest 23.
