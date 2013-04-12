@@ -11,7 +11,10 @@ Niedokońcapoważne prezentacje:
 Dziś na zajęciach postaramy się wykonać [[ćwiczenia z sortowania|sortowanie cwiczenia]].
 Przypominam o zaległych zadaniach z zeszłych zajęć.
 
-Zadanie domowe: napisz program, który wypisuje na ekranie kolejne wiersze [[trójkąta Pascala|http://pl.wikipedia.org/wiki/Trójkąt_Pascala]].
+### Zadanie domowe
+
+Napisz program, który wypisuje na ekranie kolejne wiersze [[trójkąta Pascala|http://pl.wikipedia.org/wiki/Trójkąt_Pascala]] oraz zrób pozostałe 
+[[ćwiczenia z sortowania|sortowanie cwiczenia]].
 
 [[pascal.gif]]
 
