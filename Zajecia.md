@@ -13,7 +13,7 @@ Przypominam o zaległych zadaniach z zeszłych zajęć.
 
 Zadanie domowe: napisz program, który wypisuje na ekranie kolejne wiersze [[trójkąta Pascala|http://pl.wikipedia.org/wiki/Trójkąt_Pascala]].
 
-((http://pl.wikipedia.org/wiki/Plik:PascalTriangleAnimated2.gif))
+[[pascal.gif]]
 
 ## 05.04.2013: Piła, haft i mrówka Langtona
 
