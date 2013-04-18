@@ -46,7 +46,15 @@ Twierdzenie Sprague-Grundy'ego, backtracking, nim-suma, gry kombinatoryczne.
 
 ### [[Przetwarzanie tekstu]]
 
+Funkcja prefiksowa, algorytm Knutha-Morrisa-Pratta
+
 ### [[Rekurencja]]
+
+### [[Algorytmy grafowe]]
+
+DFS, dwukolorowanie grafu, BFS, algorytm Dijkstry, algorytm Bellmana-Forda, algorytm Floyda-Warshalla, minimalne drzewo rozpinające
+
+### [[Przepływy i skojarzenia]]
 
 ## Technikalia
 
