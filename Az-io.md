@@ -2,10 +2,11 @@
 
 ## Ćwiczenia
 
-### Ćwiczenie 1.1
+### Ćwiczenie 1.1. Witaj na pokładzie.
+
 Napisz program `witaj.cpp`, który w wyniku na standardowe wyjście wypisze komunikat : Witaj na pokładzie!
 
-### Ćwiczenie 1.2.
+### Ćwiczenie 1.2. Dni tygodnia.
 
 Napisz program `dnitygodnia.cpp`, który na standardowe wyjście wypisze:
 
@@ -19,7 +20,7 @@ Sobota
 Niedziela
 ```
 
-### Ćwiczenie 1.3. Choinka
+### Ćwiczenie 1.3. Choinka.
 
 Napisz program `choinka.cpp`, który na standardowe wyjście wypisze: *
 
@@ -44,7 +45,7 @@ Napisz program `kwadrat01.cpp`, który na standardowym wyjściu narysuje kwadrat
 
 (Uwaga: za jakiś czas będziemy to zadanie potrafili zrobić efektywniej.)
 
-### Ćwiczenie 1.5. Litera
+### Ćwiczenie 1.5. Litera.
 
 Napisz program `litera.cpp`, który na standardowym wyjściu narysuje literę wg Twojego projektu, np.
 
