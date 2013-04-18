@@ -1,17 +1,13 @@
 # Od A do Z - kurs dla początkujących
 
-## Instalacja niezbędnego oprogramowania
+1. [[Linux i GIT|az linux git]]
 
-Wymagana jest regularna praca w domu. Do tego będziesz potrzebował odpowiedniego sprzętu i oprogramowania.
+2. [[Wejście-wyjście|az io]]
 
-### Sprzęt
+3. [[Zmienne|az zmienne]]
 
-Do pracy wystarczy stary komputer stacjonarny. Potrzebne jest **okazjonalne** połączenie z internetem, by przeczytać treści zadań i wysłać swoje rozwiązania. Osobiście zalecam odłączenie się od sieci na czas programowania.
+4. [[Wyrażenia|az wyrazenia]]
 
-### Oprogramowanie
+5. [[Instrukcja warunkowa|az instrukcja warunkowa]]
 
-Potrzebne jest Ubuntu z zainstalowanym Allegro 5 i git-em. O wskazówki pytaj kolegów, a dopiero potem prowadzącego.
-
-## Nauka
-
-(do uzupełnienia)
+6. [[Pętle|az petle]]
