@@ -140,3 +140,7 @@ wymierna q = {1,3};
 
 wypisz(skroc(suma(suma(p,q), iloczyn(p,q))));
 ```
+
+## Ćwiczenia
+
+1. [[Funkcje|cwiczenia funkcje]]
