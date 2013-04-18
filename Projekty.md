@@ -6,5 +6,7 @@
 
 3. Wythoff Nim
 
-4. (do opracowania) [[Konkurs OpenAPIHackathon|http://www.openmiddleware.pl]]
+4. [[AI]]
+
+5. (do opracowania) [[Konkurs OpenAPIHackathon|http://www.openmiddleware.pl]]
 
