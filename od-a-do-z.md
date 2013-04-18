@@ -11,3 +11,9 @@
 5. [[Instrukcja warunkowa|az instrukcja warunkowa]]
 
 6. [[Pętle|az petle]]
+
+7. [[Napisy|az napisy]]
+
+8. [[Funkcje|az funkcje]]
+
+9. [[Złożone typy danych|az typy zlozone]]
