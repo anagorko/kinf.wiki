@@ -1,2 +1,2 @@
-## [[Gra w życie]]
+## [[Gra w życie|gra w zycie]]
 
