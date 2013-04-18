@@ -13,3 +13,5 @@ Do pracy wystarczy stary komputer stacjonarny. Potrzebne jest **okazjonalne** po
 Potrzebne jest Ubuntu z zainstalowanym Allegro 5 i git-em. O wskazówki pytaj kolegów, a dopiero potem prowadzącego.
 
 ## Nauka
+
+(do uzupełnienia)
