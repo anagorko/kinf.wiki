@@ -4,5 +4,7 @@
 
 2. Mrówka Langtona
 
-3. (do opracowania) [[Konkurs OpenAPIHackathon|http://www.openmiddleware.pl]]
+3. Wythoff Nim
+
+4. (do opracowania) [[Konkurs OpenAPIHackathon|http://www.openmiddleware.pl]]
 
