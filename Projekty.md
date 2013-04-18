@@ -4,5 +4,5 @@
 
 2. Mrówka Langtona
 
-3. (do opracowania) [[Konkurs OpenAPIHackathon|www.openmiddleware.pl]]
+3. (do opracowania) [[Konkurs OpenAPIHackathon|http://www.openmiddleware.pl]]
 
