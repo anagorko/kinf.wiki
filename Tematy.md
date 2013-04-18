@@ -1,6 +1,4 @@
-## Podstawy C++
-
-# Od A do Z - kurs dla początkujących
+## Podstawy C++ od A do Z - kurs dla początkujących
 
 1. [[Linux i GIT|az linux git]]
 
