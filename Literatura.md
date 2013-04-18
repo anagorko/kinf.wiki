@@ -13,3 +13,5 @@ Krzysztof Diks, [[Wstęp do programowania w języku C|http://wazniak.mimuw.edu.p
 [[UVA Online Judge|http://uva.onlinejudge.org/index.php]]
 
 [[Tenouk C++ programming tutorials|http://www.tenouk.com]]
+
+Kurs [[CS50|http://cs50.net]] z Harvardu.
