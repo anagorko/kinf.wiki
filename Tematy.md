@@ -24,22 +24,33 @@ Kurs podstaw wyodrębiony jest na osobnej stronie [[od A do Z|od a do z]].
 
 ### [[Sortowanie]]
 
+Sortowanie bąbelkowe, przez wybieranie, kubełkowe, stogowe, przez scalanie, quicksort. Sortowanie napisów.
+
 ### [[Wyszukiwanie binarne]]
 
-### [[Algorytm Euklidesa]]
+### Teoria liczb
 
-### [[Rozszerzony algorytm Euklidesa]]
-
-### [[Sito Erastotenesa]]
-
-### [[Rozkład na czynniki pierwsze]]
-
-### [[Arytmetyka dużych liczb]]
+[[NWD i NWW]], [[Algorytm Euklidesa]], [[Rozszerzony algorytm Euklidesa]], [[Sito Erastotenesa]],
+  [[Rozkład na czynniki pierwsze|rozklad]]
 
 ### [[Algorytmy zachłanne]]
 
 ### [[Programowanie dynamiczne]]
 
+Problem wydawania reszty, problem plecakowy, najdłuższy wspólny podciąg, najdłuższy podciąg rosnący,
+  maksymalna suma spójna.
+
+### [[Teoria gier]]
+
+Twierdzenie Sprague-Grundy'ego, backtracking, nim-suma, gry kombinatoryczne.
+
 ### [[Przetwarzanie tekstu]]
 
 ### [[Rekurencja]]
+
+## Technikalia
+
+### [[Arytmetyka dużych liczb]]
+
+Preprocessing, Tablice mieszające, STL
+
