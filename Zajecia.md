@@ -1,4 +1,6 @@
-## 12.04.2013: Sortowanie
+## 19.04.2013: Sortowanie kubełkowe. Sortowanie napisów
+
+## 12.04.2013: Sortowanie bąbelkowe i przez wybieranie
 
 Niedokońcapoważne prezentacje:
 
