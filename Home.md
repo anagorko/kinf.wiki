@@ -24,10 +24,6 @@
 
   Tematy omawiane na zajęciach.
 
-## [[Ćwiczenia|Cwiczenia]]
-
-Proste zadania, które każdy po zapoznaniu się z tematem musi rozwiązać.
-
 ## [[Zadania]]
 
 Zadania dla uczestników kółka, zazwyczaj robione podczas zajęć.
