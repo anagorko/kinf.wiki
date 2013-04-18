@@ -1,22 +1,6 @@
 ## Podstawy C++
 
-### [[Wyrażenia|wyrazenia]]
-
-### [[Zmienne]]
-
-### [[Stałe|stale]]
-
-### [[Instrukcje warunkowe]]
-
-### [[Pętle|petle]]
-
-### [[Napisy]]
-
-### [[Tablice]]
-
-### [[Funkcje|temat-funkcje]]
-
-### [[Złożone typy danych|Struktury]]
+Kurs podstaw wyodrębiony jest na osobnej stronie [[od A do Z|od a do z]].
 
 ## Zaawansowane struktury danych
 
