@@ -12,7 +12,7 @@
 
   Trening przed [Olimpiadą Informatyczną](http://www.oig.edu.pl).
 
-## [[Od A do Z|od a do z]]
+## [[Od A do Z|tematy]]
 
   Ścieżka dla świeżo upieczonych uczestników kółka.
 
