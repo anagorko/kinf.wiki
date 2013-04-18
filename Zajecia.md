@@ -8,7 +8,7 @@ Dziś zaczniemy od zaliczeń - każdy robi dokładny przegląd swoich programów
 
 Proszę zerknąć do [[listy tematów|tematy]], które trzeba zgłębić, by zostać początkującym adeptem informatyki!
 
-Biedronki zaczynają od [[ćwiczeń z git-a|az git]].
+Biedronki zaczynają od [[ćwiczeń z git-a|az linux git]].
 
 ## 12.04.2013: Sortowanie bąbelkowe i przez wybieranie
 
