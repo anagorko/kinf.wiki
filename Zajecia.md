@@ -34,7 +34,7 @@ Przykładowy wynik działania programu:
 
 ### Grupa przedszkolna
 
-Ćwiczenia z [[pętli|petle]] a następnie [[więcej ćwiczeń|cwiczenia petle]].
+Temat [[pętle|az petle]], do zrobienia są wszystkie ćwiczenia.
 
 ## 05.04.2013: Piła, haft i mrówka Langtona
 
