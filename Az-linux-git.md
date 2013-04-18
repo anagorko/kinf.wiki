@@ -67,3 +67,19 @@ Uwaga: praktycznie zawsze przed `git push` będziesz chciał wykonać komendę
 >$ git pull
 
 by ściągnąć zmiany poczynione przez innych. Jeżeli tego nie zrobisz a ktoś wprowadzał jakieś zmiany, git komendę git push zakończy komunikatem o błędzie.
+
+### Zmiana nazwy pliku
+
+Dość często będziesz chciał zmienić nazwę pliku. Jeżeli chcesz zmienić nazwę pliku witaj.cpp na witajcie.cpp, to zrobisz to poleceniem (jeżeli witaj.cpp jest już w repozytorium)
+
+>$ git mv witaj.cpp witajcie.cpp
+
+### Ćwiczenia
+
+1. Utwórz plik `README.txt` w swoim katalogu i dodaj go do repozytorium. W pliku tym wpisz "To jest repozytorium <twój login>".
+
+2. Wejdź na stronę github.com/anagorko/kinf i sprawdź, czy plik jest w repozytorium. Zajrzyj do niego.
+
+3. Następnie zmień nazwę pliku README.txt na README.md i wypchnij zmianę do centralnego repozytorium.
+
+4. Zajrzyj do swojego katalogu w katalogu zajecia/ na github.com. Co zauważyłeś? Zgłoś się!
