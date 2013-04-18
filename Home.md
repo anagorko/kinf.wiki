@@ -12,6 +12,10 @@
 
   Trening przed [Olimpiadą Informatyczną](http://www.oig.edu.pl).
 
+## [[Od A do Z|od a do z]]
+
+  Ścieżka dla świeżo upieczonych uczestników kółka.
+
 ## [[Księga kucharska|Ksiega kucharska]]
 
   Czyli odpowiedzi na najczęściej pojawiające się pytania, w formie prostych do wykonania przepisów.
