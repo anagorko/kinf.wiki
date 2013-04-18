@@ -6,14 +6,18 @@
 
 3. [[Zmienne|az zmienne]]
 
-4. [[Wyrażenia|az wyrazenia]]
+4. [[Stałe|az stale]]
 
-5. [[Instrukcja warunkowa|az instrukcja warunkowa]]
+5. [[Wyrażenia|az wyrazenia]]
 
-6. [[Pętle|az petle]]
+6. [[Instrukcja warunkowa|az instrukcja warunkowa]]
 
-7. [[Napisy|az napisy]]
+7. [[Pętle|az petle]]
 
-8. [[Funkcje|az funkcje]]
+8. [[Napisy|az napisy]]
 
-9. [[Złożone typy danych|az typy zlozone]]
+9. [[Tablice|az tablice]]
+
+9. [[Funkcje|az funkcje]]
+
+10. [[Złożone typy danych|az typy zlozone]]
