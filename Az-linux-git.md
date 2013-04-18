@@ -1,5 +1,9 @@
 ## Git
 
+Przeczytaj uważnie poniższą instrukcję wykonując polecenia a następnie wykonaj ćwiczenia. Uwaga: jeżeli na komputerze przy którym jesteś ktoś klonował już repozytorium, usuń je (jest to katalog kinf w domowym katalogu). Można to zrobić poleceniem
+
+>$ rm -rf kinf/
+
 ### Za pierwszym razem
 
 Zaczynasz od **sklonowania** repozytorium.
