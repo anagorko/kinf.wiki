@@ -1,6 +1,6 @@
 # Ćwiczenia: tablice jednowymiarowe
 
-## Inicjalizacja
+## Inicjalizacja (inicjalizacja.cpp)
 
 Napisz program wypełniający tablicę `n` liczb `t[0] ... t[n-1]` wartościami:
 
@@ -18,19 +18,7 @@ Napisz program wypełniający tablicę `n` liczb `t[0] ... t[n-1]` wartościami:
 
 **Rozwiązanie** zapisz w pliku `inicjalizacja.cpp`.
 
-## Kostki
-
-Wczytaj ciąg wyników rzutu kostką z klawiatury. Ciąg zakończony jest liczbą `0`. Wypisz na ekranie ile razy wypadło jedno oczko, ile razy dwa oczka itd.
-
-Zmodyfikuj program tak, by wyświetlił wykres słupkowy obrazujący ile razy wypadł każdy z wyników.
-
-a) Wyświetl słupki poziomo.
-
-b*) Wyświetl słupki pionowo.
-
-**Rozwiązania** zapisz w plikach `koski_a.cpp` i `koski_b.cpp`.
-
-## Na wspak
+## Na wspak (na_wspak.cpp)
 
 Napisz program, który odczytuje `20` liczb a następnie wyświetla je w odwrotnej kolejności.
 
@@ -42,7 +30,7 @@ Napisz program, który odczytuje `20` liczb a następnie wyświetla je w odwrotn
 
 **Rozwiązanie** zapisz w pliku `na_wspak.cpp`.
 
-## Parzyste przodem
+## Parzyste przodem (parzyste_przodem.cpp)
 
 Napisz program, który odczytuje `20` liczb, po czym wyświetla je w zmienionej kolejności: najpierw parzyste, potem nieparzyste.
 
@@ -53,6 +41,18 @@ Napisz program, który odczytuje `20` liczb, po czym wyświetla je w zmienionej 
 ```
 
 **Rozwiązanie** zapisz w pliku `parzyste_przodem.cpp`.
+
+## Kostki
+
+Wczytaj ciąg wyników rzutu kostką z klawiatury. Ciąg zakończony jest liczbą `0`. Wypisz na ekranie ile razy wypadło jedno oczko, ile razy dwa oczka itd.
+
+Zmodyfikuj program tak, by wyświetlił wykres słupkowy obrazujący ile razy wypadł każdy z wyników.
+
+a) Wyświetl słupki poziomo.
+
+b*) Wyświetl słupki pionowo.
+
+**Rozwiązania** zapisz w plikach `koski_a.cpp` i `koski_b.cpp`.
 
 ## Pancake Glutton
 
