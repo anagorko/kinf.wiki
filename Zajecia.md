@@ -1,5 +1,13 @@
 ## 19.04.2013: Sortowanie kubełkowe. Sortowanie napisów
 
+Krótki przegląd [[tabeli wyników|http://anagorko.github.com/kinf/hall_of_fame.html]] pokazuje, że dziś i przez najbliższy tydzień zajmować się będziemy **uzupełnianiem zaległości**.
+
+Tytułowe sortowanie kubełkowe i sortowanie napisów przeniesione niniejszym zostaje o **x** kółek, gdzie **x** to liczba tygodni, które spędzimy łatając dziury w wykonanych zadaniach.
+
+Dziś zaczniemy od zaliczeń - każdy robi dokładny przegląd swoich programów i zaznacza długopisem w tabeli zadania rozwiązane bądź zgłoszone do oceny.
+
+Proszę zerknąć do [[listy tematów|tematy]], które trzeba zgłębić, by zostać początkującym adeptem informatyki!
+
 ## 12.04.2013: Sortowanie bąbelkowe i przez wybieranie
 
 Niedokońcapoważne prezentacje:
