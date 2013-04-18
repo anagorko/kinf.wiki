@@ -1,5 +1,9 @@
 # Kółko Informatyczne Szkoły Żagle
 
+```
+Praca odłożona to praca niezrobiona.
+```
+
 ## [[Hall of Fame|http://anagorko.github.com/kinf/hall_of_fame.html]]
 
   Tabela wyników.
