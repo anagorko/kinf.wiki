@@ -1,2 +1,2 @@
-## [[Gra w życie|gra w zycie]]
+## [[Gra w życie|game of life]]
 
