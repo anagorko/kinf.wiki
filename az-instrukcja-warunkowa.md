@@ -1,3 +1,5 @@
 # Instrukcje warunkowe
 
-Dostępne są [[ćwiczenia z instrukcji warunkowych|cwiczenia instrukcja warunkowa]].
+## Ćwiczenia
+
+1. [[Instrukcja warunkowa|cwiczenia instrukcja warunkowa]]
