@@ -25,3 +25,7 @@ Zwróć uwagę na trzy instrukcje będące parametrami pętli:
 
 **Ćwiczenie**: zmodyfikuj powyższy program tak, by wypisywał liczby parzyste od `0` do `100`.
 
+## Ćwiczenia
+
+1. [[Pętle|cwiczenia petle]]
+
