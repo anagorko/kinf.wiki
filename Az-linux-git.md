@@ -93,7 +93,7 @@ Dość często będziesz chciał zmienić nazwę pliku. Jeżeli chcesz zmienić 
 
 ### Ćwiczenia
 
-1. Utwórz plik `README.txt` w swoim katalogu i dodaj go do repozytorium. W pliku tym wpisz "To jest repozytorium <twój login>".
+1. Utwórz plik `README.txt` w swoim katalogu i dodaj go do repozytorium. W pliku tym wpisz "To jest repozytorium <twój login>". Utwórz commit z plikiem README.txt i wypchnij go na serwer.
 
 2. Wejdź na stronę github.com/anagorko/kinf i sprawdź, czy plik jest w repozytorium. Zajrzyj do niego.
 
