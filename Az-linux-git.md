@@ -4,7 +4,7 @@ Celem tego samouczka jest zapoznanie Cię z obsługą git-a z linii komend.
 
 ## Git
 
-Po uruchomieniu terminala sprawdź za pomocą komendy `ls` (od **l**i**s**t), czy na komputerze, przy którym siedzisz ktoś klonował już repozytorium.
+Po uruchomieniu terminala sprawdź za pomocą komendy `ls` (od LiSt), czy na komputerze, przy którym siedzisz ktoś klonował już repozytorium.
 
 >$ ls
 
@@ -42,11 +42,11 @@ Następnie powinieneś utworzyć **swój** katalog w katalogu kinf/zajecia.
 >$ cd kinf/
 >$ cd zajecia/
 
-W ten sposób zmieniasz katalog (**c**hange **d**irectory) na katalog `kinf` a następnie na jego podkatalog `zajecia`.
+W ten sposób zmieniasz katalog (Change Directory) na katalog `kinf` a następnie na jego podkatalog `zajecia`.
 
 >$ mkdir <twój login>
 
-Ta instrukcja tworzy katalog (**m**ake **dir**ectory)
+Ta instrukcja tworzy katalog (MaKe DIRectory)
 ### Na początku każdego kółka
 
 Zawsze rozpoczynając pracę musisz wykonać polecenie
