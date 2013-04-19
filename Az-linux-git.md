@@ -1,8 +1,24 @@
+# Linux i Git
+
+Celem tego samouczka jest to, byś zapoznał się z obsługą git-a z linii komend linuxa.
+
 ## Git
 
-Przeczytaj uważnie poniższą instrukcję wykonując polecenia a następnie wykonaj ćwiczenia. Uwaga: jeżeli na komputerze przy którym jesteś ktoś klonował już repozytorium, usuń je (jest to katalog kinf w domowym katalogu). Można to zrobić poleceniem
+Sprawdź za pomocą komendy `ls`, czy na komputerze, przy którym siedzisz ktoś klonował już repozytorium.
+
+>$ ls
+
+Jeżeli wyświetli się katalog `kinf/` to znaczy, że repozytorium było już klonowane. Usuniesz je zaraz (by ćwiczenie zacząć od zera), poproś jednak najpierw prowadzącego, by sprawdził, czy w repozytorium nie ma jakiś nie wprowadzonych zmian.
+
+Repozytorium można skasować wydając polecenie
 
 >$ rm -rf kinf/
+
+Wpisując
+
+>$ ls
+
+sprawdź, czy repozytorium faktycznie zostało usunięte. Po czym to poznasz?
 
 ### Za pierwszym razem
 
