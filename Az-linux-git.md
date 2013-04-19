@@ -4,7 +4,7 @@ Celem tego samouczka jest zapoznanie Cię z obsługą git-a z linii komend.
 
 ## Git
 
-Sprawdź za pomocą komendy `ls`, czy na komputerze, przy którym siedzisz ktoś klonował już repozytorium.
+Po uruchomieniu terminala sprawdź za pomocą komendy `ls` (od **l**i**s**t), czy na komputerze, przy którym siedzisz ktoś klonował już repozytorium.
 
 >$ ls
 
