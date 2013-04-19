@@ -1,6 +1,6 @@
 # Linux i Git
 
-Celem tego samouczka jest to, byś zapoznał się z obsługą git-a z linii komend linuxa.
+Celem tego samouczka jest zapoznanie Cię z obsługą git-a z linii komend.
 
 ## Git
 
