@@ -44,9 +44,10 @@ Następnie powinieneś utworzyć **swój** katalog w katalogu kinf/zajecia.
 
 W ten sposób zmieniasz katalog (Change Directory) na katalog `kinf` a następnie na jego podkatalog `zajecia`.
 
->$ mkdir <twój login>
+>$ mkdir "twój login"
 
 Ta instrukcja tworzy katalog (MaKe DIRectory)
+
 ### Na początku każdego kółka
 
 Zawsze rozpoczynając pracę musisz wykonać polecenie
