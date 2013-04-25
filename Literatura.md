@@ -15,3 +15,5 @@ Krzysztof Diks, [[Wstęp do programowania w języku C|http://wazniak.mimuw.edu.p
 [[Tenouk C++ programming tutorials|http://www.tenouk.com]]
 
 Kurs [[CS50|http://cs50.net]] z Harvardu.
+
+[[Wrocławski Portal Informatyczny|http://informatyka.wroc.pl]]
