@@ -1,4 +1,8 @@
-## 19.04.2013: Sortowanie kubełkowe. Sortowanie napisów
+## 26.04.2013: Sortowanie kubełkowe
+
+
+
+## 19.04.2013: Uzupełnianie zaległości
 
 Krótki przegląd [[tabeli wyników|http://anagorko.github.com/kinf/hall_of_fame.html]] pokazuje, że dziś i przez najbliższy tydzień zajmować się będziemy **uzupełnianiem zaległości**.
 
