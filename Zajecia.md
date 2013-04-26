@@ -1,5 +1,7 @@
 ## 26.04.2013: Sortowanie kubełkowe
 
+Kto nie napisał sortowania bąbelkowego lub przez wybieranie **zgłasza się**! (Poza Biedronkami.)
+
 ### Testowanie szybkości algorytmu
 
 1. Zapoznaj się z [[artykułem o losowaniu liczb|liczby losowe]] i wykonaj ćwiczenia.
