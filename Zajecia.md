@@ -1,4 +1,62 @@
-## 19.04.2013: Sortowanie kubełkowe. Sortowanie napisów
+## 26.04.2013: Sortowanie kubełkowe
+
+### Testowanie szybkości algorytmu
+
+1. Zapoznaj się z [[artykułem o losowaniu liczb|liczby losowe]] i wykonaj ćwiczenia.
+
+2. W katalogu `podstawy/losowanie` znajdziesz program `generator.cpp`. Służy on do generowania długich ciągów liczb losowych. Przykład użycia:
+
+>$ cd podstawy/losowanie
+>$ g++ generator.cpp -o generator
+>$ ./generator 1000
+
+  Ostatnie polecenie generuje ciąg 1000 liczb z przedziału od zera do miliarda.
+
+3. Zmodyfikuj swoje algorytmy sortowania tak, by sortowały `n` liczb, gdzie `n` jest liczbą podaną jako pierwsza na wejściu.
+
+4. Za pomocą generatora ciągów losowych będziesz mógł przetestować swoje algorytmy sortowania. Przejdź do swojego podkatalogu w katalogu `zajecia`, skompiluj sortowanie bąbelkowe
+
+>$ g++ bubble_sort.cpp -o bubble_sort
+
+i wykonaj polecenie
+
+>$ time ../../podstawy/losowanie/generator 10 | ./bubble_sort
+
+Po wykonaniu tego polecenia powinien zostać wyświetlony ciąg dziesięciu posortowanych liczb a następnie czas wykonania programu.
+
+Sprawdź działanie instrukcji
+
+>$ time ../../podstawy/losowanie/generator 100 | ./bubble_sort
+>$ time ../../podstawy/losowanie/generator 1000 | ./bubble_sort
+>$ time ../../podstawy/losowanie/generator 10000 | ./bubble_sort
+
+Przy coraz większych danych wyjściowych istotny stanie się czas wypisywania wyniku na terminalu. Wyświetlanie można wyłączyć wpisując
+
+>$ time ../../podstawy/losowanie/generator 100 | ./bubble_sort > /dev/null
+>$ time ../../podstawy/losowanie/generator 1000 | ./bubble_sort > /dev/null
+>$ time ../../podstawy/losowanie/generator 10000 | ./bubble_sort > /dev/null
+
+Jakie są Twoje czasy? Jakie czasy osiąga selection_sort? **Sprawdź!**
+
+### Sortowanie kubełkowe
+
+Algorytm omówimy na zajęciach. Do jego testowania i porównania z np. sortowaniem bąbelkowym użyjesz ciągu generowanego poleceniem
+
+>$ ../../podstawy/losowanie/generator 100000 1000000
+
+Ciąg ten zawiera 100000 liczb z przedziału od 0 do 999999.
+
+## 19.04.2013: Uzupełnianie zaległości
+
+Krótki przegląd [[tabeli wyników|http://anagorko.github.com/kinf/hall_of_fame.html]] pokazuje, że dziś i przez najbliższy tydzień zajmować się będziemy **uzupełnianiem zaległości**.
+
+Tytułowe sortowanie kubełkowe i sortowanie napisów przeniesione niniejszym zostaje o **x** kółek, gdzie **x** to liczba tygodni, które spędzimy łatając dziury w wykonanych zadaniach.
+
+Dziś zaczniemy od zaliczeń - każdy robi dokładny przegląd swoich programów i zaznacza długopisem w tabeli zadania rozwiązane bądź zgłoszone do oceny.
+
+Proszę zerknąć do [[listy tematów|tematy]], które trzeba zgłębić, by zostać początkującym adeptem informatyki!
+
+Biedronki zaczynają od [[ćwiczeń z git-a|az linux git]], potem [[zmienne i wyrażenia|az zmienne]].
 
 ## 12.04.2013: Sortowanie bąbelkowe i przez wybieranie
 
@@ -34,7 +92,7 @@ Przykładowy wynik działania programu:
 
 ### Grupa przedszkolna
 
-Ćwiczenia z [[pętli|petle]] a następnie [[więcej ćwiczeń|cwiczenia petle]].
+Temat [[pętle|az petle]], do zrobienia są wszystkie ćwiczenia.
 
 ## 05.04.2013: Piła, haft i mrówka Langtona
 
@@ -50,7 +108,7 @@ Przykładowy wynik działania programu:
 
 1. Starszaki - [[ pętle | https://github.com/anagorko/kinf/blob/master/podstawy/petle/petle_1.pdf?raw=true]]
 
-2. Młodsi - uczymy się korzystać z github-a, poruszać w terminalu, kompilować i uruchamiać najprostsze programy a następnie [[piszemy pierwsze programy|https://github.com/anagorko/kinf/blob/master/podstawy/io/zajecia01_zadania.pdf?raw=true]]
+2. Młodsi - uczymy się korzystać z github-a, poruszać w terminalu, kompilować i uruchamiać najprostsze programy a następnie [[piszemy pierwsze programy|az io]]
 
 ## 22.03.2013: Dzień przed Olimpiadą
 

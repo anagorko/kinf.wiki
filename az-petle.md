@@ -27,5 +27,8 @@ Zwróć uwagę na trzy instrukcje będące parametrami pętli:
 
 ## Ćwiczenia
 
-1. [[Pętle|cwiczenia petle]]
+1. [[Pierwsza karta pracy z pętli|https://github.com/anagorko/kinf/blob/master/podstawy/petle/petle_1.pdf]]
 
+2. [[Druga karta pracy z pętli|https://github.com/anagorko/kinf/blob/master/podstawy/petle/petle_2.pdf]]
+
+3. [[Ćwiczenia z pętli|cwiczenia petle]]
