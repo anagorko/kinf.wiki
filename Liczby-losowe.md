@@ -10,7 +10,7 @@ long int random(void);
 void srandom(unsigned int seed);
 ```
 
-Funkcja `random()` generująca liczby losowe znajduje się w bibliotece `stdlib`. Zastąpiła ona tradycyjnie używaną funkcję `rand()`, która generowała ciąg losowy o gorszych parametrach. Wywołanie funkcji `random()` zwraca pojedynczą liczbę losową z przedziału 0..RAND_MAX. RAND_MAX to stała zależna od systemu operacyjnego.
+Funkcja `random()` generująca liczby losowe znajduje się w bibliotece `stdlib`. Zastąpiła ona tradycyjnie używaną funkcję `rand()`, która generowała ciąg losowy o gorszych parametrach. Wywołanie funkcji `random()` zwraca pojedynczą liczbę losową z przedziału 0 .. RAND_MAX. RAND_MAX to stała zależna od systemu operacyjnego.
 
 **Ćwiczenie**. Sprawdź jaka jest wartość RAND_MAX w Twoim systemie:
 
