@@ -9,7 +9,9 @@ Kto nie napisał sortowania bąbelkowego lub przez wybieranie **zgłasza się**!
 2. W katalogu `podstawy/losowanie` znajdziesz program `generator.cpp`. Służy on do generowania długich ciągów liczb losowych. Przykład użycia:
 
 >$ cd podstawy/losowanie
+
 >$ g++ generator.cpp -o generator
+
 >$ ./generator 1000
 
   Ostatnie polecenie generuje ciąg 1000 liczb z przedziału od zera do miliarda.
@@ -29,13 +31,17 @@ Po wykonaniu tego polecenia powinien zostać wyświetlony ciąg dziesięciu poso
 Sprawdź działanie instrukcji
 
 >$ time ../../podstawy/losowanie/generator 100 | ./bubble_sort
+
 >$ time ../../podstawy/losowanie/generator 1000 | ./bubble_sort
+
 >$ time ../../podstawy/losowanie/generator 10000 | ./bubble_sort
 
 Przy coraz większych danych wyjściowych istotny stanie się czas wypisywania wyniku na terminalu. Wyświetlanie można wyłączyć wpisując
 
 >$ time ../../podstawy/losowanie/generator 100 | ./bubble_sort > /dev/null
+
 >$ time ../../podstawy/losowanie/generator 1000 | ./bubble_sort > /dev/null
+
 >$ time ../../podstawy/losowanie/generator 10000 | ./bubble_sort > /dev/null
 
 Jakie są Twoje czasy? Jakie czasy osiąga selection_sort? **Sprawdź!**
@@ -57,6 +63,7 @@ Dzisiaj waszym celem będzie zaprojektowanie witrażu i napisanie programu, któ
 Zacznijcie od aktualizacji repozytorium
 
 >$ cd kinf/
+
 >$ git pull
 
 Sprawdzenia, czy ustawiony jest prawidłowy adres email
@@ -78,6 +85,7 @@ I uruchomienia go
 (wychodzi się klawiszem Escape). Następnie skopiujcie ten program do swojego katalogu.
 
 >$ cd ../../zajecia/nazwatwojegokatalogu
+
 >$ cp ../../allegro5/primitives/primitves.cpp .
 
 (klawisz Tab może być przydatny. Dlaczego?)
