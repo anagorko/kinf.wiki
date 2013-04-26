@@ -26,7 +26,8 @@ int main()
 }
 ```
 
-Jak losować mniejsze liczby, np. od 1 do 6? Wystarczy losować modulo:
+Jak losować mniejsze liczby, np. od 1 do 6? Wystarczy losować modulo (dobrze, by liczba, modulo którą losujemy
+jest dzielnikiem RAND_MAX+1):
 
 ```c++
     cout << "Wyniki dziesięciokrotnego rzutu kostką: ";
