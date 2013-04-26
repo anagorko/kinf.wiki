@@ -52,7 +52,7 @@ Dzisiaj waszym celem będzie zaprojektowanie witrażu i napisanie programu, któ
 
 [[poly1.jpg]] [[poly2.jpg]]
 
-Zacznijcie aktualizacji repozytorium
+Zacznijcie od aktualizacji repozytorium
 
 >$ cd kinf/
 >$ git pull
