@@ -78,7 +78,13 @@ DFS, dwukolorowanie grafu, BFS, algorytm Dijkstry, algorytm Bellmana-Forda, algo
 
 ## Technikalia
 
-### [[Arytmetyka dużych liczb]]
+1. [[Arytmetyka dużych liczb]]
 
-Preprocessing, Tablice mieszające, STL
+2. [[Liczby losowe]]
+
+3. Preprocessing
+
+4. Tablice mieszające
+
+5. STL
 
