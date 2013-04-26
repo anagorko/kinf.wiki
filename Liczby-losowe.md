@@ -1,5 +1,7 @@
 # Liczby losowe
 
+Zobacz też [[stronę z podręcznika (man page)|http://www.linux.pl/man/index.php?command=random]] linuxa.
+
 ```c++
 
 #include <stdlib.h>
@@ -53,7 +55,7 @@ srandom(time(NULL));
 
 Uwaga: czasami chcemy, by ciąg losowy był zawsze taki sam - jeżeli zależy nam na powtarzalności wyników generowanych przez program.
 
-Pełen program do generowania rzutów kostką ostatecznie wygląda tak:
+Program do generowania różnych ciągów rzutów kostką wygląda teraz tak:
 
 ```c++
 #include<stdlib.h>
@@ -72,3 +74,23 @@ int main()
     return 0;
 }
 ```
+
+Uruchom go. Kilka razy. Co zauważyłeś? Ciąg wyników z mojego komputera:
+
+```
+Wyniki dziesięciokrotnego rzutu kostką: 2 3 2 4 5 6 3 3 4 6 
+Wyniki dziesięciokrotnego rzutu kostką: 5 4 1 6 3 5 1 2 6 2 
+Wyniki dziesięciokrotnego rzutu kostką: 5 4 1 6 3 5 1 2 6 2 
+Wyniki dziesięciokrotnego rzutu kostką: 5 4 1 6 3 5 1 2 6 2 
+Wyniki dziesięciokrotnego rzutu kostką: 4 5 3 5 3 3 2 5 2 4 
+Wyniki dziesięciokrotnego rzutu kostką: 4 5 3 5 3 3 2 5 2 4 
+Wyniki dziesięciokrotnego rzutu kostką: 5 4 1 5 6 2 4 5 2 3 
+Wyniki dziesięciokrotnego rzutu kostką: 5 4 1 5 6 2 4 5 2 3 
+```
+
+Ciąg zmienia się, ale nie zawsze. Jest tak, bo wartość funkcji time() zmienia się raz na sekundę. Szybkie uruchamianie programu raz po raz może skutkować generowaniem tych samych ciągów. Dlatego zazwyczaj do wartości funkcji `time()` dodaje się wartość funkcji `getpid()`, która zwiększana jest o jeden przy każdym kolejnym uruchomionym programie. Ostatecznie inicjalizacja generatora liczb losowych będzie wyglądać tak:
+
+```
+    srandom(time(NULL)+getpid());
+```
+
