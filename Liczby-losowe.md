@@ -3,7 +3,6 @@
 Zobacz też [[stronę z podręcznika (man page)|http://www.linux.pl/man/index.php?command=random]] linuxa.
 
 ```c++
-
 #include <stdlib.h>
 
 long int random(void);
