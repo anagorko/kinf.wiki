@@ -46,6 +46,47 @@ Algorytm omówimy na zajęciach. Do jego testowania i porównania z np. sortowan
 
 Ciąg ten zawiera 100000 liczb z przedziału od 0 do 999999.
 
+### Biedronki
+
+Dzisiaj waszym celem będzie zaprojektowanie witrażu i napisanie programu, który go wyświetla. Dwie inspiracje:
+
+[[poly1.jpg]] [[poly2.jpg]]
+
+Zacznijcie aktualizacji repozytorium
+
+>$ cd kinf/
+>$ git pull
+
+Sprawdzenia, czy ustawiony jest prawidłowy adres email
+
+>$ git config user.email
+
+Przejścia do katalogu `allegro5/primitives`
+
+>$ cd allegro5/primitives
+
+Skompilowania przykładowego programu
+
+>$ make
+
+I uruchomienia go
+
+>$ ./primitives
+
+(wychodzi się klawiszem Escape). Następnie skopiujcie ten program do swojego katalogu.
+
+>$ cd ../../zajecia/nazwatwojegokatalogu
+>$ cp ../../allegro5/primitives/primitves.cpp .
+
+(klawisz Tab może być przydatny. Dlaczego?)
+
+I zacznijcie czytać kod.
+
+>$ gedit primitives.cpp &
+
+Po zrozumieniu kodu (omówimy go też wspólnie) zaprojektujcie własny witraż i napiszcie program, który go wyświetla.
+Opis wszystkich dostępnych funkcji [[znajdziecie tutaj|http://allegro5kurs.blogspot.com/2012/10/lekcja-105-allegro5-kurs-prymitywy.html]]. **Powodzenia!**
+
 ## 19.04.2013: Uzupełnianie zaległości
 
 Krótki przegląd [[tabeli wyników|http://anagorko.github.com/kinf/hall_of_fame.html]] pokazuje, że dziś i przez najbliższy tydzień zajmować się będziemy **uzupełnianiem zaległości**.
