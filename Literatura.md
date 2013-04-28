@@ -17,3 +17,5 @@ Krzysztof Diks, [[Wstęp do programowania w języku C|http://wazniak.mimuw.edu.p
 Kurs [[CS50|http://cs50.net]] z Harvardu.
 
 [[Wrocławski Portal Informatyczny|http://informatyka.wroc.pl]]
+
+[[http://opengameart.org]]
