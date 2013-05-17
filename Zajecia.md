@@ -1,3 +1,23 @@
+## 17.05.2013: Potyczki algorytmiczne.
+
+W najbliższy wtorek zaczynają się [[potyczki algorytmiczne|http://potyczki.mimuw.edu.pl]]. Z regulaminu:
+
+```
+Uczniowie szkół ponadgimnazjalnych, gimnazjów i szkół podstawowych mogą przystąpić do konkursu w dwu- lub trzyosobowej drużynie. Przepisy dotyczące uczestników konkursu odnoszą się do wszystkich członków drużyn.
+```
+
+Zachęcam do rejestracji i zmierzenia się z zadaniami. Dziś omówimy dwa zadania z potyczek z zeszłych lat
+
+1. [[Bandżo|http://main.edu.pl/pl/archive/pa/2012/ban]]
+
+2. [[Przekątne|http://main.edu.pl/pl/archive/pa/2008/prz]]
+
+i spróbujemy zaimplementować rozwiązania.
+
+Zapraszam też na jutrzejsze [["Warsztaty myślenia problemowego"|http://klublidera.edu.pl]], które odbędą się na Wydziale Matematyki, Informatyki i Mechaniki UW o godz. 10 w sali 3180.
+
+[[plakat_a3.jpg]]
+
 ## 26.04.2013: Sortowanie kubełkowe
 
 Kto nie napisał sortowania bąbelkowego lub przez wybieranie **zgłasza się**! (Poza Biedronkami.)
