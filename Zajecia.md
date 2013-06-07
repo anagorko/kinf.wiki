@@ -12,7 +12,7 @@ Co to znaczy *szybkie*? Koszt każdej z powyższych operacji jest proporcjonalny
 
 *Ćwiczenie.* Oblicz logarytm dwójkowy z liczb 537 i 65536.
 
-Logarytm z miliona równy jest około 20. Oznacza to, że wyszukanie najmniejszego elementu kopca zajmuje tyle, co przeszukanie tablicy mającej 20 elementów. Gdyby nasze dane nie były w żaden sposób uporządkowane musielibyśmy przeszukać całą tablice, wykonując 1000000 operacji. To istotna różnica!
+Logarytm z miliona równy jest około 20. Wstawienie, usunięcie elementu do kopca o milionie elementów zajmuje tylko 20 operacji. Znalezienie najmniejszego elementu to tylko jedna operacja. Gdyby nasze dane nie były w żaden sposób uporządkowane musielibyśmy przeszukać całą tablicę, wykonując 1000000 operacji. To istotna różnica!
 
 Budowę kopca omówimy na tablicy. Tu tylko dla utrwalenia zapisuję niezmiennik kopca:
 
