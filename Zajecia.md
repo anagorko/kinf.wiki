@@ -1,6 +1,6 @@
 ## 07.06.2013: Kopce (stogi)
 
-Poznamy dziś nową strukturę danych nazywaną kopcem lub stogiem (są tłumaczenia angielskiego terminu *heap*). Kopiec służy do przechowywania liczb. Pozwala na
+Poznamy dziś nową strukturę danych nazywaną kopcem lub stogiem (są to tłumaczenia angielskiego terminu *heap*). Kopiec służy do przechowywania liczb. Pozwala na
 
 1. Szybkie wstawianie dodatkowych liczb.
 
