@@ -1,6 +1,32 @@
-## 07.06.2013: 
+## 07.06.2013: Kopce (stogi)
 
-## 31.05.2013: Dzień wolny (Uroczystość Najświętszego Ciała i Krwi Pańskiej)
+Poznamy dziś nową strukturę danych nazywaną kopcem lub stogiem (są tłumaczenia angielskiego terminu *heap*). Kopiec służy do przechowywania liczb. Pozwala na
+
+1. Szybkie wstawianie dodatkowych liczb.
+
+2. Szybkie odnajdywanie liczby najmniejszej.
+
+3. Szybkie usuwanie wybranej liczby (np. tej najmniejszej).
+
+Co to znaczy *szybkie*? Koszt każdej z powyższych operacji jest proporcjonalny do logarytmu rozmiaru kopca. Logarytm (dwójkowy) to (w przybliżeniu) liczba cyfr liczby w zapisie dwójkowym. Przykładowo logarytm dwójkowy z liczby 4 to 2, z liczby 8 to 3 a z liczby 1024 to 10.
+
+*Ćwiczenie.* Oblicz logarytm dwójkowy z liczb 537 i 65536.
+
+Logarytm z miliona równy jest około 20. Oznacza to, że wyszukanie najmniejszego elementu kopca zajmuje tyle, co przeszukanie tablicy mającej 20 elementów. Gdyby nasze dane nie były w żaden sposób uporządkowane musielibyśmy przeszukać całą tablice, wykonując 1000000 operacji. To istotna różnica!
+
+Budowę kopca omówimy na tablicy. Tu tylko dla utrwalenia zapisuję niezmiennik kopca:
+
+```c++
+t[i] < t[2*i] && t[i] < t[2*i+1]
+```
+
+*Zadanie.* Zaimplementuj kopiec. Napisz program wczytujący liczbę 'n' a następnie n liczb i wyświetlający najmniejszą z nich. Program powinien do tego wykorzystać strukturę kopca.
+
+*Zadanie.* Jak wyżej, ale program powinien wypisać liczby od najmniejszej do największej.
+
+Zmierz czas działania tak napisanego programu sortującego i porównaj go z czasem działania sortowania bąbelkowego i przez wybór.
+
+### 31.05.2013: Dzień wolny (Uroczystość Najświętszego Ciała i Krwi Pańskiej)
 
 ## 24.05.2013: Potyczki algorytmiczne.
 
@@ -20,9 +46,9 @@ Zapraszam też na jutrzejsze [["Warsztaty myślenia problemowego"|http://klublid
 
 [[plakat_a3.jpg]]
 
-## 10.05.2013, 17.05.2013: Kółko nie odbyło się.
+### 10.05.2013, 17.05.2013: Kółko nie odbyło się.
 
-## 03.05.2013: Uroczystość Najświętszej Maryi Panny Królowej Polski
+### 03.05.2013: Uroczystość Najświętszej Maryi Panny Królowej Polski
 
 ## 26.04.2013: Sortowanie kubełkowe
 
