@@ -1,4 +1,8 @@
-## 17.05.2013: Potyczki algorytmiczne.
+## 07.06.2013: 
+
+## 31.05.2013: Dzień wolny (Uroczystość Najświętszego Ciała i Krwi Pańskiej)
+
+## 24.05.2013: Potyczki algorytmiczne.
 
 W najbliższy wtorek zaczynają się [[potyczki algorytmiczne|http://potyczki.mimuw.edu.pl]]. Z regulaminu:
 
@@ -15,6 +19,10 @@ i spróbujemy zaimplementować rozwiązania.
 Zapraszam też na jutrzejsze [["Warsztaty myślenia problemowego"|http://klublidera.edu.pl]], które odbędą się na Wydziale Matematyki, Informatyki i Mechaniki UW o godz. 10 w sali 3180.
 
 [[plakat_a3.jpg]]
+
+## 10.05.2013, 17.05.2013: Kółko nie odbyło się.
+
+## 03.05.2013: Uroczystość Najświętszej Maryi Panny Królowej Polski
 
 ## 26.04.2013: Sortowanie kubełkowe
 
