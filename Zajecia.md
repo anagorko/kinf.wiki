@@ -22,9 +22,9 @@ t[i] < t[2*i] && t[i] < t[2*i+1]
 
 Elementy kopca numerujemy od '1'. Lewy i prawy syn elementu 'i' ma numer '2*i' i '2*i+1', zaś ojciec elementu o numerze 'i' ma numer 'i/2' (dzielenie całkowite, z zaokrągleniem w dół).
 
-*Zadanie.* Zaimplementuj kopiec. Napisz program wczytujący liczbę 'n' a następnie n liczb i wyświetlający najmniejszą z nich. Program powinien do tego wykorzystać strukturę kopca.
+*Zadanie.* Zaimplementuj kopiec w programie wczytującym liczbę 'n' a następnie n liczb i wyświetlającym najmniejszą z nich.
 
-*Zadanie.* Jak wyżej, ale program powinien wypisać liczby od najmniejszej do największej.
+*Zadanie.* Jak wyżej, ale program powinien wypisać wszystkie liczby od najmniejszej do największej (czyli je posortować!).
 
 Zmierz czas działania tak napisanego programu sortującego i porównaj go z czasem działania sortowania bąbelkowego i przez wybór.
 
