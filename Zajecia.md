@@ -20,6 +20,8 @@ Budowę kopca omówimy na tablicy. Tu tylko dla utrwalenia zapisuję niezmiennik
 t[i] < t[2*i] && t[i] < t[2*i+1]
 ```
 
+Elementy kopca numerujemy od '1'. Lewy i prawy syn elementu 'i' ma numer '2*i' i '2*i+1', zaś ojciec elementu o numerze 'i' ma numer 'i/2' (dzielenie całkowite, z zaokrągleniem w dół).
+
 *Zadanie.* Zaimplementuj kopiec. Napisz program wczytujący liczbę 'n' a następnie n liczb i wyświetlający najmniejszą z nich. Program powinien do tego wykorzystać strukturę kopca.
 
 *Zadanie.* Jak wyżej, ale program powinien wypisać liczby od najmniejszej do największej.
