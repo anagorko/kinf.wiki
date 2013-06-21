@@ -28,6 +28,8 @@
 
 [[Jak zainstalować Ubuntu?|instalacja ubuntu]]
 
+[[Jak zainstalować libwebsockets?]]
+
 [[Jak zmienić (przywrócić) rozdzielczość ekranu?|Jak zmienić rozdzielczość?]]
 
 ## Podstawy
