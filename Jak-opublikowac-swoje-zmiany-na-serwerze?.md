@@ -1,3 +1,3 @@
 Poleceniem:
 
-$git push
+> $ git push
