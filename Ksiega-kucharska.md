@@ -81,3 +81,5 @@
 [[jak kompilowac ?]]
 
 [[Jak wykryć że bitmapy dotykają się lub jakiegoś koloru?]]
+## Websockets
+[[Jak zainstalować]]
