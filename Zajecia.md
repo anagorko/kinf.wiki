@@ -8,6 +8,8 @@ Dziś tematem jest komunikacja programów przez sieć. Po [[instalacji bibliotek
 
 [[https://github.com/anagorko/kinf/blob/master/allegro5/paint/paint.cpp]]
 
+Waszym zadaniem jest utworzenie sieciowej wersji swojego ulubionego projektu, w oparciu o powyższe przykłady.
+
 ## 14.06.2013: Wycieczki gimnazjalne.
 
 ## 07.06.2013: Kopce (stogi)
