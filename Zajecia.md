@@ -1,6 +1,6 @@
 ## 21.06.2013: Temat dodatkowy: komunikacja sieciowa.
 
-Dziś tematem jest komunikacja programów przez sieć. Po [[https://github.com/anagorko/kinf/wiki/Jak-pobrać-websockets|instalacji biblioteki websockets]]  omówimy schemat działania architektury klient-serwer. Następnie omówimy kod programów
+Dziś tematem jest komunikacja programów przez sieć. Po [[instalacji biblioteki websockets|https://github.com/anagorko/kinf/wiki/Jak-pobrać-websockets]]  omówimy schemat działania architektury klient-serwer. Następnie omówimy kod programów
 
 [[https://github.com/anagorko/kinf/blob/master/network/websockets/client.cpp]]
 
