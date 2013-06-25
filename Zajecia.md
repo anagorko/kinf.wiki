@@ -1,3 +1,15 @@
+## 21.06.2013: Temat dodatkowy: komunikacja sieciowa.
+
+Dziś tematem jest komunikacja programów przez sieć. Po [[https://github.com/anagorko/kinf/wiki/Jak-pobrać-websockets|instalacji biblioteki websockets]]  omówimy schemat działania architektury klient-serwer. Następnie omówimy kod programów
+
+[[https://github.com/anagorko/kinf/blob/master/network/websockets/client.cpp]]
+
+[[https://github.com/anagorko/kinf/blob/master/network/websockets/chat.cpp]]
+
+[[https://github.com/anagorko/kinf/blob/master/allegro5/paint/paint.cpp]]
+
+## 14.06.2013: Wycieczki gimnazjalne.
+
 ## 07.06.2013: Kopce (stogi)
 
 Poznamy dziś nową strukturę danych nazywaną kopcem lub stogiem (są to tłumaczenia angielskiego terminu *heap*). Kopiec służy do przechowywania liczb. Pozwala na
