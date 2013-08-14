@@ -44,6 +44,8 @@
 
 [[Jak utworzyć zmienną?]]
 
+[[Czy da się zrobić tak że zmienne w programie mają taką samą wartość jak przy poprzednim uruchomieniu, tak żebym nie musiał ich po raz kolejny wpisywać? ]]
+
 ## Algorytmy
 
 [[Jak obliczyć ostatnią cyfrę n-tej potęgi liczby 2?]]
