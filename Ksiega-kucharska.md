@@ -79,5 +79,8 @@
 [[jak kompilowac ?]]
 
 [[Jak wykryć że bitmapy dotykają się lub jakiegoś koloru?]]
+
+[[Jak wyświetlić zawartość stringa na ekranie?]]
+
 ## Websockets
 [[Jak zainstalować]]
