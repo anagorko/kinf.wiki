@@ -30,7 +30,6 @@
 
 [[Jak zmienić (przywrócić) rozdzielczość ekranu?|Jak zmienić rozdzielczość?]]
 
-[[Jak zbootować linuxa w FreeDos?]]
 
 ## Podstawy
 
