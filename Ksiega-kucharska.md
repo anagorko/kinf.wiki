@@ -30,6 +30,8 @@
 
 [[Jak zmienić (przywrócić) rozdzielczość ekranu?|Jak zmienić rozdzielczość?]]
 
+[[Jak zbootować linuxa w FreeDos?]]
+
 ## Podstawy
 
 [[Jak napisać program wyświetlający 'Witaj na pokładzie'?|witaj na pokladzie]]
