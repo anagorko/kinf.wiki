@@ -1,3 +1,29 @@
+## 04.10.2013: Operacje na dużych liczbach.
+
+### Grupa zaawansowana.
+
+Po omówieniu rozwiązania zadania Sumujący Jaś rozwiążemy zadania
+
+1. Trudność dodawania
+
+2. Ziarnko do Ziarnka
+
+3. Bonifacy
+
+4. Kafelki
+
+5. Budżet domowy
+
+6. Odgadywanie liczby III
+
+### Grupa średnio zaawansowana
+
+Każdy rozwiązuje minimum 10% z zadań z Laboratorium OIG, grupa początkująca.
+
+### Grupa początkująca
+
+Zadania z karty pracy *totem*.
+
 ## 21.06.2013: Temat dodatkowy: komunikacja sieciowa.
 
 Dziś tematem jest komunikacja programów przez sieć. Po [[instalacji biblioteki websockets|https://github.com/anagorko/kinf/wiki/Jak-pobrać-websockets]]  omówimy schemat działania architektury klient-serwer. Następnie omówimy kod programów
