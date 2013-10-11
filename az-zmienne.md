@@ -97,6 +97,8 @@ cout << "Średnia tych liczb to " << ((a+b)/2);
 2. Napisz program pytający użytkownika o długość boku kwadratu a następnie wyświetlający jego pole i obwód. (kwadrat.cpp)
 
 3. Napisz program obliczający pole i obwód koła. (kolo.cpp)
+([[ocena w serwisie MAIN|http://main.edu.pl/pl/user.phtml?op=showtask&task=kol&con=PAS]])
 
-4. Napisz program obliczający pole powierzchni i objętość prostopadłościanu. (prostopadloscian.cpp)
+4. Napisz program obliczający objętość i pole powierzchni prostopadłościanu. ([[ocena w serwisie MAIN|http://main.edu.pl/pl/user.phtml?op=showtask&task=pro&con=PAS]])
 
+5. [[Read/Write 1|http://main.edu.pl/pl/user.phtml?op=showtask&task=rw1&con=PAS]]
