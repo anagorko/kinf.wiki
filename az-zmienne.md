@@ -102,3 +102,5 @@ cout << "Średnia tych liczb to " << ((a+b)/2);
 4. Napisz program obliczający objętość i pole powierzchni prostopadłościanu. ([[ocena w serwisie MAIN|http://main.edu.pl/pl/user.phtml?op=showtask&task=pro&con=PAS]])
 
 5. [[Read/Write 1|http://main.edu.pl/pl/user.phtml?op=showtask&task=rw1&con=PAS]]
+
+6. [[Czekoladki|http://main.edu.pl/pl/user.phtml?op=showtask&task=cze&con=PAS]]
