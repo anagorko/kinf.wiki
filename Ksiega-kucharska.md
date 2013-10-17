@@ -18,6 +18,8 @@
 
 [[Jak wrzucać pliki do repozytorium?]]
 
+[[Jak zmienić urzytkownika w gicie ?]]
+
 ## Nasze ustalenia
 
 [[Jak robić wcięcia?|Jak robic wciecia?]]
