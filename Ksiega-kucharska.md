@@ -18,7 +18,7 @@
 
 [[Jak wrzucać pliki do repozytorium?]]
 
-[[Jak zmienić urzytkownika w gicie ?]]
+[[Jak zmienić użytkownika w gicie ?]]
 
 ## Nasze ustalenia
 
