@@ -28,6 +28,8 @@
 
 ## Linux
 
+[[Jak wyświetlać kolory na konsoli?|http://www.cplusplus.com/forum/unices/36461/]]
+
 [[Jak zainstalować Ubuntu?|instalacja ubuntu]]
 
 [[Jak zmienić (przywrócić) rozdzielczość ekranu?|Jak zmienić rozdzielczość?]]
