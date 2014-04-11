@@ -1,6 +1,6 @@
 Pliki wrzucamy sekwencją komend:
 
-$  git add <nazwa pliku>
+$  git add (nazwa pliku)
 
   (dodanie pliku do najbliżeszego commit-a)
 
