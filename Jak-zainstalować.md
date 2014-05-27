@@ -1,14 +1,12 @@
-Właściwą metodą jest pobranie najnowszych źródeł ze strony libwebsockets.org, ale w tej chwili tamten serwer odrzuca połączenia. Dlatego jest metoda tymczasowa:
+Na podstawie: http://git.libwebsockets.org/cgi-bin/cgit/libwebsockets/tree/README.build
 
-> $ wget http://www.mimuw.edu.pl/~amn/libwebsockets.tgz 
-
-> $ tar xvfz libwebsockets.tgz 
+> $ git clone git://git.libwebsockets.org/libwebsockets
 
 > $ cd libwebsockets
 
-> $ sudo apt-get install libssl-dev
+> $ mkdir build; cd build
 
-> $ ./configure
+> $ cmake .. -DCMAKE_INSTALL_PREFIX:PATH=/usr
 
 > $ make
 
