@@ -8,7 +8,7 @@ Na podstawie: http://git.libwebsockets.org/cgi-bin/cgit/libwebsockets/tree/READM
 
 > $ cd build
 
-w tym miejscu, jeżeli nie posiadasz biblioteki OpenSSL, powinieneś ją doinstalować:
+w tym momencie, jeżeli nie posiadasz biblioteki OpenSSL, powinieneś ją doinstalować:
 
 > $ sudo apt-get install libssl-dev
 
