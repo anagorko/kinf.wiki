@@ -4,7 +4,15 @@ Na podstawie: http://git.libwebsockets.org/cgi-bin/cgit/libwebsockets/tree/READM
 
 > $ cd libwebsockets
 
-> $ mkdir build; cd build
+> $ mkdir build
+
+> $ cd build
+
+w tym miejscu, jeżeli nie posiadasz biblioteki OpenSSL, powinieneś ją doinstalować:
+
+> $ sudo apt-get install libssl-dev
+
+i kontynuujemy instalację websockets...
 
 > $ cmake .. -DCMAKE_INSTALL_PREFIX:PATH=/usr
 
