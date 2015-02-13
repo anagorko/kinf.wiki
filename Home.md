@@ -1,44 +1,20 @@
 # Kółko Informatyczne Szkoły Żagle
 
-## [[Hall of Fame|http://anagorko.github.com/kinf/hall_of_fame.html]]
+## [[Kurs algorytmiki|kurs]]
 
-  Tabela wyników.
-
-## [[Zadania domowe]]
-
-  Lista zadań domowych. (Uwaga: można robić więcej!)
-
-## [[Kącik Olimpijski|Kacik Olimpijski]]
-
-  Trening przed [Olimpiadą Informatyczną](http://www.oig.edu.pl).
-
-## [[Od A do Z|tematy]]
-
-  Ścieżka dla świeżo upieczonych uczestników kółka.
-
-## [[Księga kucharska|Ksiega kucharska]]
-
-  Czyli odpowiedzi na najczęściej pojawiające się pytania, w formie prostych do wykonania przepisów.
+  W pierwszej połowie 2015 roku przerabiamy kursy z serwisu MAIN2.
 
 ## [[Tematy]]
 
   Tematy omawiane na zajęciach.
 
-## [[Zadania]]
+## [[Kącik Olimpijski|Kacik Olimpijski]]
 
-Zadania dla uczestników kółka, zazwyczaj robione podczas zajęć.
+  Trening przed [Olimpiadą Informatyczną](http://www.oig.edu.pl).
 
-## [[Projekty]]
+## [[Księga kucharska|Ksiega kucharska]]
 
-Zadania bardziej czasochłonne, zazwyczaj do wykonania w domu.
-
-## [[Referaty]]
-
-Tematy do samodzielnego opracowania przez kółkowiczów.
-
-## [[Zajęcia|Zajecia]]
-
-  Tematy, zadania i projekty omawiane na kolejnych zajęciach.
+  Czyli odpowiedzi na najczęściej pojawiające się pytania, w formie prostych do wykonania przepisów.
 
 ## [[Literatura]]
 
