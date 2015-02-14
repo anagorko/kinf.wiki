@@ -97,3 +97,8 @@
 
 ## Algorytmika
 
+### Złożoność obliczeniowa
+
+  - operacja dominująca
+  - log n, n, n log n, n^2, n^k, 2^n
+
