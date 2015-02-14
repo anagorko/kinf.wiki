@@ -33,7 +33,7 @@
 
   - układ dwójkowy
   - przepełnienie i reprezentacja liczb ujemnych
-  - operatory |, &, ^, <<, >>
+  - operatory |, [[&|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-operator-bitowy-and.html]], ^, <<, >>
 
 ### IO
 
@@ -107,4 +107,3 @@
 
   - operacja dominująca
   - log n, n, n log n, n^2, n^k, 2^n
-
