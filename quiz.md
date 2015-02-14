@@ -1,4 +1,6 @@
-# Pytania kontrolne
+# Pytania przygotowujące do zaliczenia działu
+
+Na zaliczenie działu dostaniesz wybrane (przez prowadzącego) pytania z poniższej listy oraz pytania spoza niej. Powodzenia!
 
 ## Linia komend. Struktura katalogów (linux)
 
