@@ -34,10 +34,12 @@
   - układ dwójkowy
   - przepełnienie i reprezentacja liczb ujemnych
   - operatory 
-   ~,
-   [[\||http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-operator-bitowy-or.html]], 
+   [[~|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-operator-bitowy-not.html]],
+   [[&#124;|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-operator-bitowy-or.html]], 
    [[&|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-operator-bitowy-and.html]], 
-   ^, <<, >>
+   [[^|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-operator-bitowy-xor.html]], 
+   [[<<|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-przesun-bity-lewo.html]], 
+   [[>>|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-przesun-bity-prawo.html]]
 
 ### IO
 
