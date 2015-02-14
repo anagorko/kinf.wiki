@@ -72,7 +72,7 @@
   - lista argumentów, wartości domyślne
   - wartość zwracana
   - zmienne lokalne, stos, sterta
-  - rekurencja
+  - rekurencja, rekurencja vs iteracja
 
 ### Napisy
 
@@ -90,6 +90,10 @@
   - paradygmat programowania obiektowego
   - konstruktor i destruktor
   - dziedziczenie, metody wirtualne i abstrakcyjne
+
+### Biblioteka standardowa
+
+  - vector
 
 ## Algorytmika
 
