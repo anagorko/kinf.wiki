@@ -33,7 +33,11 @@
 
   - układ dwójkowy
   - przepełnienie i reprezentacja liczb ujemnych
-  - operatory |, [[&|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-operator-bitowy-and.html]], ^, <<, >>
+  - operatory 
+   ~,
+   |, 
+   [[&|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-operator-bitowy-and.html]], 
+   ^, <<, >>
 
 ### IO
 
