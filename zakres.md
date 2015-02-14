@@ -18,8 +18,6 @@
 
 ## Podstawy programowania
 
-### IO
-
 ### Zmienne
 
   - typy proste, konwersja
