@@ -30,3 +30,11 @@ Na zaliczenie działu dostaniesz wybrane (przez prowadzącego) pytania z poniżs
 ## Linia komend. Przekierowanie strumieni wejścia i wyjścia
 
 - jak wyświetlić zawartość pliku (tekstowego) na konsoli?
+
+## Bity. Układ dwójkowy
+
+- zapisz liczbę w układzie dwójkowym; szesnastkowym; dziesiętnym; ósemkowym
+- jak reprezentuje się liczby ujemne? co to jest przepełnienie dwójkowe?
+- jak dodaje, odejmuje, mnoży, dzieli się liczby w układzie dwójkowym?
+- jak zapisuje się liczby w układzie dwójkowym, ósemkowym, dziesiętnym, szesnastkowym w C?
+- ile jest równe 2^10? 2^16? 2^n? (do jakiego n dasz radę?)
