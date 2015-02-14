@@ -42,6 +42,8 @@
    [[>>|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-przesun-bity-prawo.html]]
    (uwaga: osobny odnośnik dla każdego operatora). 
    Inne źródło: [[wikibooks|http://pl.wikibooks.org/wiki/C/Operatory#Operacje_bitowe]]
+  - zapis liczb w różnych systemach pozycyjnych (podstawy 2, 8, 10, 16) w C
+  - algorytmy konwersji pomiędzy systemami
 
 ### IO
 
