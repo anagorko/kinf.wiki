@@ -31,8 +31,8 @@
 
 ### Bity
 
-  - układ dwójkowy
-  - przepełnienie i reprezentacja liczb ujemnych
+  - układ dwójkowy, przepełnienie i reprezentacja liczb ujemnych 
+    ([[binary arithmetic|http://www.allaboutcircuits.com/vol_4/chpt_2/1.html]])
   - operatory 
    [[~|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-operator-bitowy-not.html]],
    [[&#124;|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-operator-bitowy-or.html]], 
