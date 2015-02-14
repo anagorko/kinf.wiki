@@ -1,14 +1,16 @@
-# Zakres materiału - środowisko
+# Zakres materiału
 
-## Linia komend
+## Środowisko
 
-## GIT
+### Linia komend
 
-# Zakres materiału - podstawy programowania
+### GIT
 
-## IO
+## Podstawy programowania
 
-## Zmienne
+### IO
+
+### Zmienne
 
   - typy proste, konwersja
   - deklaracja zmiennej i stałej, inicjalizacja
@@ -19,44 +21,44 @@
   - typ float: dokładność, double, cecha i mantysa
   - wyrażenia, operatory +, -, *, /
 
-## Bity
+### Bity
 
   - układ dwójkowy
   - przepełnienie i reprezentacja liczb ujemnych
   - operatory |, &, ^, <<, >>
 
-## IO
+### IO
 
   - strumienie wejścia i wyjścia
   - formatowanie strumienia wyjściowego
   - zapis / odczyt z pliku
 
-## Instrukcja warunkowa
+### Instrukcja warunkowa
 
   - typ bool: operatory !, &&, ||
   - operatory ==, !=, >, <, <=, >=
 
-## Pętle
+### Pętle
 
   - pętla while, dozór
   - pętla for
   - pętla do .. until
   - automat skończony
 
-## Tablice
+### Tablice
 
   - deklaracja
   - inicjalizacja
   - tablice dwuwymiarowe
 
-## Wskaźniki
+### Wskaźniki
 
   - adres, referencja i dereferencja
   - malloc/free
   - new/delete
   - arytmetyka na wskaźnikach, sizeof
 
-## Funkcje
+### Funkcje
 
   - deklaracja i definicja
   - lista argumentów, wartości domyślne
@@ -64,15 +66,15 @@
   - zmienne lokalne, stos, sterta
   - rekurencja
 
-## Napisy
+### Napisy
 
   - klasa string i jej metody
   - typ char[]
 
-## Struktury
+### Struktury
 
   - definicja struktury
   - metody
   - operatory
 
-# Zakres materiału - algorytmika
+## Algorytmika
