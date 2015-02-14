@@ -79,11 +79,11 @@
   - klasa string i jej metody
   - typ char[]
 
-### Struktury
+### Typy złożone
 
-  - definicja struktury
-  - metody
-  - operatory
+  - typy wyliczeniowe
+  - struktury; deklaracja, metody i operatory
+  - unie
 
 ### Klasy
 
@@ -94,6 +94,12 @@
 ### Biblioteka standardowa
 
   - vector
+
+### Kompilacja
+
+  - Makefile
+  - cmake
+  - podział programu, pliki nagłówkowe
 
 ## Algorytmika
 
