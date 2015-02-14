@@ -20,7 +20,7 @@
 
 ### Zmienne
 
-  - typy proste, konwersja
+  - typy proste, rzutowanie (konwersja)
   - deklaracja zmiennej i stałej, inicjalizacja
   - podstawienia
   - przesłanianie
