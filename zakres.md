@@ -4,7 +4,17 @@
 
 ### Linia komend
 
+  - struktura katalogów
+  - poruszanie się po drzewie katalogów
+  - edytor tekstu
+  - przekierowanie strumieni we/wy
+
 ### GIT
+
+  - klonowanie i aktualizacja repozytorium
+  - add i commit
+  - checkout
+  - rm, mv
 
 ## Podstawy programowania
 
@@ -77,4 +87,11 @@
   - metody
   - operatory
 
+### Klasy
+
+  - paradygmat programowania obiektowego
+  - konstruktor i destruktor
+  - dziedziczenie, metody wirtualne i abstrakcyjne
+
 ## Algorytmika
+
