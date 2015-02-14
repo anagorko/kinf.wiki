@@ -40,6 +40,8 @@
    [[^|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-operator-bitowy-xor.html]], 
    [[&lt;&lt;|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-przesun-bity-lewo.html]], 
    [[>>|http://mikrokontrolery.blogspot.com/2011/02/kurs-jezyka-c-przesun-bity-prawo.html]]
+   (uwaga: osobny odnośnik dla każdego operatora). 
+   Inne źródło: [[wikibooks|http://pl.wikibooks.org/wiki/C/Operatory#Operacje_bitowe]]
 
 ### IO
 
