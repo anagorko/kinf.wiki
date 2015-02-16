@@ -45,6 +45,7 @@
   - zapis liczb w różnych systemach pozycyjnych (podstawy 2, 8, 10, 16) w C
   - algorytmy konwersji pomiędzy systemami
   - [[operacje na bitach|https://graphics.stanford.edu/~seander/bithacks.html]]
+    (w szczególności [[popcount|https://chessprogramming.wikispaces.com/Population+Count]])
 
 ### IO
 
