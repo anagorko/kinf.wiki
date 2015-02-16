@@ -39,3 +39,4 @@ Na zaliczenie działu dostaniesz wybrane (przez prowadzącego) pytania z poniżs
 - jak zapisuje się liczby w układzie dwójkowym, ósemkowym, dziesiętnym, szesnastkowym w C?
 - ile jest równe 2^10? 2^16? 2^n? (do jakiego n dasz radę?)
 - jakiego rzędu są liczby 2^8, 2^16, 2^32, 2^64? Ile mają cyfr?
+- 
