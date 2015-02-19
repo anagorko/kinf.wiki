@@ -4,7 +4,11 @@
 
 2. W ciągu liczb wszystkie liczby oprócz jednej występują parami: liczba (x) i liczba przeciwna (-x). Znajdź tę jedną liczbę.
 
-3. Napisz program, który konwertuje plik w [[formacie BMP||http://en.wikipedia.org/wiki/BMP_file_format]] zamieniając kolory na odcienie szarości.
+3. Napisz program, który konwertuje plik w [[formacie BMP|http://en.wikipedia.org/wiki/BMP_file_format]] zamieniając kolory na odcienie szarości.
+
+## Pętle
+
+1. Aproksymowanie wartości liczby PI ([[1|], [[2|http://codereview.stackexchange.com/questions/64297/the-term-inator-pi-edition]])
 
 ## Funkcje
 
