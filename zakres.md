@@ -129,10 +129,9 @@
 >astounding ninety percent failed to code a binary search correctly after several hours of working on it,
 >and another study shows that accurate code for it is only found in five out of twenty textbooks.
 >Furthermore, Bentley's own implementation of binary search, published in his 1986 book Programming
->Pearls, contains an error that remained undetected for over twenty years.
+>Pearls, contains an error that remained undetected for over twenty years. ([[za wikipedią|http://en.wikipedia.org/wiki/Binary_search_algorithm#Implementation_issues]])
 
   - algorytm i jego złożoność
   - wyszukiwanie interpolacyjne
   - C: bsearch, STL: binary_search, lower_bound, upper_bound
-
 
