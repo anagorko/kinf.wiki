@@ -16,6 +16,10 @@
   - checkout
   - rm, mv
 
+### Kod źródłowy
+
+  - [[styl|https://www.kernel.org/doc/Documentation/CodingStyle]]
+
 ## Podstawy programowania
 
 ### Zmienne
@@ -134,4 +138,3 @@
   - algorytm i jego złożoność
   - wyszukiwanie interpolacyjne
   - C: bsearch, STL: binary_search, lower_bound, upper_bound
-
