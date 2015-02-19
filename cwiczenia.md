@@ -14,3 +14,4 @@
 
 1. [[Knowledge is power|http://codereview.stackexchange.com/questions/78790/knowledge-is-power]]
 2. [[Rekurencja|http://codereview.stackexchange.com/questions/79814/to-understand-what-recursion-is-you-must-first-understand-recursion]]
+3. [[Dzień tygodnia||http://codereview.stackexchange.com/questions/67636/is-it-friday-yet]]
