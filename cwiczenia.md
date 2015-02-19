@@ -1,3 +1,7 @@
+## Zmienne
+
+1. [[If she floats then she is not a witch like we thought|http://codereview.stackexchange.com/questions/63708/if-she-floats-then-she-is-not-a-witch-like-we-thought]]
+
 ## Bity
 
 1. There are N integers in an array A. All but one integer occur in pairs. Your task is to find out the number that occurs only once.
