@@ -19,6 +19,7 @@
 ### Kod źródłowy
 
   - [[styl|https://www.kernel.org/doc/Documentation/CodingStyle]]
+  - komentarze, doxygen
 
 ## Podstawy programowania
 
