@@ -4,6 +4,8 @@
 
 2. W ciągu liczb wszystkie liczby oprócz jednej występują parami: liczba (x) i liczba przeciwna (-x). Znajdź tę jedną liczbę.
 
+3. Napisz program, który konwertuje plik w [[formacie BMP||http://en.wikipedia.org/wiki/BMP_file_format]] zamieniając kolory na odcienie szarości.
+
 ## Funkcje
 
 1. [[Knowledge is power|http://codereview.stackexchange.com/questions/78790/knowledge-is-power]]
