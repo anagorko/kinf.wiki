@@ -2,6 +2,8 @@
 
 1. There are N integers in an array A. All but one integer occur in pairs. Your task is to find out the number that occurs only once.
 
+2. W ciągu liczb wszystkie liczby oprócz jednej występują parami: liczba (x) i liczba przeciwna (-x). Znajdź tę jedną liczbę.
+
 ## Funkcje
 
 1. [[Knowledge is power|http://codereview.stackexchange.com/questions/78790/knowledge-is-power]]
