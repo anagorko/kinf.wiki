@@ -31,7 +31,7 @@
   - przesłanianie
   - typ int: zakres (short, long, long long), znak, konwersja, układ szesnastkowy i dwójkowy
   - typ char: stałe, kody ASCII, arytmetyka na znakach
-  - typ float: dokładność, double, cecha i mantysa
+  - typ float: dokładność, double, cecha i mantysa, błędy zaokrągleń ([[1|http://stackoverflow.com/questions/3730019/why-not-use-double-or-float-to-represent-currency]])
   - wyrażenia, operatory +, -, *, /
 
 ### Bity
