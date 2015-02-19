@@ -1,1 +1,1 @@
-<sub>&copy;&nbsp;2013 Kółko Informatyczne Szkoły Żagle. Licencja [[Creative Commons-BY-NC-SA|http://pl.wikipedia.org/wiki/Licencje_Creative_Commons]].</sub>
+<sub>&copy;&nbsp;2013-15 Kółko Informatyczne Szkoły Żagle. Licencja [[Creative Commons-BY-NC-SA|http://pl.wikipedia.org/wiki/Licencje_Creative_Commons]].</sub>
