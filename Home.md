@@ -4,3 +4,6 @@
 
   W pierwszej połowie 2015 roku przerabiamy kursy z serwisu MAIN2.
 
+--
+
+[[Ludum dare|http://ludumdare.com/compo/]]
