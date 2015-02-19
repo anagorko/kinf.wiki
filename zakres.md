@@ -118,4 +118,22 @@
 ### Złożoność obliczeniowa
 
   - operacja dominująca
-  - log n, n, n log n, n^2, n^k, 2^n
+  - log n, n, n log n, n^2, n^k, 2^n ([[ściągawka|http://bigocheatsheet.com]])
+
+### Wyszukiwanie binarne
+
+>>Although the basic idea of binary search is comparatively straightforward, the details can be 
+>>surprisingly tricky… — Donald Knuth
+>
+>When Jon Bentley assigned it as a problem in a course for professional programmers, he found that an
+>astounding ninety percent failed to code a binary search correctly after several hours of working on it,
+>and another study shows that accurate code for it is only found in five out of twenty textbooks.
+>Furthermore, Bentley's own implementation of binary search, published in his 1986 book Programming
+>Pearls, contains an error that remained undetected for over twenty years.[10]
+
+  - algorytm
+  - złożoność log n
+  - wyszukiwanie interpolacyjne
+  - C: bsearch, STL: binary_search, lower_bound, upper_bound
+
+
