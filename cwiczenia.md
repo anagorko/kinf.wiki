@@ -4,4 +4,5 @@
 
 ## Funkcje
 
-[[http://codereview.stackexchange.com/questions/78790/knowledge-is-power]]
+1. [[Knowledge is power|http://codereview.stackexchange.com/questions/78790/knowledge-is-power]]
+2. [[Rekurencja|http://codereview.stackexchange.com/questions/79814/to-understand-what-recursion-is-you-must-first-understand-recursion]]
