@@ -4,3 +4,5 @@ KInf
 [[emblem.png]]
 
 [[Kurs algorytmiki|kurs]]
+
+[[Zakres|zakres]]
