@@ -8,7 +8,7 @@
 
 ## Pętle
 
-1. Aproksymowanie wartości liczby PI ([[1||], [[2|http://codereview.stackexchange.com/questions/64297/the-term-inator-pi-edition]])
+1. Aproksymowanie wartości liczby PI ([[1|]], [[2|http://codereview.stackexchange.com/questions/64297/the-term-inator-pi-edition]])
 
 ## Funkcje
 
