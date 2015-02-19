@@ -8,4 +8,4 @@
 
 [[Ludum dare|http://ludumdare.com/compo/]]
 
-[[SFML||http://www.sfml-dev.org/index.php]]
+[[SFML|http://www.sfml-dev.org/index.php]]
