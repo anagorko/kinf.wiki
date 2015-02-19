@@ -6,3 +6,6 @@ KInf
 [[Kurs algorytmiki|kurs]]
 
 [[Zakres|zakres]]
+
+[[Ćwiczenia|cwiczenia]]
+
