@@ -9,3 +9,4 @@ KInf
 
 [[Ćwiczenia|cwiczenia]]
 
+[[Quiz|quiz]]
