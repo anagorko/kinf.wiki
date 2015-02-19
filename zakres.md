@@ -5,7 +5,7 @@
 ### Linia komend
 
   - struktura katalogów ([[1|http://pl.wikibooks.org/wiki/Linux/System_plików/Drzewo_katalogów]])
-  - poruszanie się po drzewie katalogów
+  - [[podstawowe komendy|http://www.gabo.hi.pl/linux/polecenia.htm]], poruszanie się po drzewie katalogów
   - edytor tekstu
   - przekierowanie strumieni we/wy
 
