@@ -125,6 +125,12 @@
   - dziedziczenie, polimorfizm
   - przeciążanie operatorów
 
+### Technikalia C/C++
+
+  - trigrafy
+  - makra preprocesora
+  - szablony
+
 ## Algorytmika
 
 ### Złożoność obliczeniowa
