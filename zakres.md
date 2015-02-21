@@ -119,6 +119,12 @@
   - cmake
   - podział programu, pliki nagłówkowe
 
+### Programowanie obiektowe
+
+  - klasy, konstruktory i destruktory
+  - dziedziczenie, polimorfizm
+  - przeciążanie operatorów
+
 ## Algorytmika
 
 ### Złożoność obliczeniowa
