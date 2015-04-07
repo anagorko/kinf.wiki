@@ -92,11 +92,6 @@
   - zmienne lokalne, stos, sterta
   - rekurencja, rekurencja vs iteracja
 
-### Napisy
-
-  - klasa string i jej metody
-  - typ char[]
-
 ### Typy złożone
 
   - typy wyliczeniowe
@@ -109,7 +104,14 @@
   - konstruktor i destruktor
   - dziedziczenie, metody wirtualne i abstrakcyjne
 
-### Biblioteka standardowa
+### Biblioteka standardowa C++
+
+#### Napisy
+
+  - klasa string i jej metody
+  - char[]
+
+#### Vector
 
   - vector
 
