@@ -9,3 +9,5 @@
 [[Ludum dare|http://ludumdare.com/compo/]]
 
 [[SFML|http://www.sfml-dev.org/index.php]] | [[kurs|http://cpp0x.pl/kursy/Kurs-SFML-2-x-C++/460]]
+
+[[Konfiguracja]]
