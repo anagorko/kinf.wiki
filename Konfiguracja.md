@@ -9,3 +9,6 @@
 3. Zakładamy konto w serwisach [[Main|http://main.edu.pl]] i [[Main2|http://main2.edu.pl]].
 
 4. Zakładamy konto w serwisie [[SOIG|https://zadania.oig.edu.pl]].
+
+5. Instalujemy [[Arduino IDE|http://www.arduino.cc/en/Main/Software]].
+
