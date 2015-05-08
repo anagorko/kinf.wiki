@@ -1,3 +1,3 @@
 ## Linux
 
-  Instalujemy system Ubuntu (ze strony 
+  Instalujemy system Ubuntu (ze strony [[http://ubuntu.com]])
