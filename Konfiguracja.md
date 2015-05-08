@@ -6,3 +6,4 @@
 
 2. Zakładamy konto w serwisie GitHub i wysyłamy nazwę (login) do prowadzącego.
 
+3. Zakładamy konto w serwisach [[Main|http://main.edu.pl]] i [[Main2|http://main2.edu.pl]].
