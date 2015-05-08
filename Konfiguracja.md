@@ -2,7 +2,9 @@
 
 1. Instalujemy system Ubuntu (ze strony [[http://ubuntu.com]]). Wersja 15.04.
 
-  *Zadanie*: opisz swoją instalację (kolejne kroki).
+5. Instalujemy [[Arduino IDE|http://www.arduino.cc/en/Main/Software]].
+
+## Konta
 
 2. Zakładamy konto w serwisie GitHub i wysyłamy nazwę (login) do prowadzącego.
 
@@ -10,5 +12,5 @@
 
 4. Zakładamy konto w serwisie [[SOIG|https://zadania.oig.edu.pl]].
 
-5. Instalujemy [[Arduino IDE|http://www.arduino.cc/en/Main/Software]].
+## Zadanie domowe
 
