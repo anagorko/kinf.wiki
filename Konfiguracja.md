@@ -4,4 +4,4 @@
 
   *Zadanie*: opisz swoją instalację (kolejne kroki).
 
-2. *100\*
+2. *100~*
