@@ -14,7 +14,7 @@
 
 * Linia komend: [[1|http://linuxcommand.org/index.php]], [[2|http://learncodethehardway.org/cli/book/cli-crash-course.html#paths-folders-directories-pwd]]
 
-* Edytor [[Nano|http://www.morfiblog.pl/2013/01/09/poradnik-debianowca-czesc-5-nano-vim-oraz-konfiguracja-sieci/]]
+* Edytor [[Nano|http://www.morfiblog.pl/2013/01/09/poradnik-debianowca-czesc-5-nano-vim-oraz-konfiguracja-sieci/]], [[klawisze|http://pl.linux.wikia.com/wiki/Nano]]
 
 --
 
