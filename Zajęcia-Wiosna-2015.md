@@ -1,2 +1,23 @@
-## 22 maja 
+## 29 maja. Arduino.
 
+1. Lista obecności. Prace domowe.
+
+1. Zapis wyrażeń w notacji komputerowej.
+
+1. Co to jest Arduino.
+
+1. [[10 Ways to Destroy an Arduino|http://www.maelabs.ucsd.edu/mae156alib/electronics/DestroyArduino.pdf]]
+
+1. Budujemy układ z aktywnym buzzerem. Kolory kabli. Umawiamy się, że czerwony kabel to 5V; czarny to GND a biały to sygnał.
+
+1. Co to jest Arduino IDE.
+
+1. Piszemy program nadający wybrany komunikat [[alfabetem Morse'a|http://pl.wikipedia.org/wiki/Kod_Morse’a]]
+
+1. Publikujemy program w repozytorium. Kilka słów o linii komend.
+
+1. Wejście/wyjście cyfrowe/analogowe.
+
+1. Czas na wykorzystanie części, które mamy według własnego uznania.
+
+## 22 maja. Układ dwójkowy.
