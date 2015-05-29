@@ -22,4 +22,4 @@
 
 ## 22 maja. Układ dwójkowy.
 
-Zadania domowe: karta pracy z układu dwójkowego. Fiszki - polecenia linii komend.
+**Zadania domowe.** Instalacja oprogramowania. Karta pracy z układu dwójkowego. Fiszki - polecenia linii komend.
