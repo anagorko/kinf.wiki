@@ -2,17 +2,27 @@
 
 ### Grupa młodsza
 
+#### Część formalna
+
 1. Lista obecności. Prace domowe.
+
+#### Część teoretyczna
 
 1. Zapis wyrażeń w notacji komputerowej.
 
-1. Co to jest Arduino.
+#### Część teoretyczno-praktyczna
 
-1. [[10 Ways to Destroy an Arduino|http://www.maelabs.ucsd.edu/mae156alib/electronics/DestroyArduino.pdf]]
+1. Co to jest Arduino.
 
 1. Budujemy układ z aktywnym buzzerem. Kolory kabli. Umawiamy się, że czerwony kabel to 5V; czarny to GND a biały to sygnał.
 
 1. Co to jest Arduino IDE.
+
+1. Piszemy program przerabiający Arduino na budzik.
+
+1. [[10 Ways to Destroy an Arduino|http://www.maelabs.ucsd.edu/mae156alib/electronics/DestroyArduino.pdf]]
+
+#### Część praktyczna
 
 1. Piszemy program nadający wybrany komunikat [[alfabetem Morse'a|http://pl.wikipedia.org/wiki/Kod_Morse’a]]
 
