@@ -32,6 +32,10 @@
 
 * Czas na wykorzystanie części, które mamy według własnego uznania.
 
+#### Zadanie domowe
+
+* Karta pracy - wyrażenia
+
 ### Grupa starsza
 
 * Dokończenie konstrukcji i uruchomienie robota na kołach.
