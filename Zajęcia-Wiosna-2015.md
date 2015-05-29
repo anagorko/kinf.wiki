@@ -1,5 +1,7 @@
 ## 29 maja. Arduino.
 
+### Grupa młodsza
+
 1. Lista obecności. Prace domowe.
 
 1. Zapis wyrażeń w notacji komputerowej.
@@ -19,6 +21,12 @@
 1. Wejście/wyjście cyfrowe/analogowe.
 
 1. Czas na wykorzystanie części, które mamy według własnego uznania.
+
+### Grupa starsza
+
+1. Dokończenie konstrukcji i uruchomienie robota na kołach.
+
+1. 1L i 2L - przystosowanie sprzętu z projektu ASGARD do warunków szkolnych (przygotowanie przed eksperymentem z suchym lodem).
 
 ## 22 maja. Układ dwójkowy.
 
