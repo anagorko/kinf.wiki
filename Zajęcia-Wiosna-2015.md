@@ -21,3 +21,5 @@
 1. Czas na wykorzystanie części, które mamy według własnego uznania.
 
 ## 22 maja. Układ dwójkowy.
+
+Zadania domowe: karta pracy z układu dwójkowego. Fiszki - polecenia linii komend.
