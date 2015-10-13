@@ -1,6 +1,6 @@
 # Kółko Informatyczne Szkoły Żagle
 
-[Wyszukiwanie binarne]
+[[Wyszukiwanie binarne]]
 
 ## [[Kurs algorytmiki|kurs]]
 
