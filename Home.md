@@ -1,10 +1,10 @@
 # Kółko Informatyczne Szkoły Żagle
 
+## Rok szkolny 2015/16
+
 [[Wyszukiwanie binarne]]
 
-## [[Kurs algorytmiki|kurs]]
-
-  W pierwszej połowie 2015 roku przerabiamy kursy z serwisu MAIN2.
+[[az zmienne]]
 
 --
 
