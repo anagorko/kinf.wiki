@@ -2,11 +2,7 @@
 
 ## Rok szkolny 2015/16
 
-[[Wyszukiwanie binarne]]
-
-[[Zmienne|az zmienne]]
-
-### Instrukcja warunkowa
+### 24 listopada. Instrukcja warunkowa
 
 Z kursu wstępu do programowania obejrzymy dwa filmy - [lekcja nr 3 (instrukcja warunkowa)](http://main2.edu.pl/main2/courses/show/6/10/)
 
@@ -17,6 +13,11 @@ Następnie rozwiązanie opublikujesz w serwisie GitHub.
 
 Zadanie do domu: [maksimum](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/max/).
   Rozwiązanie zadania proszę przesłać do oceny w MAIN2 i po zaliczeniu umieścić na GitHubie.
+Termin: 29 listopada.
+
+[[Wyszukiwanie binarne]]
+
+[[Zmienne|az zmienne]]
 
 --
 
