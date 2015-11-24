@@ -4,7 +4,7 @@
 
 [[Wyszukiwanie binarne]]
 
-[[az zmienne]]
+[[Zmienne|az zmienne]]
 
 --
 
