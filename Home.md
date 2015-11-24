@@ -6,6 +6,18 @@
 
 [[Zmienne|az zmienne]]
 
+### Instrukcja warunkowa
+
+Z kursu wstępu do programowania obejrzymy dwa filmy - [lekcja 
+
+Podczas zajęć rozwiążesz i wyślesz do oceny w serwisie MAIN2 rozwiązanie zadania
+[Ćwiartka](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/cwi/)
+
+Następnie rozwiązanie opublikujesz w serwisie GitHub.
+
+Zadanie do domu: [maksimum](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/max/).
+  Rozwiązanie zadania proszę przesłać do oceny w MAIN2 i po zaliczeniu umieścić na GitHubie.
+
 --
 
 ## Początkujący
