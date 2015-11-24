@@ -15,6 +15,8 @@ Zadanie do domu: [maksimum](http://main2.edu.pl/c/konkurs-wstepu-do-programowani
   Rozwiązanie zadania proszę przesłać do oceny w MAIN2 i po zaliczeniu umieścić na GitHubie.
 Termin: 29 listopada.
 
+### Wcześniejsze zajęcia
+
 [[Wyszukiwanie binarne]]
 
 [[Zmienne|az zmienne]]
