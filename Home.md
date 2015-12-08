@@ -38,7 +38,7 @@ Zwróć uwagę na trzy instrukcje będące parametrami pętli:
 
 #### Zadania
 
-1. [https://zadania.oig.edu.pl/OIG/laboratories/view/3910993](Zadanie N znaków)
+1. [Zadanie N znaków](https://zadania.oig.edu.pl/OIG/laboratories/view/3910993)
 
 2. Zadanie: flaga polska
 
@@ -54,7 +54,7 @@ Napisz program, który odczytuję liczbę n a następnie wyświetla flagę polsk
 ######
 ```
 
-3. [https://zadania.oig.edu.pl/OIG/stored_files/download/2094733](Zadanie Helikopter)
+3. [Zadanie Helikopter](https://zadania.oig.edu.pl/OIG/stored_files/download/2094733)
 
 4. [Zadanie Najmniejsza z N](https://zadania.oig.edu.pl/OIG/stored_files/download/10524595)
 
