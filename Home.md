@@ -2,6 +2,84 @@
 
 ## Rok szkolny 2015/16
 
+### 8 grudnia. Pętle
+
+Zapraszam na [konkurs w ramach Godziny Kodowania 2015](http://programuj.edu.pl).
+Zadania z kategorii [dzięcioły](https://zadania.programuj.edu.pl/c/dziecioly/p/) powinny być w zasięgu wszystkich.
+
+Dzisiejszym tematem są pętle.
+
+#### Pętla for
+
+Pętla `for` wypisująca na ekranie liczby od `1` do `10`
+
+```c++
+int i;
+
+for (i = 1; i <= 10; i++) {
+    cout << i << " ";
+}
+```
+
+Zwróć uwagę na trzy instrukcje będące parametrami pętli:
+
+1. `i = 1` - inicjalizacja, wykonywana jednokrotnie na samym początku.
+
+2. `i <= 10` - warunek sprawdzany przed każdym obrotem pętli. Jeżeli warunek jest fałszywy,
+  to program wychodzi z pętli.
+
+3. `i++` - instrukcja wykonywana po każdym obrocie pętli.
+
+**Ćwiczenie**: zmodyfikuj powyższy program tak, by wypisywał liczby od `0` do `100`.
+
+**Ćwiczenie**: zmodyfikuj powyższy program tak, by wypisywał liczby od `100` do `0`.
+
+**Ćwiczenie**: zmodyfikuj powyższy program tak, by wypisywał liczby parzyste od `0` do `100`.
+
+#### Zadania
+
+1. Zadanie N znaków
+
+2. Zadanie: flaga polska
+
+Napisz program, który odczytuję liczbę n a następnie wyświetla flagę polską o szerokości 4n i wysokości 2n.
+
+```c++
+3
+......
+......
+......
+######
+######
+######
+```
+
+3. Zadanie Helikopter
+
+4. Zadanie Najmniejsza z N
+
+6. Project Euler: [[Multiplies of 3 and 5|http://projecteuler.net/problem=1]].
+
+  Liczby naturalne mniejsze od 10, które są wielokrotnościami 3 lub 5, to 3, 5, 6 i 9. Ich suma równa jest 23.
+
+  Napisz program, który oblicza sumę wielokrotności 3 i 5 mniejszych niż 1000.
+
+  Wynik zweryfikuj wysyłając rozwiązanie na stronę [[http://projecteuler.net]] (trzeba się zarejestrować).
+
+7. Project Euler: [[Even Fibonacci numbers|http://projecteuler.net/problem=2]].
+
+  W ciągu Fibonacciego kolejny wyraz obliczamy jako sumę dwóch poprzednich. Jeżeli zaczniemy od jedynki i dwójki, pierwszymi dziesięcioma elementami ciągu będą
+
+```
+1, 2, 3, 5, 8, 13, 21, 34, 55, 89, ...
+```
+ 
+  Spośród nich 2, 8 i 34 to elementy parzyste - są to jedyne elementy parzyste, których wartość nie przekracza 50. Ich suma to 2 + 8 + 34 = 44. 
+
+  **Zadanie:** oblicz sumę parzystych elementów ciągu, których wartość nie przekracza czterech milionów.
+
+  Wynik zweryfikuj wysyłając rozwiązanie na stronę [[http://projecteuler.net]] (trzeba się zarejestrować).
+
 ### 24 listopada. Instrukcja warunkowa
 
 Z kursu wstępu do programowania obejrzymy dwa filmy - [lekcja nr 3 (instrukcja warunkowa)](http://main2.edu.pl/main2/courses/show/6/10/)
