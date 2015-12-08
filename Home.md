@@ -38,7 +38,7 @@ Zwróć uwagę na trzy instrukcje będące parametrami pętli:
 
 #### Zadania
 
-1. Zadanie N znaków
+1. [https://zadania.oig.edu.pl/OIG/laboratories/view/3910993](Zadanie N znaków)
 
 2. Zadanie: flaga polska
 
@@ -54,9 +54,9 @@ Napisz program, który odczytuję liczbę n a następnie wyświetla flagę polsk
 ######
 ```
 
-3. Zadanie Helikopter
+3. [https://zadania.oig.edu.pl/OIG/stored_files/download/2094733](Zadanie Helikopter)
 
-4. Zadanie Najmniejsza z N
+4. [Zadanie Najmniejsza z N](https://zadania.oig.edu.pl/OIG/stored_files/download/10524595)
 
 6. Project Euler: [[Multiplies of 3 and 5|http://projecteuler.net/problem=1]].
 
