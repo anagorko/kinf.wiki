@@ -6,7 +6,7 @@
 
 Omówimy zadanie [Park Wodny](http://www.oi.edu.pl/static/attachment/20151019/parzad.pdf) z XXIII OI.
 
-Ćwiczenia dla początkujących: [[tablice-jednowymiarowe]] i zadania z części "pętla for i tablice" z kursu programowania.
+Ćwiczenia dla początkujących: [[tablice jednowymiarowe|tablice-jednowymiarowe]] i zadania z części "pętla for i tablice" z kursu programowania.
 
 ### 8 grudnia. Pętle
 
