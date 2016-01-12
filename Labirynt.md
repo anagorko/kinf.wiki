@@ -5,8 +5,8 @@ Napisz program, który odczyta ze standardowego wejścia opis labiryntu:
 #..#...#.#
 ##.#.#.#.#
 #....#...#
-# ## #####
-#  #     K
+#.##.#####
+#..#.....K
 ##########
 ```
 
