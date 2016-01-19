@@ -2,6 +2,14 @@
 
 ## Rok szkolny 2015/16
 
+### 19 stycznia. Implementacja rozwiązań - szczegóły techniczne
+
+Kontynuujemy prace nad naszymi zadaniami.
+
+### 12 stycznia. Tablice dwuwymiarowe. Algorytmy typu brute-force
+
+Omawialiśmy rozwiązania zadań [szachy](https://zadania.oig.edu.pl/OIG/stored_files/download/2094943) i [[labirynt|Labirynt]].
+
 ### 15 grudnia. Tablice
 
 Omówimy zadanie [Park Wodny](http://www.oi.edu.pl/static/attachment/20151019/parzad.pdf) z XXIII OI.
