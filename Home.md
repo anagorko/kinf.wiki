@@ -4,7 +4,15 @@
 
 ### 19 stycznia. Implementacja rozwiązań - szczegóły techniczne
 
-Kontynuujemy prace nad naszymi zadaniami.
+Omówimy:
+
+1. Rozwiązanie brute-force zadania szachy.
+2. Rozwiązanie optymalne zadania szachy.
+
+Zadania dla mniej zaawansowanych chcących poćwiczyć zagnieżdżanie pętli i/lub tablice:
+
+1. Grupa złota - Helikopter.
+2. Grupa złota - Trójkąt.
 
 ### 12 stycznia. Tablice dwuwymiarowe. Algorytmy typu brute-force
 
