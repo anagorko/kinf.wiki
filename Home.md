@@ -7,7 +7,10 @@
 Omówimy:
 
 1. Rozwiązanie brute-force zadania szachy.
+  * Deklaracja zmiennych i odczytanie danych wejściowych
+  * Czterokrotne zagnieżdżenie pętli
 2. Rozwiązanie optymalne zadania szachy.
+  * Jak szybko znaleźć największą liczbę w prostokątnym fragmencie szachownicy?
 
 Zadania dla mniej zaawansowanych chcących poćwiczyć zagnieżdżanie pętli i/lub tablice:
 
