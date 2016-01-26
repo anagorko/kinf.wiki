@@ -12,9 +12,9 @@ Zadanie na zajęcia - rozwiązanie omówionego zadania z matury (porównamy wszy
 
 Oczekiwane wyniki: 106, 139, 1342.
 
-Zadanie do domu: przeczytać [materiał o Prefix Sums](https://codility.com/media/train/3-PrefixSums.pdf) ze strony Codility i zrobić zadania [CountDiv](https://codility.com/programmers/task/count_div) oraz [PassingCars](https://codility.com/programmers/task/passing_cars). *Treści zadań proszę przeczytać jeszcze podczas zajęć*.
-
 W jaki sposób programowanie dynamiczne może przyspieszyć rozwiązanie zadania Szachy?
+
+Zadanie do domu: 
 
 ### 19 stycznia. Implementacja rozwiązań - szczegóły techniczne
 
