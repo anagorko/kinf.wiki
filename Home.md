@@ -14,7 +14,7 @@ Oczekiwane wyniki: 106, 139, 1342.
 
 W jaki sposób programowanie dynamiczne może przyspieszyć rozwiązanie zadania Szachy?
 
-Zadanie do domu: 
+Zadanie do domu: Helikopter, Trójkąt, Słowa Fibonacciego (gr. złota)
 
 ### 19 stycznia. Implementacja rozwiązań - szczegóły techniczne
 
