@@ -4,7 +4,7 @@
 
 ### 22 lutego. AOAPC II: Arrays and Strings
 
-Plan na dziś: 1) powtórzenie pętli i tablic jednowymiarowych; 2) nauczymy się wykorzystywać procedury, by nadać programowi bardziej modularną architekturę.
+Plan na dziś: 1) powtórzymy pętle i tablice jednowymiarowe; 2) nauczymy się wykorzystywać procedury, by nadać programowi bardziej modularną architekturę.
 
 [Dwa słowa o zawodach ACM ICPC](https://youtu.be/VU8vj75vFEo)
 
