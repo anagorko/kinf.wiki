@@ -12,9 +12,11 @@ Pracujemy z zadaniami ze strony [AOAPC II: Beginning Algorithm Contests (Second 
 
 1. Wspólnie rozwiążemy zadanie [Bit Counting](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=830&page=show_problem&problem=3666)
 
-2. Indywidualnie rozwiążecie zadanie [Molar Mass](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=830&page=show_problem&problem=4461)
+2. Indywidualnie rozwiążecie zadanie [Molar Mass](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=830&page=show_problem&problem=4461) (treść czytamy wspólnie).
+Rozwiązanie zadania proszę umieścić w katalogu `uva/` w pliku `molar_mass.cpp` w swoim katalogu w repozytorium.
 
-3. Zadanie domowe: [Score](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=830&page=show_problem&problem=4460)
+3. Zadanie domowe: [Score](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=830&page=show_problem&problem=4460).
+Rozwiązanie zadania proszę umieścić w katalogu `uva/` w pliku `score.cpp` w swoim katalogu w repozytorium.
 
 Dla chętnych - zadania pozostałe.
 
