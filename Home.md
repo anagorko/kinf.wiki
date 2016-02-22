@@ -2,6 +2,11 @@
 
 ## Rok szkolny 2015/16
 
+### 22 lutego. AOAPC II: Arrays and Strings
+
+Pracujemy z zadaniami ze strony [AOAPC II: Beginning Algorithm Contests (Second Edition) (Rujia Liu) :: Chapter 3. Arrays and Strings ](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=830)
+
+
 ### 26 stycznia. Dwa łyki programowania dynamicznego
 
 Wciąż dążymy do implementacji szybkiego algorytmu rozwiązującego zadanie Szachy. Przyda nam się do tego technika znana pod nazwą *programowania dynamicznego*.
