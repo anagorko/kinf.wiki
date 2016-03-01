@@ -10,6 +10,8 @@ Na początek - motywacja: [[Prime Spirals - Numberphile|https://youtu.be/iFuR97Y
 
 * Testowanie pierwszości - złożoność? Materiał dodatkowy: [sito Eratostenesa](https://github.com/anagorko/kinf/blob/master/podstawy/petle/petle_2.pdf).
 
+  [Pytacie po co?](https://www.youtube.com/watch?v=M7kEpw1tn50)
+
 * Zadanie [Lustro](http://main2.edu.pl/main2/courses/show/6/14/).
 
 * Zadanie [Digit Counting](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=830&page=show_problem&problem=3666)
