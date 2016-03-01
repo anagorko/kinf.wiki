@@ -2,6 +2,20 @@
 
 ## Rok szkolny 2015/16
 
+### 1 marca. Pętle, pętle, pętle
+
+Nauczeni doświadczeniem sprzed tygodnia wracamy do pętli - soli programowania.
+
+Na początek - motywacja: [[Prime Spirals - Numberphile|https://youtu.be/iFuR97YcSLM]].
+
+* Testowanie pierwszości - złożoność? Materiał dodatkowy: [sito Eratostenesa](https://github.com/anagorko/kinf/blob/master/podstawy/petle/petle_2.pdf).
+
+* Zadanie [Lustro](http://main2.edu.pl/main2/courses/show/6/14/).
+
+* Zadanie [Digit Counting](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=830&page=show_problem&problem=3666)
+
+Do domu: zadanie [Liczby pierwsze](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/lic/), [Iloczyn liczb pierwszych***](https://zadania.oig.edu.pl/OIG/stored_files/download/15756325)
+
 ### 22 lutego. AOAPC II: Arrays and Strings
 
 Plan na dziś: 1) powtórzymy pętle i tablice jednowymiarowe; 2) nauczymy się wykorzystywać procedury, by nadawać programowi bardziej modularną strukturę.
@@ -10,7 +24,7 @@ Plan na dziś: 1) powtórzymy pętle i tablice jednowymiarowe; 2) nauczymy się 
 
 Pracujemy z zadaniami ze strony [AOAPC II: Beginning Algorithm Contests (Second Edition) (Rujia Liu) :: Chapter 3. Arrays and Strings ](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=830)
 
-1. Wspólnie rozwiążemy zadanie [Bit Counting](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=830&page=show_problem&problem=3666)
+1. Wspólnie rozwiążemy zadanie [Digit Counting](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=830&page=show_problem&problem=3666)
 
 2. Indywidualnie rozwiążecie zadanie [Molar Mass](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=830&page=show_problem&problem=4461) (treść czytamy wspólnie).
 Rozwiązanie zadania proszę umieścić w katalogu `uva/` w pliku `molar_mass.cpp` w swoim katalogu w repozytorium.
