@@ -30,7 +30,7 @@
 > IJIODHRJDWJMVOCHPXWOAZFGICHCJ
 > BKTTVZLAOTVDRXXUSETQKOFKXKG
 
-  * [Zadanie z wieloma gwiazdkami](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=851&page=show_problem&problem=3654)
+  * [Zadanie z wieloma gwiazdkami](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=851&page=show_problem&problem=3654) - dla tych, którzy się nudzą.
 
 ### 1 marca. Pętle, pętle, pętle
 
