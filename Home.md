@@ -30,7 +30,8 @@
 > IJIODHRJDWJMVOCHPXWOAZFGICHCJ
 > BKTTVZLAOTVDRXXUSETQKOFKXKG
 
-  
+  * [Zadanie z wieloma gwiazdkami](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=851&page=show_problem&problem=3654)
+
 ### 1 marca. Pętle, pętle, pętle
 
 Nauczeni doświadczeniem sprzed tygodnia wracamy do pętli - soli programowania.
