@@ -16,7 +16,7 @@
 
   Zadania: [Liczby pierwsze](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/lic/) ([wysyłanie rozwiązania](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/submit/)), [Rozkład] (https://zadania.oig.edu.pl/OIG/stored_files/pdfPreview/4366155) ([wysyłanie rozwiązania](https://zadania.oig.edu.pl/))
 
-  * Dodatkowo - [zagadka](https://raw.githubusercontent.com/anagorko/kinf/master/szyfry/enigma.xlsx).
+  * Dodatkowo - [zagadka](https://docs.google.com/spreadsheets/d/1ImnE1dK5V3mv9bPJ-bv9Tq0Elipbrpnzje6_bMOi8RY/edit?usp=sharing).
 
 > HYXVKAZRNXNOFFYXNEFFUFKRMFYXN
 > ERZTQUNRJTRJOTKAISUFUXVUFHYXW
