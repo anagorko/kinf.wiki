@@ -14,7 +14,7 @@
 
   * Testy pierwszości, rozkład na czynniki pierwsze - złożoność.
 
-  Zadania: [Liczby pierwsze](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/lic/) ([wysyłanie rozwiązania](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/submit/)), [Rozkład] (https://zadania.oig.edu.pl/OIG/stored_files/pdfPreview/4366155) (wcześniej wymagane zalogowanie się na [stronie OIG](https://zadania.oig.edu.pl)) ([wysyłanie rozwiązania](https://zadania.oig.edu.pl/))
+  Zadania: [Liczby pierwsze](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/lic/) ([wysyłanie rozwiązania](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/submit/)), [Rozkład] (https://zadania.oig.edu.pl/OIG/stored_files/pdfPreview/4366155) (wcześniej wymagane zalogowanie się na [stronie OIG](https://zadania.oig.edu.pl)) ([wysyłanie rozwiązania](https://zadania.oig.edu.pl/OIG/contest_rounds/view/4368083))
 
   * Dodatkowo - [zagadka](https://docs.google.com/spreadsheets/d/1ImnE1dK5V3mv9bPJ-bv9Tq0Elipbrpnzje6_bMOi8RY/edit?usp=sharing).
 
