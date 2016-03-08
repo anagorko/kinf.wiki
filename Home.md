@@ -2,6 +2,16 @@
 
 ## Rok szkolny 2015/16
 
+### 8 marca. Algorytmy na liczbach naturalnych: rozkład na czynniki pierwsze
+
+  * Jak szyfrowało się dawniej, jak szyfruje się teraz.
+
+  * [Po co faktoryzacja?](https://www.youtube.com/watch?v=M7kEpw1tn50)
+
+  * Testy pierwszości, rozkład na czynniki pierwsze - złożoność.
+
+  Zadania: [Liczby pierwsze](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/lic/) ([wysyłanie rozwiązania](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/submit/)), [Rozkład] (https://zadania.oig.edu.pl/OIG/stored_files/pdfPreview/4366155) ([wysyłanie rozwiązania](https://zadania.oig.edu.pl/))
+
 ### 1 marca. Pętle, pętle, pętle
 
 Nauczeni doświadczeniem sprzed tygodnia wracamy do pętli - soli programowania.
