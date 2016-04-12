@@ -2,6 +2,13 @@
 
 ## Rok szkolny 2015/16
 
+### 12 kwietnia.
+
+* [Kurs allegro cz. 1](http://warsztat.gd/files/articles/Kurs%20Allegro5/kurs_cz1.pdf)
+* [Kurs allegro cz. 2](http://warsztat.gd/files/articles/Kurs%20Allegro5/kurs_cz2.pdf)
+* [Kurs allegro cz. 3](http://warsztat.gd/files/articles/Kurs%20Allegro5/kurs_cz3.pdf)
+* [Smok - zadanie z matury](http://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf)
+
 ### 8 marca. Algorytmy na liczbach naturalnych: rozkład na czynniki pierwsze
 
   * Jak szyfrowało się dawniej, jak szyfruje się teraz.
