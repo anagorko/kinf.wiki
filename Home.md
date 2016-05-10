@@ -2,6 +2,23 @@
 
 ## Rok szkolny 2015/16
 
+### 10 maja. Wyszukiwanie binarne
+
+* Piłeczki i kubeczki
+
+* Gra w 20 pytań
+
+    * Wariant I: komputer wymyśla liczbę
+    * Wariant II: komputer odgaduje liczbę
+
+* Obliczanie wartości pierwiastka z 2 (z dowolną dokładnością)
+
+* [Zagadka Nicolo Tartaglii](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/tar/)
+
+* Wyszukiwanie wartości w tablicy: zaokrąglenie w górę, czy w dół? Co, gdy liczby nie ma? Co, gdy jest więcej niż jedna?
+
+* [Akcelerator](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/akc/)
+
 ### 12 kwietnia.
 
 * [Kurs allegro cz. 1](http://warsztat.gd/files/articles/Kurs%20Allegro5/kurs_cz1.pdf)
