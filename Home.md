@@ -81,6 +81,173 @@ int main(int, char**)
 
 * Napisz program, który wyświetli na ekranie klawiaturę pianina (i jej fragment) i będzie reagował na naciśnięcia klawiszy
 
+```c++
+#include <MidiFile.h>
+#include <Options.h>
+#include <vector>
+#include <iostream>
+#include <iomanip>
+#include <fluidsynth.h>
+#include <allegro5/allegro.h>
+#include <allegro5/allegro_primitives.h>
+
+using namespace std;
+
+class Note
+{
+public:
+    int p, k;
+    int f;
+    int v;
+};
+
+class State
+{
+public:
+    int t;
+    
+    vector<Note> n;
+};
+
+int main(int argc, char** argv) 
+{
+    if (!al_init() || !al_init_primitives_addon()) {
+        cout << "Błąd inicjalizacji allegro." << endl; return -1;
+    }
+    
+    ALLEGRO_DISPLAY       *display = NULL;
+ 
+    display = al_create_display(1000, 600);
+    
+    // Konfiguracja biblioteki fluidsynth
+    
+    fluid_settings_t* settings;
+    fluid_synth_t* synth;
+    fluid_player_t* player;
+    fluid_audio_driver_t* adriver;
+    settings = new_fluid_settings();
+    synth = new_fluid_synth(settings);
+    player = new_fluid_player(synth);
+    fluid_settings_setstr(settings, "audio.driver", "portaudio");
+    adriver = new_fluid_audio_driver(settings, synth);
+
+    // Do prawidłowego działania potrzebny jest Sound Font
+    fluid_synth_sfload(synth, "fluidr3.sf2", 1);
+    
+    // Potrzebny jest też plik MIDI
+    MidiFile midifile;
+    midifile.read("scott-joplin-peacherine-rag.mid");
+    midifile.joinTracks();
+    
+    int e = 0;
+    int tick = 0;
+    
+    int start[256];
+    int v[256];
+    
+    // Czytanie pliku MIDI i konwersja na nasz wewnętrzny format
+    State s;    
+    while (e < midifile[0].size()) {
+        
+        while (e < midifile[0].size() && midifile[0][e].tick <= tick) {
+            cout << "Tick: " << tick << ". ";
+            cout << "Event: " << e << ". ";
+            if ((midifile[0][e][0] & 0xF0) == 0x90 && midifile[0][e][2] > 0) {
+                cout << " Note ON (track " << midifile[0][e].track << ") " << (int) midifile[0][e][1] << ".";
+
+                start[midifile[0][e][1]] = tick;
+                v[midifile[0][e][1]] = midifile[0][e][2];
+                
+            } else if ((midifile[0][e][0] & 0xF0) == 0x80 
+                      || ((midifile[0][e][0] & 0xF0) == 0x90 && midifile[0][e][2] == 0)) {
+                cout << " Note OFF " << (int) midifile[0][e][1] << ".";
+            
+                Note n;
+                n.p = start[midifile[0][e][1]];
+                n.k = tick;
+                n.v = v[midifile[0][e][1]];
+                n.f = midifile[0][e][1];
+                
+                s.n.push_back(n);
+            } else {
+                cout << " Event type " << hex << (int) midifile[0][e][0] << " " << (int) midifile[0][e][1] << " " << (int) midifile[0][e][2] << dec;
+            }
+            cout << endl;
+            e++;
+        }
+        
+        tick++;
+    }
+
+    // Odegranie utworu
+       
+    ALLEGRO_EVENT_QUEUE *event_queue = NULL;
+    ALLEGRO_TIMER *timer = NULL;
+
+    timer = al_create_timer(1.0/300.0);
+    event_queue = al_create_event_queue();
+
+    al_register_event_source(event_queue, al_get_display_event_source(display));
+    al_register_event_source(event_queue, al_get_timer_event_source(timer)); 
+    al_start_timer(timer);
+     
+    vector<Note>::iterator i = s.n.begin();
+        
+    tick = 0; 
+    bool play = true;
+    bool redraw = true;
+    
+    while (play) {
+        ALLEGRO_EVENT ev;
+        al_wait_for_event(event_queue, &ev);
+
+        if(ev.type == ALLEGRO_EVENT_TIMER) {
+           redraw = true;
+        }
+
+        bool redraw_now = redraw && al_is_event_queue_empty(event_queue);
+        
+        play = false;
+       
+        if (redraw_now) {
+            al_clear_to_color(al_map_rgb(0,0,0));
+        }
+            
+        for (Note n: s.n) {
+            if (n.p >= tick || n.k >= tick) {
+                play = true;
+            }
+            if (n.p == tick) {
+                cout << n.p << " -- " << n.k << ": " << n.f << " " << n.v << endl;
+                fluid_synth_noteon(synth, 0, n.f, n.v);
+            }
+            if (n.k == tick) {
+                fluid_synth_noteoff(synth, 0, n.f);                
+            }
+            if (redraw_now) {
+                if (n.p <= tick && n.k >= tick) {
+                    al_draw_filled_rectangle(n.f * 10, n.p - tick, n.f * 10 + 9, n.k - tick, al_map_rgb(0,0,255));
+                } else {
+                    al_draw_filled_rectangle(n.f * 10, n.p - tick, n.f * 10 + 9, n.k - tick, al_map_rgb(255,255,255));
+                }
+            }
+        }
+        if (redraw_now) {
+            al_flip_display();
+            redraw = false;
+        }
+        tick++;
+    }
+    
+    delete_fluid_audio_driver(adriver);
+    delete_fluid_player(player);
+    delete_fluid_synth(synth);
+    delete_fluid_settings(settings);
+
+    return 0;
+}
+```
+
 #### Totemy
 
 * Zadanie flaga polska
