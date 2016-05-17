@@ -4,7 +4,9 @@
 
 ### 17 maja
 
-#### BFS (dla zaawansowanych)
+* Dla najbardziej zaawansowanych - [BFS](#BFS)
+
+#### <a name="BFS"></a>BFS (dla zaawansowanych)
 
 * Zadanie [klub prawoskrętnych kierowców](http://main.edu.pl/pl/archive/oi/2/kpk)
 
