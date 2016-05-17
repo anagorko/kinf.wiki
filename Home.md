@@ -5,12 +5,53 @@
 ### 17 maja
 
 * Dla najbardziej zaawansowanych - [BFS](#BFS)
+* Grupa pracująca nad samochodzikiem - [połączenie wszystkich kabelków i zrobienie schematu](#Arduino)
+* Dla średniozaawansowanych - [inny sposób zrobienia zadania akcelerator](#akcelerator)
+* Dla początkujących - [totemy](#totemy)
+* Miłośnicy grafiki komputerowej - [kolejka zdarzeń](#kolejka)
 
 #### <a name="BFS"></a>BFS (dla zaawansowanych)
 
 * Zadanie [klub prawoskrętnych kierowców](http://main.edu.pl/pl/archive/oi/2/kpk)
 
-#### Allegro
+#### <a name="Arduino"></a>Arduino
+
+Dziś najważniejszym celem jest skończenie montażu samochodu. Wystarczy, by jeździł w przód i zatrzymywał się przed przeszkodą.
+
+Celem drugorzędnym jest zrobienie diagramu połączeń samochodu, podobnego np. do [tego diagramu](http://images.bit-tech.net/content_images/2010/09/arduino-projects-getting-started/arduino-morse-flasher-board-layout-large.jpg). Odpowiednie narzędzie znajdziecie na stronie [fritzing.org](http://fritzing.org/home/). 
+
+#### <a name="akcelerator"></a>Akcelerator
+
+Struktura danych omawiana podczas zajęć.
+
+```c++
+struct para
+{
+  int l; // liczba
+  int w; // liczba wystąpień
+};
+```
+
+#### <a name="totemy"></a>Totemy
+
+* Zadanie flaga polska
+
+Napisz program, który odczytuję liczbę n a następnie wyświetla flagę polską o szerokości 4n i wysokości 2n.
+
+```c++
+3
+......
+......
+......
+######
+######
+######
+```
+
+* Zadanie [helikopter](https://zadania.oig.edu.pl/OIG/stored_files/download/2094733)
+* Zadanie [piramida](https://zadania.oig.edu.pl/OIG/stored_files/download/20655075)
+
+#### <a name="kolejka"></a>Kolejka zdarzeń
 
 * Kolejka zdarzeń
 
@@ -248,43 +289,6 @@ int main(int argc, char** argv)
 
     return 0;
 }
-```
-
-#### Arduino
-
-Dziś najważniejszym celem jest skończenie montażu samochodu. Wystarczy, by jeździł w przód i zatrzymywał się przed przeszkodą.
-
-Celem drugorzędnym jest zrobienie diagramu połączeń samochodu, podobnego np. do [tego diagramu](http://images.bit-tech.net/content_images/2010/09/arduino-projects-getting-started/arduino-morse-flasher-board-layout-large.jpg). Odpowiednie narzędzie znajdziecie na stronie [fritzing.org](http://fritzing.org/home/). 
-
-#### Totemy
-
-* Zadanie flaga polska
-
-Napisz program, który odczytuję liczbę n a następnie wyświetla flagę polską o szerokości 4n i wysokości 2n.
-
-```c++
-3
-......
-......
-......
-######
-######
-######
-```
-
-* Zadanie [helikopter](https://zadania.oig.edu.pl/OIG/stored_files/download/2094733)
-* Zadanie [piramida](https://zadania.oig.edu.pl/OIG/stored_files/download/20655075)
-
-#### Zagadka Nicolo Tartaglii
-
-Struktura danych omawiana podczas zajęć.
-
-```c++
-struct para
-{
-  int l; // liczba
-  int w; // liczba wystąpień
-};
 ```
 
 ### 10 maja. Wyszukiwanie binarne
