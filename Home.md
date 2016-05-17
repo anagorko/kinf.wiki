@@ -2,6 +2,39 @@
 
 ## Rok szkolny 2015/16
 
+### 17 maja
+
+#### Totemy
+
+* Zadanie flaga polska
+
+Napisz program, który odczytuję liczbę n a następnie wyświetla flagę polską o szerokości 4n i wysokości 2n.
+
+```c++
+3
+......
+......
+......
+######
+######
+######
+```
+
+* Zadanie [helikopter](https://zadania.oig.edu.pl/OIG/stored_files/download/2094733)
+* Zadanie [piramida](https://zadania.oig.edu.pl/OIG/stored_files/download/20655075)
+
+#### Zagadka Nicolo Tartaglii
+
+Struktura danych omawiana podczas zajęć.
+
+```c++
+struct para
+{
+  int l; // liczba
+  int w; // liczba wystąpień
+};
+```
+
 ### 10 maja. Wyszukiwanie binarne
 
 * Piłeczki i kubeczki
