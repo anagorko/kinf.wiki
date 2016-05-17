@@ -4,7 +4,7 @@
 
 ### 17 maja
 
-#### BFS
+#### BFS (dla zaawansowanych)
 
 * Zadanie [klub prawoskrętnych kierowców](http://main.edu.pl/pl/archive/oi/2/kpk)
 
@@ -247,6 +247,12 @@ int main(int argc, char** argv)
     return 0;
 }
 ```
+
+#### Arduino
+
+Dziś najważniejszym celem jest skończenie montażu samochodu. Wystarczy, by jeździł w przód i zatrzymywał się przed przeszkodą.
+
+Celem drugorzędnym jest zrobienie diagramu połączeń samochodu, podobnego np. do [tego diagramu](http://images.bit-tech.net/content_images/2010/09/arduino-projects-getting-started/arduino-morse-flasher-board-layout-large.jpg). Odpowiednie narzędzie znajdziecie na stronie [fritzing.org](http://fritzing.org/home/). 
 
 #### Totemy
 
