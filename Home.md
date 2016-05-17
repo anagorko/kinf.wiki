@@ -22,6 +22,10 @@ Celem drugorzędnym jest zrobienie diagramu połączeń samochodu, podobnego np.
 
 #### <a name="akcelerator"></a>Akcelerator
 
+[Treść zadania](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/akc/)
+
+Pomysł: przetworzenie danej tablicy liczba na tablicę par: (liczba, liczba jej wystąpień) i wyszukiwanie liczb normalnym sposobem.
+
 Struktura danych omawiana podczas zajęć.
 
 ```c++
@@ -30,6 +34,8 @@ struct para
   int l; // liczba
   int w; // liczba wystąpień
 };
+
+struct para t[10000];
 ```
 
 #### <a name="totemy"></a>Totemy
